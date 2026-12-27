@@ -3126,8 +3126,11 @@
         }
       }
       const isSq = move.width === move.height;
+      const isHeroHQ = move.id === 101;
       document.getElementById("stage-title").textContent = move.num ? `#${move.num} ${move.titleCn}` : move.titleCn;
-      const badge = move.preview ? `真实 D3D11 ${isSq ? "720×720" : "1280×720"} · 24fps` : "WebGL 原语实时示意";
+      const badge = move.preview
+        ? `真实 D3D11 ${isHeroHQ ? "1920×1080 · 30fps · 4×AA" : (isSq ? "720×720 · 24fps" : "1280×720 · 24fps")}`
+        : "WebGL 原语实时示意";
       document.getElementById("stage-meta").textContent = `${move.layers} layers · ${move.duration} · ${badge}`;
       document.getElementById("stage-swatch").style.background = `linear-gradient(135deg, ${move.color}, ${move.edge})`;
       document.querySelectorAll(".stage-btn").forEach(b => {
@@ -4052,9 +4055,10 @@
         const heroVid = document.getElementById("vfx-real-stage");
         if (heroVid && !heroVid.paused) heroVid.pause();
         const isSq = move.width === move.height;
+        const isHeroHQ = move.id === 101;
         document.getElementById("cinema-swatch").style.background = `linear-gradient(135deg, ${move.color}, ${move.edge})`;
         document.getElementById("cinema-title").textContent = (move.num ? `#${move.num} ` : "") + `${move.titleCn} · ${move.titleEn || ""}`;
-        document.getElementById("cinema-meta").textContent = `${isSq ? "720×720" : "1280×720"} · 24fps · ${move.layers} layers · ${move.duration} · 真实 Direct3D 11 渲染`;
+        document.getElementById("cinema-meta").textContent = `${isHeroHQ ? "1920×1080 · 30fps · 4×AA" : ((isSq ? "720×720" : "1280×720") + " · 24fps")} · ${move.layers} layers · ${move.duration} · 真实 Direct3D 11 渲染`;
         document.getElementById("cinema-desc-text").textContent = move.descCn || "";
         cinemaLoading.classList.add("show");
         cinemaVideo.poster = move.thumb || "";
