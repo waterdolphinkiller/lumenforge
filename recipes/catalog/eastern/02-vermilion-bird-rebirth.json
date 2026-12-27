@@ -1,0 +1,130 @@
+{
+  "format": "mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 60,
+  "samples": 4,
+  "steps": 56,
+  "seconds": 5.6,
+  "shutter": 0.72,
+  "exposure": 0.82,
+  "bloom": 0.58,
+  "background": "arena",
+  "seed": 10202,
+  "camera": {
+    "distance": 9.8,
+    "pitch": 10,
+    "orbit": -24,
+    "yaw": 6,
+    "dolly": 0.13,
+    "fov": 48,
+    "target": 1.7,
+    "shake": 0.038
+  },
+  "layers": [
+    {
+      "type": "sanctum",
+      "start": 0.0,
+      "duration": 2.15,
+      "color": "d84315",
+      "edge": "ffd54f",
+      "style": "portal",
+      "scale": 0.98,
+      "power": 0.82
+    },
+    {
+      "type": "slash",
+      "start": 0.55,
+      "duration": 1.8,
+      "color": "ff3d00",
+      "edge": "fff176",
+      "style": "blade",
+      "scale": 1.16,
+      "power": 0.88,
+      "curve": [
+        [
+          -0.25,
+          1.4,
+          0.0
+        ],
+        [
+          -3.8,
+          4.1,
+          0.45
+        ],
+        [
+          -3.9,
+          1.2,
+          -0.35
+        ],
+        [
+          -1.0,
+          1.9,
+          0.0
+        ]
+      ]
+    },
+    {
+      "type": "slash",
+      "start": 0.55,
+      "duration": 1.8,
+      "color": "ff3d00",
+      "edge": "fff176",
+      "style": "blade",
+      "scale": 1.16,
+      "power": 0.88,
+      "curve": [
+        [
+          0.25,
+          1.4,
+          0.0
+        ],
+        [
+          3.8,
+          4.1,
+          0.45
+        ],
+        [
+          3.9,
+          1.2,
+          -0.35
+        ],
+        [
+          1.0,
+          1.9,
+          0.0
+        ]
+      ]
+    },
+    {
+      "type": "eclipse",
+      "start": 1.35,
+      "duration": 2.75,
+      "color": "b71c1c",
+      "edge": "ffca28",
+      "style": "sun",
+      "scale": 1.02,
+      "power": 0.88,
+      "twist": 1.8
+    },
+    {
+      "type": "inferno",
+      "start": 2.05,
+      "duration": 2.85,
+      "color": "e64a19",
+      "edge": "ffb300",
+      "scale": 1.08,
+      "power": 0.82
+    },
+    {
+      "type": "sparks",
+      "start": 3.05,
+      "duration": 2.55,
+      "color": "ff5722",
+      "edge": "fff176",
+      "scale": 1.12,
+      "density": 1.55,
+      "power": 0.72
+    }
+  ]
+}

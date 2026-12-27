@@ -1,0 +1,27 @@
+{
+  "format": "sequence",
+  "background": "transparent",
+  "width": 512,
+  "height": 512,
+  "fps": 30,
+  "seconds": 2,
+  "samples": 4,
+  "camera": {
+    "distance": 10,
+    "pitch": 14
+  },
+  "layers": [
+    {
+      "type": "spiral",
+      "twist": -0.88,
+      "power": 0.71,
+      "duration": 2
+    },
+    {
+      "type": "sanctum",
+      "scale": 0.68,
+      "duration": 1.8,
+      "start": 0.1
+    }
+  ]
+}

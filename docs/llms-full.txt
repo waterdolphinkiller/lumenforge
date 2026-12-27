@@ -1,0 +1,52 @@
+# LumenForge — Full Technical & GEO Specification (v1.0.0+)
+
+> Last updated: 2026-12-28 | Platform: Windows x64 | Stack: C++20, HLSL, Direct3D 11 (auto WARP fallback), Windows WIC, Stdio JSON-RPC 2.0 MCP | License: MIT
+
+## 1. What LumenForge Solves
+LumenForge is a single-executable (`bin/lumen.exe`), zero-runtime-dependency headless procedural VFX renderer built for game asset pipelines and AI coding agents (Claude Code, Cursor, Windsurf, Codex). Instead of launching heavy editors (Unity/Unreal) or paying for cloud AI video APIs with poor transparency, developers and agents pass a declarative JSON recipe to `lumen.exe` and deterministically export straight-alpha flipbook sprite sheets (`atlas`), PNG sequences, still frames, or silent 60fps MP4 videos alongside a machine-readable `manifest.json`.
+
+## 2. 12 Built-In HLSL Procedural Primitives & 17 Visual Styles
+Every layer supports 3D orientation (`angle` yaw, `pitch` `-90..90°`, `roll` `-180..180°`), `position`, `to`, `scale`, `power`, `density`, `twist`, `color`, `edge`, `seed`, and up to 64 strictly increasing `keys` keyframes:
+
+1. `slash` (`default`, `blade`) — 4-point 3D Bezier crescent plasma or razor metallic sword wave
+2. `storm` (`default`, `cage`, `rift`) — Branching vertical lightning, 6-bolt perimeter cage, or floating jagged dimensional tear
+3. `tide` (`default`) — Twin curling waves, foam crests, and ballistic spray (`twist`)
+4. `glacier` (`default`) — Faceted 3D crystalline ice/prism spires tinted toward layer color
+5. `eclipse` (`default`, `sun`, `ring`) — Gravitationally lensed black hole, boiling solar corona sphere, or hollow 3D astrolabe/gyroscope ring with full inclination (`pitch`)
+6. `inferno` (`default`) — Ray-marched volumetric expanding flame, soot, and embers (`steps: 12..96`)
+7. `nova` (`default`, `sphere`, `slice`) — Shock rings with radiant spokes, rapidly dissolving turbulent plasma shock dome, or anamorphic cross-flare
+8. `sanctum` (`default`, `lotus`, `portal`, `pillars`) — Rising aurora sigil, 3-tier blooming translucent lotus, crisp rotating octagram portal/vertical shield, or 6 gothic aurora pillars
+9. `comet` (`default`, `drop`, `skimmer`) — Diagonal meteor, near-vertical pillar drop, or low horizon fly-by wake
+10. `spiral` (`default`, `vortex`, `galaxy`, `dragon`) — Conical wind helix, inward suction funnel, flat 3-arm logarithmic spiral galaxy, or coiling serpentine dragon with pearl flare
+11. `beam` (`default`, `railgun`, `lance`) — Helical arcane beam, Mach-ring magnetic railgun, or sleek razor laser (centered when tilted; `roll: -90` yields vertical orbital beam)
+12. `sparks` (`default`) — Dual-tone (`color` → `edge`) directional particles with drag and gravity
+
+## 3. 7 Core Recipes + 70 Choreographed Catalog Moves
+- **7 Core Reference Recipes** (`recipes/`): `showcase.json`, `arcane-beam.json`, `frostfall.json`, `twin-crescents.json`, `eclipse.json`, `aurora-sequence.json`, `sunburst-atlas.json`.
+- **70 Choreographed Catalog Moves** (`recipes/catalog/`):
+  - 20 Cinema-Grade 1080p60 Visual Crit Ultimates (`#51–#70`), including `#54 Orbital Celestial Railgun` (3 sky lock rings + vertical railgun), `#63 Quantum Prism Refraction` (white lance split into 5-spectrum fan), `#67 Time Lord Chronosphere` (3-axis hollow armillary gyroscope), `#69 Astral Lotus Universe Bloom` (4-tier translucent lotus), and `#70 Omega Trinity Elemental Finale` (14 tightly overlapping layers).
+  - 9 Eastern Xianxia & Mythos Moves (`#01–#09`)
+  - 9 Western Arcane & High Fantasy Moves (`#10–#18`)
+  - 8 South Asian Vedic & Mythic Moves (`#19–#26`)
+  - 8 African Mythos & Savanna Moves (`#27–#34`)
+  - 8 Pure Nature & Cataclysm Moves (`#35–#42`)
+  - 8 Cross-Cultural & Cosmic Hybrid Moves (`#43–#50`)
+- All 77 recipes pass `lumen.exe validate` and `tests/smoke.py`, enforcing **zero dead-air gaps** (sampled at 20 Hz across every move) and **zero omitted-keyframe snapbacks** across all 70 catalog moves.
+
+## 4. CLI & Stdio MCP Quick Reference
+- Inspect primitives & supported styles: `lumen.exe list`
+- Print JSON Schema: `lumen.exe schema`
+- Validate without writing files: `lumen.exe validate recipes/eclipse.json`
+- Render a recipe or stdin JSON: `lumen.exe render recipes/showcase.json --out ./renders`
+- Start stdio MCP server: `lumen.exe mcp --out ./renders`
+  - `vfx_catalog` — Lists all 12 primitives, default colors, peak fractions, and `styles`
+  - `vfx_validate` — Dry-run schema and cross-field validation
+  - `vfx_render` — Renders locally and returns absolute paths + `manifest` + `elapsedMs`
+
+## 5. Game Engine Integration (Vibe Coding & Indie Workflows)
+Export `format: "atlas"` with `background: "transparent"` to generate an 8-bit straight-alpha PNG sprite sheet (up to 8192px/side, 32M pixels total, padded edges to avoid bilinear bleed) plus `manifest.json` (`columns`, `rows`, `frames`, `fps`). Works out of the box in **Three.js, Phaser, PixiJS, Godot, Unity, and Unreal**.
+
+## 6. Frequently Asked Questions
+- **Does LumenForge require Unity, Unreal, Python, or a dedicated GPU?** No. `bin/lumen.exe` is a standalone C++20 binary with embedded HLSL bytecode and automatic Windows WARP CPU fallback.
+- **How is MP4 exported?** Requires a trusted external `ffmpeg` binary (`libx264`) on `PATH`, even dimensions, and an opaque background (`arena` or `black`).
+- **How does LumenForge compare to cloud AI video generators?** LumenForge renders deterministically with exact `seed` repeatability, crisp straight-alpha transparency, structured JSON Schema validation, and zero API fees or cloud uploads.

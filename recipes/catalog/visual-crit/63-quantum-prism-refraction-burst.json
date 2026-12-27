@@ -1,0 +1,161 @@
+{
+  "format": "mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "samples": 4,
+  "steps": 64,
+  "seconds": 6.8,
+  "shutter": 0.76,
+  "exposure": 0.82,
+  "bloom": 0.58,
+  "background": "black",
+  "seed": 71313,
+  "camera": {
+    "distance": 10.6,
+    "pitch": 12,
+    "orbit": 34,
+    "yaw": -4,
+    "dolly": 0.14,
+    "fov": 54,
+    "target": 1.45,
+    "shake": 0.032
+  },
+  "layers": [
+    {
+      "type": "glacier",
+      "start": 0.0,
+      "duration": 3.45,
+      "color": "e0f7fa",
+      "edge": "ffffff",
+      "scale": 1.12,
+      "density": 1.3,
+      "power": 0.88
+    },
+    {
+      "type": "beam",
+      "start": 0.25,
+      "duration": 2.85,
+      "color": "e0f7fa",
+      "edge": "ffffff",
+      "style": "lance",
+      "position": [
+        -3.05,
+        1.4,
+        0
+      ],
+      "scale": 0.96,
+      "power": 0.96
+    },
+    {
+      "type": "beam",
+      "start": 1.15,
+      "duration": 2.95,
+      "color": "ff1744",
+      "edge": "ff8a80",
+      "style": "lance",
+      "roll": 32,
+      "position": [
+        2.55,
+        2.95,
+        0
+      ],
+      "scale": 0.94,
+      "power": 0.9
+    },
+    {
+      "type": "beam",
+      "start": 1.25,
+      "duration": 2.85,
+      "color": "ffd600",
+      "edge": "ffff8d",
+      "style": "lance",
+      "roll": 16,
+      "position": [
+        2.85,
+        2.18,
+        0
+      ],
+      "scale": 0.94,
+      "power": 0.9
+    },
+    {
+      "type": "beam",
+      "start": 1.35,
+      "duration": 2.75,
+      "color": "00e676",
+      "edge": "b9f6ca",
+      "style": "lance",
+      "roll": 0,
+      "position": [
+        3.0,
+        1.4,
+        0
+      ],
+      "scale": 0.94,
+      "power": 0.9
+    },
+    {
+      "type": "beam",
+      "start": 1.45,
+      "duration": 2.65,
+      "color": "00e5ff",
+      "edge": "80d8ff",
+      "style": "lance",
+      "roll": -16,
+      "position": [
+        2.85,
+        0.62,
+        0
+      ],
+      "scale": 0.94,
+      "power": 0.9
+    },
+    {
+      "type": "beam",
+      "start": 1.55,
+      "duration": 2.55,
+      "color": "aa00ff",
+      "edge": "ea80fc",
+      "style": "lance",
+      "roll": -32,
+      "position": [
+        2.55,
+        -0.15,
+        0
+      ],
+      "scale": 0.94,
+      "power": 0.9
+    },
+    {
+      "type": "nova",
+      "start": 3.45,
+      "duration": 2.55,
+      "color": "7c4dff",
+      "edge": "64ffda",
+      "style": "slice",
+      "position": [
+        0,
+        1.4,
+        0
+      ],
+      "scale": 1.55,
+      "power": 0.88
+    },
+    {
+      "type": "sparks",
+      "start": 3.7,
+      "duration": 3.1,
+      "color": "ff4081",
+      "edge": "80d8ff",
+      "position": [
+        0,
+        0.5,
+        0
+      ],
+      "scale": 1.35,
+      "density": 1.9,
+      "power": 0.78
+    }
+  ]
+}

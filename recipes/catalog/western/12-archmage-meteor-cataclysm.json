@@ -1,0 +1,110 @@
+{
+  "format": "mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 60,
+  "samples": 4,
+  "steps": 56,
+  "seconds": 6.4,
+  "shutter": 0.72,
+  "exposure": 0.82,
+  "bloom": 0.58,
+  "background": "arena",
+  "seed": 20303,
+  "camera": {
+    "distance": 10.6,
+    "pitch": 16,
+    "orbit": -22,
+    "yaw": 6,
+    "dolly": 0.11,
+    "fov": 50,
+    "target": 1.7,
+    "shake": 0.055
+  },
+  "layers": [
+    {
+      "type": "sanctum",
+      "start": 0.0,
+      "duration": 2.55,
+      "color": "dc2626",
+      "edge": "fde047",
+      "style": "portal",
+      "position": [
+        0,
+        3.8,
+        0
+      ],
+      "scale": 1.28,
+      "twist": 1.3,
+      "power": 0.86
+    },
+    {
+      "type": "comet",
+      "start": 0.5,
+      "duration": 1.85,
+      "color": "ea580c",
+      "edge": "fef08a",
+      "style": "drop",
+      "position": [
+        -1.8,
+        0,
+        0.45
+      ],
+      "scale": 0.95,
+      "power": 0.9
+    },
+    {
+      "type": "comet",
+      "start": 1.15,
+      "duration": 1.85,
+      "color": "f97316",
+      "edge": "ffffff",
+      "style": "drop",
+      "position": [
+        1.8,
+        0,
+        -0.4
+      ],
+      "scale": 0.98,
+      "power": 0.92
+    },
+    {
+      "type": "comet",
+      "start": 1.9,
+      "duration": 2.0,
+      "color": "dc2626",
+      "edge": "fde047",
+      "style": "drop",
+      "scale": 1.28,
+      "power": 1.0
+    },
+    {
+      "type": "inferno",
+      "start": 2.75,
+      "duration": 3.25,
+      "color": "b91c1c",
+      "edge": "fbbf24",
+      "scale": 1.2,
+      "power": 0.86
+    },
+    {
+      "type": "nova",
+      "start": 2.8,
+      "duration": 2.35,
+      "color": "f97316",
+      "edge": "ffffff",
+      "scale": 1.28,
+      "power": 0.8
+    },
+    {
+      "type": "sparks",
+      "start": 3.45,
+      "duration": 2.95,
+      "color": "dc2626",
+      "edge": "fef08a",
+      "scale": 1.15,
+      "density": 1.6,
+      "power": 0.72
+    }
+  ]
+}

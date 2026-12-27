@@ -1,0 +1,338 @@
+{
+  "additionalProperties": false,
+  "description": "Headless render. Default one PNG, 960x540, 60fps, 2 subframes, arena. For MP4 use even dimensions and opaque background. Times in seconds. PNG time selects a single frame. Max timeline 60s. Use smaller previews first.",
+  "properties": {
+    "background": {
+      "enum": [
+        "arena",
+        "black",
+        "transparent"
+      ],
+      "type": "string"
+    },
+    "bloom": {
+      "maximum": 3.0,
+      "minimum": 0.0,
+      "type": "number"
+    },
+    "camera": {
+      "additionalProperties": false,
+      "properties": {
+        "distance": {
+          "maximum": 38.0,
+          "minimum": 3.0,
+          "type": "number"
+        },
+        "dolly": {
+          "maximum": 0.45,
+          "minimum": -0.8,
+          "type": "number"
+        },
+        "fov": {
+          "maximum": 100.0,
+          "minimum": 20.0,
+          "type": "number"
+        },
+        "orbit": {
+          "maximum": 360.0,
+          "minimum": -360.0,
+          "type": "number"
+        },
+        "pitch": {
+          "maximum": 82.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "shake": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "target": {
+          "maximum": 8.0,
+          "minimum": 0.1,
+          "type": "number"
+        },
+        "yaw": {
+          "maximum": 360.0,
+          "minimum": -360.0,
+          "type": "number"
+        }
+      },
+      "required": [],
+      "type": "object"
+    },
+    "columns": {
+      "maximum": 32.0,
+      "minimum": 1.0,
+      "type": "integer"
+    },
+    "device": {
+      "enum": [
+        "auto",
+        "warp"
+      ],
+      "type": "string"
+    },
+    "exposure": {
+      "maximum": 4.0,
+      "minimum": 0.08,
+      "type": "number"
+    },
+    "format": {
+      "enum": [
+        "png",
+        "mp4",
+        "sequence",
+        "atlas"
+      ],
+      "type": "string"
+    },
+    "fps": {
+      "maximum": 120.0,
+      "minimum": 1.0,
+      "type": "integer"
+    },
+    "height": {
+      "maximum": 2160.0,
+      "minimum": 64.0,
+      "type": "integer"
+    },
+    "layers": {
+      "items": {
+        "additionalProperties": false,
+        "description": "Times in seconds, Y up, angle/pitch/roll in degrees. style selects per-type visual variant (see list/catalog). curve is four local XYZ cubic Bezier controls for slash. to moves the origin. twist applies to tide, eclipse, beam, spiral, sanctum.",
+        "properties": {
+          "angle": {
+            "maximum": 720.0,
+            "minimum": -720.0,
+            "type": "number"
+          },
+          "color": {
+            "pattern": "^#?[0-9A-Fa-f]{6}$",
+            "type": "string"
+          },
+          "curve": {
+            "items": {
+              "items": {
+                "maximum": 24.0,
+                "minimum": -24.0,
+                "type": "number"
+              },
+              "maxItems": 3,
+              "minItems": 3,
+              "type": "array"
+            },
+            "maxItems": 4,
+            "minItems": 4,
+            "type": "array"
+          },
+          "density": {
+            "maximum": 3.0,
+            "minimum": 0.02,
+            "type": "number"
+          },
+          "duration": {
+            "maximum": 60.0,
+            "minimum": 0.05,
+            "type": "number"
+          },
+          "edge": {
+            "pattern": "^#?[0-9A-Fa-f]{6}$",
+            "type": "string"
+          },
+          "keys": {
+            "items": {
+              "additionalProperties": false,
+              "description": "Normalized layer time t, power/scale multipliers, additive degrees and XYZ offset. Smoothstep interpolation. Values hold beyond first and last key.",
+              "properties": {
+                "angle": {
+                  "maximum": 1080.0,
+                  "minimum": -1080.0,
+                  "type": "number"
+                },
+                "offset": {
+                  "items": {
+                    "maximum": 24.0,
+                    "minimum": -24.0,
+                    "type": "number"
+                  },
+                  "maxItems": 3,
+                  "minItems": 3,
+                  "type": "array"
+                },
+                "power": {
+                  "maximum": 3.0,
+                  "minimum": 0.0,
+                  "type": "number"
+                },
+                "scale": {
+                  "maximum": 3.0,
+                  "minimum": 0.05,
+                  "type": "number"
+                },
+                "t": {
+                  "maximum": 1.0,
+                  "minimum": 0.0,
+                  "type": "number"
+                }
+              },
+              "required": [
+                "t"
+              ],
+              "type": "object"
+            },
+            "maxItems": 64,
+            "minItems": 1,
+            "type": "array"
+          },
+          "pitch": {
+            "maximum": 90.0,
+            "minimum": -90.0,
+            "type": "number"
+          },
+          "position": {
+            "items": {
+              "maximum": 24.0,
+              "minimum": -24.0,
+              "type": "number"
+            },
+            "maxItems": 3,
+            "minItems": 3,
+            "type": "array"
+          },
+          "power": {
+            "maximum": 5.0,
+            "minimum": 0.01,
+            "type": "number"
+          },
+          "roll": {
+            "maximum": 180.0,
+            "minimum": -180.0,
+            "type": "number"
+          },
+          "scale": {
+            "maximum": 6.0,
+            "minimum": 0.025,
+            "type": "number"
+          },
+          "seed": {
+            "maximum": 2147483647.0,
+            "minimum": 0.0,
+            "type": "integer"
+          },
+          "start": {
+            "maximum": 59.95,
+            "minimum": 0.0,
+            "type": "number"
+          },
+          "style": {
+            "enum": [
+              "default",
+              "blade",
+              "cage",
+              "rift",
+              "sun",
+              "ring",
+              "sphere",
+              "slice",
+              "lotus",
+              "portal",
+              "pillars",
+              "drop",
+              "skimmer",
+              "vortex",
+              "galaxy",
+              "dragon",
+              "railgun",
+              "lance"
+            ],
+            "type": "string"
+          },
+          "to": {
+            "items": {
+              "maximum": 24.0,
+              "minimum": -24.0,
+              "type": "number"
+            },
+            "maxItems": 3,
+            "minItems": 3,
+            "type": "array"
+          },
+          "twist": {
+            "maximum": 4.0,
+            "minimum": -4.0,
+            "type": "number"
+          },
+          "type": {
+            "enum": [
+              "slash",
+              "storm",
+              "tide",
+              "glacier",
+              "eclipse",
+              "inferno",
+              "nova",
+              "sanctum",
+              "comet",
+              "spiral",
+              "beam",
+              "sparks"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "type"
+        ],
+        "type": "object"
+      },
+      "maxItems": 16,
+      "minItems": 1,
+      "type": "array"
+    },
+    "samples": {
+      "enum": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "type": "integer"
+    },
+    "seconds": {
+      "maximum": 60.0,
+      "minimum": 0.05,
+      "type": "number"
+    },
+    "seed": {
+      "maximum": 2147483647.0,
+      "minimum": 0.0,
+      "type": "integer"
+    },
+    "shutter": {
+      "maximum": 1.0,
+      "minimum": 0.0,
+      "type": "number"
+    },
+    "steps": {
+      "maximum": 96.0,
+      "minimum": 12.0,
+      "type": "integer"
+    },
+    "time": {
+      "maximum": 60.0,
+      "minimum": 0.0,
+      "type": "number"
+    },
+    "width": {
+      "maximum": 3840.0,
+      "minimum": 64.0,
+      "type": "integer"
+    }
+  },
+  "required": [
+    "layers"
+  ],
+  "type": "object"
+}

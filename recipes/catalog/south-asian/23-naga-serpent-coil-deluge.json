@@ -1,0 +1,80 @@
+{
+  "format": "mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 60,
+  "samples": 4,
+  "steps": 48,
+  "seconds": 5.8,
+  "shutter": 0.72,
+  "exposure": 0.85,
+  "bloom": 0.58,
+  "background": "arena",
+  "seed": 30505,
+  "camera": {
+    "distance": 9.6,
+    "pitch": 15,
+    "orbit": 28,
+    "yaw": -8,
+    "dolly": 0.1,
+    "fov": 46,
+    "target": 1.55,
+    "shake": 0.03
+  },
+  "layers": [
+    {
+      "type": "tide",
+      "start": 0.0,
+      "duration": 2.85,
+      "color": "047857",
+      "edge": "6ee7b7",
+      "twist": 1.6,
+      "scale": 1.16,
+      "density": 1.45,
+      "power": 0.9
+    },
+    {
+      "type": "spiral",
+      "start": 0.9,
+      "duration": 2.95,
+      "color": "059669",
+      "edge": "a7f3d0",
+      "style": "dragon",
+      "twist": 1.8,
+      "scale": 1.12,
+      "power": 0.94
+    },
+    {
+      "type": "spiral",
+      "start": 1.15,
+      "duration": 2.75,
+      "color": "0d9488",
+      "edge": "fef08a",
+      "style": "dragon",
+      "angle": 180,
+      "twist": -1.8,
+      "scale": 0.98,
+      "power": 0.82
+    },
+    {
+      "type": "storm",
+      "start": 2.45,
+      "duration": 2.35,
+      "color": "10b981",
+      "edge": "d1fae5",
+      "style": "cage",
+      "scale": 1.0,
+      "power": 0.84
+    },
+    {
+      "type": "sparks",
+      "start": 3.25,
+      "duration": 2.55,
+      "color": "059669",
+      "edge": "a7f3d0",
+      "scale": 0.98,
+      "density": 1.4,
+      "power": 0.68
+    }
+  ]
+}

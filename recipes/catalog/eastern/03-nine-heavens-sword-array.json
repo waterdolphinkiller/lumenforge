@@ -1,0 +1,222 @@
+{
+  "format": "mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 60,
+  "samples": 4,
+  "steps": 48,
+  "seconds": 6.2,
+  "shutter": 0.72,
+  "exposure": 0.83,
+  "bloom": 0.58,
+  "background": "arena",
+  "seed": 10303,
+  "camera": {
+    "distance": 10.0,
+    "pitch": 22,
+    "orbit": 34,
+    "yaw": 0,
+    "dolly": 0.1,
+    "fov": 48,
+    "target": 1.55,
+    "shake": 0.028
+  },
+  "layers": [
+    {
+      "type": "sanctum",
+      "start": 0.0,
+      "duration": 3.85,
+      "color": "00a896",
+      "edge": "ffe066",
+      "style": "portal",
+      "scale": 1.22,
+      "twist": 1.35,
+      "power": 0.82
+    },
+    {
+      "type": "slash",
+      "start": 0.65,
+      "duration": 1.35,
+      "color": "00d2a0",
+      "edge": "e8fff9",
+      "style": "blade",
+      "scale": 1.06,
+      "power": 0.86,
+      "curve": [
+        [
+          -3.4,
+          3.6,
+          -1.2
+        ],
+        [
+          -1.1,
+          2.2,
+          0.0
+        ],
+        [
+          1.1,
+          1.1,
+          0.4
+        ],
+        [
+          3.1,
+          0.2,
+          1.0
+        ]
+      ]
+    },
+    {
+      "type": "slash",
+      "start": 1.05,
+      "duration": 1.35,
+      "color": "f4c430",
+      "edge": "fff9c4",
+      "style": "blade",
+      "scale": 1.06,
+      "power": 0.86,
+      "curve": [
+        [
+          3.4,
+          3.6,
+          -1.2
+        ],
+        [
+          1.1,
+          2.2,
+          0.0
+        ],
+        [
+          -1.1,
+          1.1,
+          0.4
+        ],
+        [
+          -3.1,
+          0.2,
+          1.0
+        ]
+      ]
+    },
+    {
+      "type": "slash",
+      "start": 1.45,
+      "duration": 1.35,
+      "color": "00b4d8",
+      "edge": "ffffff",
+      "style": "blade",
+      "scale": 1.1,
+      "power": 0.88,
+      "curve": [
+        [
+          -3.6,
+          0.5,
+          1.8
+        ],
+        [
+          -1.2,
+          3.4,
+          0.6
+        ],
+        [
+          1.2,
+          3.4,
+          -0.6
+        ],
+        [
+          3.6,
+          0.5,
+          -1.8
+        ]
+      ]
+    },
+    {
+      "type": "slash",
+      "start": 1.85,
+      "duration": 1.35,
+      "color": "f9ca24",
+      "edge": "ffffff",
+      "style": "blade",
+      "scale": 1.1,
+      "power": 0.88,
+      "curve": [
+        [
+          3.6,
+          0.5,
+          1.8
+        ],
+        [
+          1.2,
+          3.4,
+          0.6
+        ],
+        [
+          -1.2,
+          3.4,
+          -0.6
+        ],
+        [
+          -3.6,
+          0.5,
+          -1.8
+        ]
+      ]
+    },
+    {
+      "type": "slash",
+      "start": 2.25,
+      "duration": 1.55,
+      "color": "00f5d4",
+      "edge": "ffffff",
+      "style": "blade",
+      "scale": 1.18,
+      "power": 0.95,
+      "curve": [
+        [
+          0.0,
+          4.5,
+          -2.0
+        ],
+        [
+          2.2,
+          2.5,
+          0.0
+        ],
+        [
+          -2.2,
+          1.3,
+          0.4
+        ],
+        [
+          0.0,
+          0.25,
+          2.0
+        ]
+      ]
+    },
+    {
+      "type": "nova",
+      "start": 3.25,
+      "duration": 2.25,
+      "color": "00d2a0",
+      "edge": "ffe066",
+      "style": "sphere",
+      "position": [
+        0.0,
+        1.25,
+        0.0
+      ],
+      "scale": 1.15,
+      "power": 0.82
+    },
+    {
+      "type": "sparks",
+      "start": 3.6,
+      "duration": 2.6,
+      "color": "00b894",
+      "edge": "fff9c4",
+      "scale": 1.08,
+      "density": 1.55,
+      "power": 0.72
+    }
+  ]
+}

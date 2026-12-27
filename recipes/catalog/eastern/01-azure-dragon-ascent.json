@@ -1,0 +1,124 @@
+{
+  "format": "mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 60,
+  "samples": 4,
+  "steps": 48,
+  "seconds": 5.8,
+  "shutter": 0.72,
+  "exposure": 0.86,
+  "bloom": 0.6,
+  "background": "arena",
+  "seed": 10101,
+  "camera": {
+    "distance": 9.6,
+    "pitch": 11,
+    "orbit": 28,
+    "yaw": -8,
+    "dolly": 0.12,
+    "fov": 46,
+    "target": 1.65,
+    "shake": 0.032
+  },
+  "layers": [
+    {
+      "type": "tide",
+      "start": 0.0,
+      "duration": 2.75,
+      "color": "007a78",
+      "edge": "7fffd4",
+      "twist": 1.35,
+      "scale": 1.12,
+      "density": 1.5,
+      "power": 0.88
+    },
+    {
+      "type": "spiral",
+      "start": 0.95,
+      "duration": 2.95,
+      "color": "00b894",
+      "edge": "ffe066",
+      "style": "dragon",
+      "twist": 1.35,
+      "scale": 1.15,
+      "density": 1.35,
+      "power": 0.95,
+      "keys": [
+        {
+          "t": 0,
+          "scale": 0.78,
+          "power": 0.55
+        },
+        {
+          "t": 0.48,
+          "scale": 1.16,
+          "power": 1.12
+        },
+        {
+          "t": 1,
+          "scale": 1.02,
+          "power": 0.35
+        }
+      ]
+    },
+    {
+      "type": "slash",
+      "start": 2.05,
+      "duration": 1.55,
+      "color": "00d2a0",
+      "edge": "e8fff9",
+      "style": "blade",
+      "scale": 1.12,
+      "power": 0.88,
+      "curve": [
+        [
+          -2.8,
+          0.4,
+          0.45
+        ],
+        [
+          -1.1,
+          3.55,
+          -0.35
+        ],
+        [
+          1.45,
+          3.25,
+          0.4
+        ],
+        [
+          2.25,
+          0.18,
+          -0.25
+        ]
+      ]
+    },
+    {
+      "type": "storm",
+      "start": 2.95,
+      "duration": 2.15,
+      "color": "18a0fb",
+      "edge": "c7f9ff",
+      "style": "cage",
+      "scale": 1.02,
+      "power": 0.86,
+      "density": 1.2
+    },
+    {
+      "type": "sparks",
+      "start": 3.55,
+      "duration": 2.25,
+      "color": "00b894",
+      "edge": "e8fff9",
+      "position": [
+        0.6,
+        0.2,
+        0.0
+      ],
+      "scale": 1.02,
+      "density": 1.35,
+      "power": 0.68
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "format": "atlas",
+  "width": 256,
+  "height": 256,
+  "background": "transparent",
+  "fps": 24,
+  "columns": 8,
+  "samples": 4,
+  "steps": 48,
+  "camera": {
+    "pitch": 7,
+    "distance": 10.3
+  },
+  "layers": [
+    {
+      "type": "comet",
+      "duration": 1.72
+    },
+    {
+      "type": "inferno",
+      "start": 0.75,
+      "duration": 1.25,
+      "power": 0.84
+    }
+  ]
+}

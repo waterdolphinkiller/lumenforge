@@ -1,0 +1,104 @@
+{
+  "format": "mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 60,
+  "samples": 4,
+  "steps": 56,
+  "seconds": 5.8,
+  "shutter": 0.72,
+  "exposure": 0.84,
+  "bloom": 0.58,
+  "background": "arena",
+  "seed": 20505,
+  "camera": {
+    "distance": 9.8,
+    "pitch": 12,
+    "orbit": -18,
+    "yaw": 8,
+    "dolly": 0.09,
+    "fov": 46,
+    "target": 1.4,
+    "shake": 0.042
+  },
+  "layers": [
+    {
+      "type": "inferno",
+      "start": 0.0,
+      "duration": 2.15,
+      "color": "9a3412",
+      "edge": "fb923c",
+      "position": [
+        -2.85,
+        0,
+        0
+      ],
+      "scale": 0.68,
+      "power": 0.84
+    },
+    {
+      "type": "beam",
+      "start": 0.55,
+      "duration": 3.15,
+      "color": "ea580c",
+      "edge": "fde047",
+      "style": "default",
+      "position": [
+        0,
+        0.0,
+        0
+      ],
+      "scale": 0.95,
+      "twist": 1.45,
+      "density": 1.35,
+      "power": 0.96,
+      "keys": [
+        {
+          "t": 0,
+          "power": 0.35
+        },
+        {
+          "t": 0.32,
+          "power": 1.2
+        },
+        {
+          "t": 0.74,
+          "power": 0.68
+        },
+        {
+          "t": 1,
+          "power": 0.0
+        }
+      ]
+    },
+    {
+      "type": "inferno",
+      "start": 1.55,
+      "duration": 3.55,
+      "color": "dc2626",
+      "edge": "fbbf24",
+      "position": [
+        2.85,
+        0,
+        0.2
+      ],
+      "scale": 1.14,
+      "power": 0.88
+    },
+    {
+      "type": "sparks",
+      "start": 2.15,
+      "duration": 3.65,
+      "color": "ea580c",
+      "edge": "fef08a",
+      "position": [
+        2.85,
+        0.45,
+        0.2
+      ],
+      "scale": 1.05,
+      "density": 1.65,
+      "power": 0.74
+    }
+  ]
+}

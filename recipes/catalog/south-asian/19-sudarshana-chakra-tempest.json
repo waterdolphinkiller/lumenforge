@@ -1,0 +1,123 @@
+{
+  "format": "mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 60,
+  "samples": 4,
+  "steps": 48,
+  "seconds": 5.8,
+  "shutter": 0.72,
+  "exposure": 0.83,
+  "bloom": 0.58,
+  "background": "arena",
+  "seed": 30101,
+  "camera": {
+    "distance": 9.4,
+    "pitch": 18,
+    "orbit": 36,
+    "yaw": 0,
+    "dolly": 0.09,
+    "fov": 46,
+    "target": 1.55,
+    "shake": 0.03
+  },
+  "layers": [
+    {
+      "type": "eclipse",
+      "start": 0.0,
+      "duration": 3.9,
+      "color": "ea580c",
+      "edge": "fde047",
+      "style": "ring",
+      "pitch": 85,
+      "scale": 1.16,
+      "twist": 3.1,
+      "power": 0.92,
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0,
+          "scale": 0.78
+        },
+        {
+          "t": 0.5,
+          "angle": 360,
+          "scale": 1.2
+        },
+        {
+          "t": 1,
+          "angle": 720,
+          "scale": 1.0
+        }
+      ]
+    },
+    {
+      "type": "spiral",
+      "start": 0.75,
+      "duration": 2.75,
+      "color": "f97316",
+      "edge": "fef08a",
+      "style": "vortex",
+      "twist": 2.4,
+      "scale": 1.04,
+      "power": 0.76
+    },
+    {
+      "type": "slash",
+      "start": 1.85,
+      "duration": 1.65,
+      "color": "ff6d00",
+      "edge": "ffffff",
+      "style": "blade",
+      "scale": 1.12,
+      "power": 0.9,
+      "curve": [
+        [
+          -3.5,
+          2.2,
+          0.5
+        ],
+        [
+          -1.1,
+          2.8,
+          1.5
+        ],
+        [
+          1.1,
+          1.6,
+          -1.5
+        ],
+        [
+          3.5,
+          1.2,
+          -0.5
+        ]
+      ]
+    },
+    {
+      "type": "nova",
+      "start": 3.15,
+      "duration": 2.35,
+      "color": "f59e0b",
+      "edge": "fffbeb",
+      "style": "sphere",
+      "position": [
+        0,
+        1.58,
+        0
+      ],
+      "scale": 1.2,
+      "power": 0.82
+    },
+    {
+      "type": "sparks",
+      "start": 3.35,
+      "duration": 2.45,
+      "color": "ea580c",
+      "edge": "fef08a",
+      "scale": 1.02,
+      "density": 1.45,
+      "power": 0.7
+    }
+  ]
+}

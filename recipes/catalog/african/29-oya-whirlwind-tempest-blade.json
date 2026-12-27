@@ -1,0 +1,127 @@
+{
+  "format": "mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 60,
+  "samples": 4,
+  "steps": 48,
+  "seconds": 5.8,
+  "shutter": 0.72,
+  "exposure": 0.85,
+  "bloom": 0.6,
+  "background": "arena",
+  "seed": 40303,
+  "camera": {
+    "distance": 9.6,
+    "pitch": 13,
+    "orbit": -34,
+    "yaw": 8,
+    "dolly": 0.11,
+    "fov": 46,
+    "target": 1.55,
+    "shake": 0.042
+  },
+  "layers": [
+    {
+      "type": "spiral",
+      "start": 0.0,
+      "duration": 3.55,
+      "color": "6b21a8",
+      "edge": "f0abfc",
+      "style": "vortex",
+      "twist": 3.4,
+      "scale": 1.16,
+      "density": 1.4,
+      "power": 0.88
+    },
+    {
+      "type": "slash",
+      "start": 0.85,
+      "duration": 1.45,
+      "color": "9333ea",
+      "edge": "fae8ff",
+      "style": "blade",
+      "scale": 1.1,
+      "power": 0.88,
+      "curve": [
+        [
+          -3.4,
+          2.8,
+          0.6
+        ],
+        [
+          -1.1,
+          2.0,
+          1.4
+        ],
+        [
+          1.1,
+          1.3,
+          -1.4
+        ],
+        [
+          3.4,
+          0.8,
+          -0.5
+        ]
+      ]
+    },
+    {
+      "type": "slash",
+      "start": 1.75,
+      "duration": 1.45,
+      "color": "a855f7",
+      "edge": "ffffff",
+      "style": "blade",
+      "scale": 1.12,
+      "power": 0.9,
+      "curve": [
+        [
+          3.4,
+          0.8,
+          0.6
+        ],
+        [
+          1.1,
+          1.8,
+          -1.4
+        ],
+        [
+          -1.1,
+          2.4,
+          1.4
+        ],
+        [
+          -3.4,
+          3.1,
+          -0.5
+        ]
+      ]
+    },
+    {
+      "type": "storm",
+      "start": 2.55,
+      "duration": 2.45,
+      "color": "7e22ce",
+      "edge": "e9d5ff",
+      "style": "cage",
+      "scale": 1.06,
+      "power": 0.88
+    },
+    {
+      "type": "nova",
+      "start": 3.45,
+      "duration": 2.35,
+      "color": "a855f7",
+      "edge": "ffffff",
+      "style": "sphere",
+      "position": [
+        0,
+        1.3,
+        0
+      ],
+      "scale": 1.16,
+      "power": 0.8
+    }
+  ]
+}

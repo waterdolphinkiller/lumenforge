@@ -1,0 +1,223 @@
+{
+  "format": "mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "samples": 4,
+  "steps": 64,
+  "seconds": 7.0,
+  "shutter": 0.76,
+  "exposure": 0.82,
+  "bloom": 0.58,
+  "background": "black",
+  "seed": 71717,
+  "camera": {
+    "distance": 10.6,
+    "pitch": 16,
+    "orbit": 52,
+    "yaw": 0,
+    "dolly": -0.1,
+    "fov": 50,
+    "target": 1.58,
+    "shake": 0.032
+  },
+  "layers": [
+    {
+      "type": "sanctum",
+      "start": 0.0,
+      "duration": 3.95,
+      "color": "1d4ed8",
+      "edge": "fbbf24",
+      "style": "portal",
+      "pitch": 90,
+      "position": [
+        0,
+        1.58,
+        0
+      ],
+      "scale": 0.92,
+      "twist": 1.9,
+      "power": 0.82
+    },
+    {
+      "type": "eclipse",
+      "start": 0.15,
+      "duration": 3.85,
+      "color": "3b82f6",
+      "edge": "fde047",
+      "style": "ring",
+      "pitch": 10,
+      "angle": 0,
+      "scale": 1.28,
+      "twist": 2.2,
+      "power": 0.9,
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0,
+          "power": 0.7
+        },
+        {
+          "t": 0.55,
+          "angle": 360,
+          "power": 1.15
+        },
+        {
+          "t": 0.72,
+          "angle": 360,
+          "power": 0.35
+        },
+        {
+          "t": 0.88,
+          "angle": 540,
+          "power": 1.2
+        },
+        {
+          "t": 1,
+          "angle": 540,
+          "power": 0.0
+        }
+      ]
+    },
+    {
+      "type": "eclipse",
+      "start": 0.25,
+      "duration": 3.75,
+      "color": "f59e0b",
+      "edge": "93c5fd",
+      "style": "ring",
+      "pitch": 24,
+      "angle": 60,
+      "scale": 1.22,
+      "twist": -2.4,
+      "power": 0.9,
+      "keys": [
+        {
+          "t": 0,
+          "angle": 60,
+          "power": 0.7
+        },
+        {
+          "t": 0.55,
+          "angle": -300,
+          "power": 1.15
+        },
+        {
+          "t": 0.72,
+          "angle": -300,
+          "power": 0.35
+        },
+        {
+          "t": 0.88,
+          "angle": -480,
+          "power": 1.2
+        },
+        {
+          "t": 1,
+          "angle": -480,
+          "power": 0.0
+        }
+      ]
+    },
+    {
+      "type": "eclipse",
+      "start": 0.35,
+      "duration": 3.65,
+      "color": "60a5fa",
+      "edge": "ffffff",
+      "style": "ring",
+      "pitch": 24,
+      "angle": -60,
+      "scale": 1.14,
+      "twist": 2.8,
+      "power": 0.86,
+      "keys": [
+        {
+          "t": 0,
+          "angle": -60,
+          "power": 0.7
+        },
+        {
+          "t": 0.55,
+          "angle": 300,
+          "power": 1.1
+        },
+        {
+          "t": 0.72,
+          "angle": 300,
+          "power": 0.35
+        },
+        {
+          "t": 0.88,
+          "angle": 480,
+          "power": 1.15
+        },
+        {
+          "t": 1,
+          "angle": 480,
+          "power": 0.0
+        }
+      ]
+    },
+    {
+      "type": "glacier",
+      "start": 3.65,
+      "duration": 2.85,
+      "color": "3b82f6",
+      "edge": "fef08a",
+      "position": [
+        -2.1,
+        0,
+        0.4
+      ],
+      "scale": 1.08,
+      "density": 1.45,
+      "power": 0.84
+    },
+    {
+      "type": "glacier",
+      "start": 3.65,
+      "duration": 2.85,
+      "color": "3b82f6",
+      "edge": "fef08a",
+      "position": [
+        2.1,
+        0,
+        -0.4
+      ],
+      "scale": 1.08,
+      "density": 1.45,
+      "power": 0.84
+    },
+    {
+      "type": "nova",
+      "start": 3.95,
+      "duration": 2.65,
+      "color": "93c5fd",
+      "edge": "fde047",
+      "style": "slice",
+      "position": [
+        0,
+        1.58,
+        0
+      ],
+      "scale": 1.52,
+      "power": 0.86
+    },
+    {
+      "type": "sparks",
+      "start": 4.15,
+      "duration": 2.85,
+      "color": "f59e0b",
+      "edge": "93c5fd",
+      "position": [
+        0,
+        0.5,
+        0
+      ],
+      "scale": 1.32,
+      "density": 1.9,
+      "power": 0.76
+    }
+  ]
+}

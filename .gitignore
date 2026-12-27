@@ -1,0 +1,31 @@
+# Build & compiled binaries
+build/
+bin/
+*.exe
+*.dll
+*.pdb
+*.obj
+*.o
+*.a
+*.lib
+packed.hpp
+
+# Render outputs
+renders/
+LumenForge-renders/
+lf-*/
+ffmpeg.log
+
+# Python / tests
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors & OS
+.vscode/
+.vs/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

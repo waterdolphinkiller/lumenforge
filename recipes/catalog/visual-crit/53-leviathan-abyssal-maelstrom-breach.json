@@ -1,0 +1,163 @@
+{
+  "format": "mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "samples": 4,
+  "steps": 64,
+  "seconds": 7.0,
+  "shutter": 0.76,
+  "exposure": 0.82,
+  "bloom": 0.58,
+  "background": "arena",
+  "seed": 70303,
+  "camera": {
+    "distance": 11.2,
+    "pitch": 10,
+    "orbit": 38,
+    "yaw": -12,
+    "dolly": 0.2,
+    "fov": 54,
+    "target": 1.65,
+    "shake": 0.052
+  },
+  "layers": [
+    {
+      "type": "tide",
+      "start": 0.0,
+      "duration": 2.85,
+      "color": "005f73",
+      "edge": "94d2bd",
+      "position": [
+        -1.5,
+        0,
+        0
+      ],
+      "to": [
+        0.5,
+        0,
+        0
+      ],
+      "twist": 1.5,
+      "scale": 1.36,
+      "density": 1.6,
+      "power": 0.84
+    },
+    {
+      "type": "tide",
+      "start": 0.2,
+      "duration": 2.8,
+      "color": "0284c7",
+      "edge": "a5f3fc",
+      "position": [
+        1.5,
+        0,
+        -0.4
+      ],
+      "to": [
+        -0.5,
+        0,
+        0.2
+      ],
+      "twist": -1.5,
+      "scale": 1.34,
+      "density": 1.55,
+      "power": 0.82
+    },
+    {
+      "type": "spiral",
+      "start": 0.85,
+      "duration": 2.95,
+      "color": "0ea5e9",
+      "edge": "e0f2fe",
+      "style": "vortex",
+      "twist": 3.2,
+      "scale": 1.32,
+      "density": 1.55,
+      "power": 0.86
+    },
+    {
+      "type": "slash",
+      "start": 2.25,
+      "duration": 1.55,
+      "color": "00e5ff",
+      "edge": "ffffff",
+      "style": "blade",
+      "scale": 1.34,
+      "power": 0.96,
+      "curve": [
+        [
+          -3.8,
+          0.4,
+          0.8
+        ],
+        [
+          -1.2,
+          4.4,
+          -0.2
+        ],
+        [
+          1.4,
+          4.2,
+          -0.5
+        ],
+        [
+          3.8,
+          0.6,
+          0.3
+        ]
+      ]
+    },
+    {
+      "type": "comet",
+      "start": 2.85,
+      "duration": 1.9,
+      "color": "0284c7",
+      "edge": "fef08a",
+      "style": "drop",
+      "scale": 1.26,
+      "power": 0.96
+    },
+    {
+      "type": "storm",
+      "start": 3.65,
+      "duration": 2.5,
+      "color": "38bdf8",
+      "edge": "e0f2fe",
+      "style": "cage",
+      "scale": 1.22,
+      "power": 0.86,
+      "density": 1.35
+    },
+    {
+      "type": "nova",
+      "start": 3.75,
+      "duration": 2.55,
+      "color": "06b6d4",
+      "edge": "ffffff",
+      "style": "sphere",
+      "position": [
+        0,
+        1.4,
+        0
+      ],
+      "scale": 1.45,
+      "power": 0.8
+    },
+    {
+      "type": "sparks",
+      "start": 4.1,
+      "duration": 2.9,
+      "color": "0284c7",
+      "edge": "bae6fd",
+      "position": [
+        0,
+        0.5,
+        0
+      ],
+      "scale": 1.25,
+      "density": 1.8,
+      "power": 0.74
+    }
+  ]
+}

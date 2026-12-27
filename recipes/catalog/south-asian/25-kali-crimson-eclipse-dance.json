@@ -1,0 +1,157 @@
+{
+  "format": "mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 60,
+  "samples": 4,
+  "steps": 48,
+  "seconds": 5.8,
+  "shutter": 0.72,
+  "exposure": 0.85,
+  "bloom": 0.6,
+  "background": "black",
+  "seed": 30707,
+  "camera": {
+    "distance": 9.5,
+    "pitch": 13,
+    "orbit": 26,
+    "yaw": -6,
+    "dolly": 0.1,
+    "fov": 46,
+    "target": 1.55,
+    "shake": 0.036
+  },
+  "layers": [
+    {
+      "type": "eclipse",
+      "start": 0.0,
+      "duration": 3.85,
+      "color": "881337",
+      "edge": "fb7185",
+      "position": [
+        0,
+        0,
+        -0.4
+      ],
+      "angle": -14,
+      "scale": 1.12,
+      "power": 0.9
+    },
+    {
+      "type": "slash",
+      "start": 0.65,
+      "duration": 1.4,
+      "color": "e11d48",
+      "edge": "ffe4e6",
+      "style": "blade",
+      "scale": 1.1,
+      "power": 0.88,
+      "curve": [
+        [
+          -3.4,
+          3.4,
+          0.3
+        ],
+        [
+          -0.9,
+          1.8,
+          0.6
+        ],
+        [
+          1.2,
+          1.2,
+          -0.3
+        ],
+        [
+          3.4,
+          0.3,
+          0.1
+        ]
+      ]
+    },
+    {
+      "type": "slash",
+      "start": 1.35,
+      "duration": 1.4,
+      "color": "be123c",
+      "edge": "fde047",
+      "style": "blade",
+      "scale": 1.1,
+      "power": 0.88,
+      "curve": [
+        [
+          3.4,
+          3.4,
+          0.3
+        ],
+        [
+          0.9,
+          1.8,
+          0.6
+        ],
+        [
+          -1.2,
+          1.2,
+          -0.3
+        ],
+        [
+          -3.4,
+          0.3,
+          0.1
+        ]
+      ]
+    },
+    {
+      "type": "slash",
+      "start": 2.05,
+      "duration": 1.5,
+      "color": "ff1744",
+      "edge": "ffffff",
+      "style": "blade",
+      "scale": 1.16,
+      "power": 0.94,
+      "curve": [
+        [
+          -3.6,
+          1.1,
+          -0.4
+        ],
+        [
+          -1.1,
+          2.9,
+          0.5
+        ],
+        [
+          1.1,
+          2.9,
+          0.5
+        ],
+        [
+          3.6,
+          1.1,
+          -0.4
+        ]
+      ]
+    },
+    {
+      "type": "storm",
+      "start": 3.05,
+      "duration": 2.35,
+      "color": "e11d48",
+      "edge": "fda4af",
+      "style": "rift",
+      "scale": 0.98,
+      "power": 0.88
+    },
+    {
+      "type": "sparks",
+      "start": 3.4,
+      "duration": 2.4,
+      "color": "9f1239",
+      "edge": "fde047",
+      "scale": 0.98,
+      "density": 1.4,
+      "power": 0.7
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+[mcp_servers.lumenforge]
+command = "C:/path/to/LumenForge/bin/lumen.exe"
+args = ["mcp", "--out", "C:/path/to/LumenForge-renders"]
+tool_timeout_sec = 600

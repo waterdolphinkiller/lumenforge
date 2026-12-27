@@ -1,0 +1,118 @@
+{
+  "format": "mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 60,
+  "samples": 4,
+  "steps": 48,
+  "seconds": 5.8,
+  "shutter": 0.72,
+  "exposure": 0.85,
+  "bloom": 0.58,
+  "background": "arena",
+  "seed": 50303,
+  "camera": {
+    "distance": 9.8,
+    "pitch": 15,
+    "orbit": 24,
+    "yaw": -6,
+    "dolly": 0.09,
+    "fov": 46,
+    "target": 1.5,
+    "shake": 0.025
+  },
+  "layers": [
+    {
+      "type": "sanctum",
+      "start": 0.0,
+      "duration": 3.45,
+      "color": "10b981",
+      "edge": "a78bfa",
+      "style": "pillars",
+      "scale": 1.18,
+      "twist": 0.8,
+      "power": 0.8
+    },
+    {
+      "type": "glacier",
+      "start": 0.85,
+      "duration": 3.15,
+      "color": "0284c7",
+      "edge": "e0f7fa",
+      "scale": 1.15,
+      "density": 1.45,
+      "power": 0.92,
+      "keys": [
+        {
+          "t": 0,
+          "scale": 0.78
+        },
+        {
+          "t": 0.45,
+          "scale": 1.1
+        },
+        {
+          "t": 1,
+          "scale": 0.95
+        }
+      ]
+    },
+    {
+      "type": "slash",
+      "start": 2.2,
+      "duration": 1.55,
+      "color": "34d399",
+      "edge": "ffffff",
+      "style": "blade",
+      "scale": 1.1,
+      "power": 0.88,
+      "curve": [
+        [
+          -3.4,
+          2.8,
+          0.4
+        ],
+        [
+          -1.1,
+          1.6,
+          0.6
+        ],
+        [
+          1.2,
+          1.2,
+          -0.3
+        ],
+        [
+          3.4,
+          0.4,
+          0.2
+        ]
+      ]
+    },
+    {
+      "type": "nova",
+      "start": 3.1,
+      "duration": 2.25,
+      "color": "38bdf8",
+      "edge": "e0f2fe",
+      "style": "slice",
+      "position": [
+        0,
+        1.2,
+        0
+      ],
+      "scale": 1.16,
+      "power": 0.82
+    },
+    {
+      "type": "sparks",
+      "start": 3.35,
+      "duration": 2.45,
+      "color": "34d399",
+      "edge": "f0f9ff",
+      "scale": 1.02,
+      "density": 1.5,
+      "power": 0.7
+    }
+  ]
+}

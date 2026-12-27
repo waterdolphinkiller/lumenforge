@@ -1,0 +1,52 @@
+{
+  "format": "mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 60,
+  "seconds": 4.2,
+  "samples": 4,
+  "seed": 856,
+  "shutter": 0.68,
+  "camera": {
+    "orbit": 26,
+    "pitch": 16,
+    "distance": 8.7,
+    "dolly": 0.06
+  },
+  "layers": [
+    {
+      "type": "tide",
+      "duration": 2.75,
+      "scale": 1.16,
+      "density": 1.63
+    },
+    {
+      "type": "storm",
+      "start": 1.39,
+      "duration": 1.03,
+      "power": 0.51,
+      "color": "0966ec",
+      "edge": "62e8ea"
+    },
+    {
+      "type": "glacier",
+      "start": 1.72,
+      "duration": 2.46,
+      "seed": 833,
+      "keys": [
+        {
+          "t": 0,
+          "scale": 0.86
+        },
+        {
+          "t": 0.47,
+          "scale": 1.04
+        },
+        {
+          "t": 1,
+          "scale": 1
+        }
+      ]
+    }
+  ]
+}

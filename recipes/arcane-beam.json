@@ -1,0 +1,65 @@
+{
+  "format": "mp4",
+  "width": 1280,
+  "height": 720,
+  "seconds": 3.5,
+  "fps": 60,
+  "samples": 4,
+  "camera": {
+    "distance": 8.7,
+    "pitch": 8,
+    "orbit": 10
+  },
+  "layers": [
+    {
+      "type": "sanctum",
+      "position": [
+        -2.6,
+        0.25,
+        0
+      ],
+      "scale": 0.52,
+      "color": "712df0",
+      "edge": "ae71fe",
+      "duration": 1.8
+    },
+    {
+      "type": "beam",
+      "start": 0.64,
+      "duration": 2.4,
+      "scale": 0.84,
+      "density": 1.16,
+      "keys": [
+        {
+          "t": 0,
+          "power": 0.32
+        },
+        {
+          "t": 0.35,
+          "power": 1.15
+        },
+        {
+          "t": 0.7,
+          "power": 0.57
+        },
+        {
+          "t": 1,
+          "power": 0
+        }
+      ]
+    },
+    {
+      "type": "sparks",
+      "start": 1.49,
+      "duration": 2,
+      "scale": 0.7,
+      "position": [
+        2.62,
+        0.87,
+        0
+      ],
+      "edge": "fee2ff",
+      "power": 0.69
+    }
+  ]
+}

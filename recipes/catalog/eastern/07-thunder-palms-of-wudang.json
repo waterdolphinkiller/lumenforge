@@ -1,0 +1,122 @@
+{
+  "format": "mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 60,
+  "samples": 4,
+  "steps": 48,
+  "seconds": 5.6,
+  "shutter": 0.72,
+  "exposure": 0.85,
+  "bloom": 0.58,
+  "background": "arena",
+  "seed": 10707,
+  "camera": {
+    "distance": 9.6,
+    "pitch": 12,
+    "orbit": 18,
+    "yaw": -8,
+    "dolly": 0.08,
+    "fov": 44,
+    "target": 1.45,
+    "shake": 0.032
+  },
+  "layers": [
+    {
+      "type": "sanctum",
+      "start": 0.0,
+      "duration": 2.35,
+      "color": "1d4ed8",
+      "edge": "a5b4fc",
+      "style": "portal",
+      "pitch": 90,
+      "position": [
+        -2.75,
+        1.4,
+        0.0
+      ],
+      "scale": 0.68,
+      "twist": 1.4,
+      "power": 0.92
+    },
+    {
+      "type": "storm",
+      "start": 0.35,
+      "duration": 1.65,
+      "color": "0284c7",
+      "edge": "a5f3fc",
+      "style": "cage",
+      "position": [
+        -2.75,
+        0.0,
+        0.0
+      ],
+      "scale": 0.68,
+      "power": 0.84
+    },
+    {
+      "type": "beam",
+      "start": 1.25,
+      "duration": 2.45,
+      "color": "00a8ff",
+      "edge": "e0f7fa",
+      "style": "lance",
+      "position": [
+        0,
+        1.4,
+        0
+      ],
+      "scale": 0.92,
+      "twist": 1.6,
+      "density": 1.25,
+      "power": 0.95,
+      "keys": [
+        {
+          "t": 0,
+          "power": 0.4
+        },
+        {
+          "t": 0.32,
+          "power": 1.15
+        },
+        {
+          "t": 0.72,
+          "power": 0.65
+        },
+        {
+          "t": 1,
+          "power": 0.0
+        }
+      ]
+    },
+    {
+      "type": "storm",
+      "start": 2.05,
+      "duration": 2.2,
+      "color": "6366f1",
+      "edge": "e0f2fe",
+      "position": [
+        2.75,
+        0.0,
+        0.0
+      ],
+      "scale": 0.92,
+      "power": 0.88
+    },
+    {
+      "type": "sparks",
+      "start": 2.45,
+      "duration": 3.15,
+      "color": "38bdf8",
+      "edge": "fef08a",
+      "position": [
+        2.75,
+        0.4,
+        0.0
+      ],
+      "scale": 0.88,
+      "density": 1.45,
+      "power": 0.72
+    }
+  ]
+}

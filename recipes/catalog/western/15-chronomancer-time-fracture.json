@@ -1,0 +1,125 @@
+{
+  "format": "mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 60,
+  "samples": 4,
+  "steps": 48,
+  "seconds": 6.0,
+  "shutter": 0.72,
+  "exposure": 0.86,
+  "bloom": 0.6,
+  "background": "black",
+  "seed": 20606,
+  "camera": {
+    "distance": 9.6,
+    "pitch": 15,
+    "orbit": 32,
+    "yaw": 0,
+    "dolly": -0.06,
+    "fov": 44,
+    "target": 1.6,
+    "shake": 0.02
+  },
+  "layers": [
+    {
+      "type": "sanctum",
+      "start": 0.0,
+      "duration": 3.35,
+      "color": "1d4ed8",
+      "edge": "fde047",
+      "style": "portal",
+      "pitch": 90,
+      "position": [
+        0,
+        1.58,
+        -0.2
+      ],
+      "scale": 1.05,
+      "twist": 1.2,
+      "power": 0.86
+    },
+    {
+      "type": "eclipse",
+      "start": 0.35,
+      "duration": 3.45,
+      "color": "2563eb",
+      "edge": "fef08a",
+      "style": "ring",
+      "pitch": 12,
+      "angle": 20,
+      "scale": 1.08,
+      "twist": 2.2,
+      "power": 0.88,
+      "keys": [
+        {
+          "t": 0,
+          "angle": 0,
+          "scale": 0.82,
+          "power": 0.72
+        },
+        {
+          "t": 0.5,
+          "angle": 240,
+          "scale": 1.1,
+          "power": 1.12
+        },
+        {
+          "t": 0.68,
+          "angle": 240,
+          "scale": 0.95,
+          "power": 0.4
+        },
+        {
+          "t": 1,
+          "angle": 420,
+          "scale": 1.18,
+          "power": 0.2
+        }
+      ]
+    },
+    {
+      "type": "glacier",
+      "start": 3.0,
+      "duration": 2.75,
+      "color": "38bdf8",
+      "edge": "fef08a",
+      "position": [
+        -1.65,
+        0,
+        0.3
+      ],
+      "scale": 0.9,
+      "power": 0.85
+    },
+    {
+      "type": "glacier",
+      "start": 3.0,
+      "duration": 2.75,
+      "color": "38bdf8",
+      "edge": "fef08a",
+      "position": [
+        1.65,
+        0,
+        -0.3
+      ],
+      "scale": 0.9,
+      "power": 0.85
+    },
+    {
+      "type": "nova",
+      "start": 3.35,
+      "duration": 2.65,
+      "color": "60a5fa",
+      "edge": "fde047",
+      "style": "slice",
+      "position": [
+        0,
+        1.58,
+        0
+      ],
+      "scale": 1.22,
+      "power": 0.84
+    }
+  ]
+}

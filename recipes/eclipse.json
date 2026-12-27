@@ -1,0 +1,29 @@
+{
+  "format": "png",
+  "width": 1920,
+  "height": 1080,
+  "time": 1.66,
+  "samples": 8,
+  "layers": [
+    {
+      "type": "eclipse",
+      "duration": 3.3,
+      "scale": 1.15,
+      "twist": 1.21,
+      "keys": [
+        {
+          "t": 0,
+          "angle": 9
+        },
+        {
+          "t": 0.54,
+          "angle": -7
+        },
+        {
+          "t": 1,
+          "angle": -18
+        }
+      ]
+    }
+  ]
+}

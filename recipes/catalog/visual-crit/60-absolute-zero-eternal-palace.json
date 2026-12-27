@@ -1,0 +1,156 @@
+{
+  "format": "mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "samples": 4,
+  "steps": 64,
+  "seconds": 7.0,
+  "shutter": 0.76,
+  "exposure": 0.82,
+  "bloom": 0.56,
+  "background": "arena",
+  "seed": 71010,
+  "camera": {
+    "distance": 10.8,
+    "pitch": 15,
+    "orbit": -36,
+    "yaw": 10,
+    "dolly": 0.15,
+    "fov": 52,
+    "target": 1.55,
+    "shake": 0.036
+  },
+  "layers": [
+    {
+      "type": "spiral",
+      "start": 0.0,
+      "duration": 2.95,
+      "color": "0284c7",
+      "edge": "e0f7fa",
+      "style": "vortex",
+      "twist": 2.9,
+      "scale": 1.3,
+      "density": 1.5,
+      "power": 0.8
+    },
+    {
+      "type": "eclipse",
+      "start": 0.25,
+      "duration": 4.15,
+      "color": "0ea5e9",
+      "edge": "f0f9ff",
+      "style": "ring",
+      "pitch": 70,
+      "position": [
+        0,
+        0.4,
+        -1.2
+      ],
+      "scale": 1.16,
+      "power": 0.84
+    },
+    {
+      "type": "glacier",
+      "start": 1.0,
+      "duration": 2.95,
+      "color": "0369a1",
+      "edge": "e0f7fa",
+      "scale": 1.08,
+      "density": 1.45,
+      "power": 0.88
+    },
+    {
+      "type": "glacier",
+      "start": 1.55,
+      "duration": 2.95,
+      "color": "0284c7",
+      "edge": "bae6fd",
+      "position": [
+        -2.2,
+        0,
+        0.7
+      ],
+      "scale": 1.12,
+      "density": 1.4,
+      "power": 0.84
+    },
+    {
+      "type": "glacier",
+      "start": 2.1,
+      "duration": 2.95,
+      "color": "0284c7",
+      "edge": "bae6fd",
+      "position": [
+        2.2,
+        0,
+        -0.7
+      ],
+      "scale": 1.12,
+      "density": 1.4,
+      "power": 0.84
+    },
+    {
+      "type": "slash",
+      "start": 3.45,
+      "duration": 1.6,
+      "color": "67e8f9",
+      "edge": "ffffff",
+      "style": "blade",
+      "scale": 1.28,
+      "power": 0.94,
+      "curve": [
+        [
+          -4.0,
+          3.2,
+          0.5
+        ],
+        [
+          -1.2,
+          1.6,
+          0.9
+        ],
+        [
+          1.4,
+          1.2,
+          -0.5
+        ],
+        [
+          4.0,
+          0.4,
+          0.2
+        ]
+      ]
+    },
+    {
+      "type": "nova",
+      "start": 4.15,
+      "duration": 2.55,
+      "color": "38bdf8",
+      "edge": "ffffff",
+      "style": "slice",
+      "position": [
+        0,
+        1.4,
+        0
+      ],
+      "scale": 1.45,
+      "power": 0.84
+    },
+    {
+      "type": "sparks",
+      "start": 4.35,
+      "duration": 2.65,
+      "color": "0ea5e9",
+      "edge": "f0f9ff",
+      "position": [
+        0,
+        0.5,
+        0
+      ],
+      "scale": 1.32,
+      "density": 1.85,
+      "power": 0.76
+    }
+  ]
+}

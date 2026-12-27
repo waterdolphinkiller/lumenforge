@@ -1,0 +1,100 @@
+{
+  "format": "mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 60,
+  "samples": 4,
+  "steps": 48,
+  "seconds": 5.8,
+  "shutter": 0.72,
+  "exposure": 0.84,
+  "bloom": 0.58,
+  "background": "arena",
+  "seed": 40606,
+  "camera": {
+    "distance": 10.0,
+    "pitch": 13,
+    "orbit": 24,
+    "yaw": 0,
+    "dolly": 0.1,
+    "fov": 48,
+    "target": 1.45,
+    "shake": 0.04
+  },
+  "layers": [
+    {
+      "type": "glacier",
+      "start": 0.0,
+      "duration": 3.0,
+      "color": "0284c7",
+      "edge": "e0f7fa",
+      "position": [
+        -2.35,
+        0,
+        0
+      ],
+      "to": [
+        -0.15,
+        0,
+        0
+      ],
+      "scale": 1.06,
+      "density": 1.4,
+      "power": 0.88
+    },
+    {
+      "type": "inferno",
+      "start": 0.15,
+      "duration": 3.05,
+      "color": "dc2626",
+      "edge": "fbbf24",
+      "position": [
+        2.35,
+        0,
+        0
+      ],
+      "to": [
+        0.15,
+        0,
+        0
+      ],
+      "scale": 1.06,
+      "power": 0.86
+    },
+    {
+      "type": "storm",
+      "start": 1.95,
+      "duration": 2.3,
+      "color": "38bdf8",
+      "edge": "fde047",
+      "style": "cage",
+      "scale": 1.0,
+      "power": 0.82
+    },
+    {
+      "type": "nova",
+      "start": 2.45,
+      "duration": 2.35,
+      "color": "e0f2fe",
+      "edge": "fb923c",
+      "style": "sphere",
+      "position": [
+        0,
+        1.2,
+        0
+      ],
+      "scale": 1.22,
+      "power": 0.82
+    },
+    {
+      "type": "sparks",
+      "start": 3.15,
+      "duration": 2.65,
+      "color": "0ea5e9",
+      "edge": "fb923c",
+      "scale": 1.04,
+      "density": 1.5,
+      "power": 0.72
+    }
+  ]
+}
