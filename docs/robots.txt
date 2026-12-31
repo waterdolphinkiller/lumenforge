@@ -6,22 +6,43 @@ Content-Signal: search=yes, ai-input=yes, ai-train=yes
 User-agent: Googlebot
 Allow: /
 
+User-agent: Bingbot
+Allow: /
+
 User-agent: Google-Extended
 Allow: /
 
 User-agent: OAI-SearchBot
 Allow: /
 
-User-agent: Claude-SearchBot
+User-agent: ChatGPT-User
 Allow: /
 
 User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
 Allow: /
 
 User-agent: GPTBot
 Allow: /
 
 User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Meta-WebIndexer
+Allow: /
+
+User-agent: DuckAssistBot
 Allow: /
 
 User-agent: Amazonbot
@@ -31,3 +52,4 @@ User-agent: Meta-ExternalAgent
 Allow: /
 
 Sitemap: https://waterdolphinkiller.github.io/lumenforge/sitemap.xml
+Sitemap: https://waterdolphinkiller.github.io/lumenforge/video-sitemap.xml

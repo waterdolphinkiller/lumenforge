@@ -1,0 +1,700 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://waterdolphinkiller.github.io/lumenforge/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/01-azure-dragon-ascent.webp</video:thumbnail_loc>
+      <video:title>LumenForge #01: Azure Dragon Ascent (青龙出海)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/eastern/01-azure-dragon-ascent.json (5 layers, 5.8s, recipe 1280x720@60fps, primitives: tide, spiral, slash, storm, sparks). 苍翠海潮盘旋托起青龙螺旋升空，双爪裂空引动天雷与水雾余韵。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/01-azure-dragon-ascent.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/02-vermilion-bird-rebirth.webp</video:thumbnail_loc>
+      <video:title>LumenForge #02: Vermilion Bird Rebirth (朱雀焚天)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/eastern/02-vermilion-bird-rebirth.json (6 layers, 5.6s, recipe 1280x720@60fps, primitives: sanctum, slash, eclipse, inferno, sparks). 赤金双翼弧斩展翅蓄势，烈焰羽翼卷起涅槃爆裂与漫天余烬。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/02-vermilion-bird-rebirth.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/03-nine-heavens-sword-array.webp</video:thumbnail_loc>
+      <video:title>LumenForge #03: Nine-Heavens Sword Array (九天剑阵)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/eastern/03-nine-heavens-sword-array.json (8 layers, 6.2s, recipe 1280x720@60fps, primitives: sanctum, slash, nova, sparks). 精密八芒星阵展开，五道不同方位的锋锐 blade 剑光交叉贯穿中心，引爆等离子球壳震波与星雨。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/03-nine-heavens-sword-array.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/04-taiji-yin-yang-reversal.webp</video:thumbnail_loc>
+      <video:title>LumenForge #04: Taiji Yin-Yang Reversal (太极两仪逆转)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/eastern/04-taiji-yin-yang-reversal.json (5 layers, 6.0s, recipe 1280x720@60fps, primitives: spiral, eclipse, nova, sparks). 蓝金双旋臂星系逆向盘旋，正对镜头的镂空太极星环经关键帧逆转停顿后爆裂十字耀斑。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/04-taiji-yin-yang-reversal.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/05-kunpeng-abyssal-leap.webp</video:thumbnail_loc>
+      <video:title>LumenForge #05: Kunpeng Abyssal Leap (鲲鹏破渊)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/eastern/05-kunpeng-abyssal-leap.json (5 layers, 6.2s, recipe 1280x720@60fps, primitives: tide, spiral, slash, comet, storm). 北冥怒涛卷起水柱冲天，化鹏展翼挥出巨弧并撕裂云层引发高空雷暴。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/05-kunpeng-abyssal-leap.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/06-lotus-dharma-bloom.webp</video:thumbnail_loc>
+      <video:title>LumenForge #06: Golden Lotus Dharma Bloom (金莲法界)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/eastern/06-lotus-dharma-bloom.json (5 layers, 5.6s, recipe 1280x720@60fps, primitives: sanctum, nova, sparks). 双层立体绽放金莲（lotus）配外环星阵（portal），佛光波纹向外扩散并升起檀香金尘。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/06-lotus-dharma-bloom.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/07-thunder-palms-of-wudang.webp</video:thumbnail_loc>
+      <video:title>LumenForge #07: Eight-Trigram Thunder Palms (奔雷八卦掌)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/eastern/07-thunder-palms-of-wudang.json (5 layers, 5.6s, recipe 1280x720@60fps, primitives: sanctum, storm, beam, sparks). 八卦法阵镇地，四象雷霆轮番轰击，最终双掌合推贯穿雷光光束。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/07-thunder-palms-of-wudang.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/08-frost-moon-guqin-wave.webp</video:thumbnail_loc>
+      <video:title>LumenForge #08: Frost-Moon Guqin Wave (寒月广陵散)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/eastern/08-frost-moon-guqin-wave.json (6 layers, 6.0s, recipe 1280x720@60fps, primitives: eclipse, slash, glacier, sparks). 银月蚀环悬空，三道弦音弧斩拨动寒气，地面依次凝结锋利冰晶并飘散霜屑。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/08-frost-moon-guqin-wave.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/09-monkey-king-golden-cudgel.webp</video:thumbnail_loc>
+      <video:title>LumenForge #09: Ruyi Jingu Bang Sky-Splitter (定海神针破苍穹)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/eastern/09-monkey-king-golden-cudgel.json (5 layers, 5.6s, recipe 1280x720@60fps, primitives: sanctum, comet, inferno, nova, sparks). 高空金色星阵蓄能后，擎天巨柱化作 drop 流星近乎垂直轰落，炸开赤金烈焰与金雨。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/09-monkey-king-golden-cudgel.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/10-excalibur-radiant-cleave.webp</video:thumbnail_loc>
+      <video:title>LumenForge #10: Excalibur Radiant Cleave (圣剑断光斩)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/western/10-excalibur-radiant-cleave.json (5 layers, 5.8s, recipe 1280x720@60fps, primitives: sanctum, slash, beam, nova, sparks). 圣堂金阵祷告聚能，巨型竖劈圣剑弧斩落下后迸发横贯天际的圣光洪流。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/10-excalibur-radiant-cleave.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/11-valkyrie-bifrost-descent.webp</video:thumbnail_loc>
+      <video:title>LumenForge #11: Valkyrie Bifrost Descent (女武神彩虹桥降临)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/western/11-valkyrie-bifrost-descent.json (7 layers, 5.8s, recipe 1280x720@60fps, primitives: sanctum, spiral, comet, nova, sparks). 青、洋红与鎏金三色螺旋彩虹桥从天垂落，神枪流星贯地并展开神圣符文阵。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/11-valkyrie-bifrost-descent.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/12-archmage-meteor-cataclysm.webp</video:thumbnail_loc>
+      <video:title>LumenForge #12: Archmage Meteor Cataclysm (大魔导师陨星灾变)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/western/12-archmage-meteor-cataclysm.json (7 layers, 6.4s, recipe 1280x720@60fps, primitives: sanctum, comet, inferno, nova, sparks). 高空巨型法阵召唤三颗连环陨石轰击，熔岩火球接力炸裂并席卷炽热尘暴。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/12-archmage-meteor-cataclysm.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/13-void-lich-soul-harvest.webp</video:thumbnail_loc>
+      <video:title>LumenForge #13: Void Lich Soul Harvest (虚空巫妖灵魂收割)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/western/13-void-lich-soul-harvest.json (5 layers, 5.8s, recipe 1280x720@60fps, primitives: eclipse, slash, spiral, storm, sparks). 幽绿冥紫蚀环张开亡灵领域，死神镰刀横扫后由逆向螺旋抽离漫天幽魂。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/13-void-lich-soul-harvest.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/14-dragonbreath-obsidian-forge.webp</video:thumbnail_loc>
+      <video:title>LumenForge #14: Obsidian Dragonbreath (黑曜古龙吐息)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/western/14-dragonbreath-obsidian-forge.json (4 layers, 5.8s, recipe 1280x720@60fps, primitives: inferno, beam, sparks). 暗红熔岩吐息光束横扫焦土，卷起翻腾烈焰巨墙与灼热金属火花。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/14-dragonbreath-obsidian-forge.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/15-chronomancer-time-fracture.webp</video:thumbnail_loc>
+      <video:title>LumenForge #15: Chronomancer Time Fracture (时空法师裂隙静止)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/western/15-chronomancer-time-fracture.json (5 layers, 6.0s, recipe 1280x720@60fps, primitives: sanctum, eclipse, glacier, nova). 鎏金与钴蓝时钟法阵锁定空间，时空蚀环脉冲停滞后崩碎为双侧结晶裂片。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/15-chronomancer-time-fracture.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/16-paladin-aegis-bastion.webp</video:thumbnail_loc>
+      <video:title>LumenForge #16: Paladin Aegis Bastion (圣骑士神盾结界)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/western/16-paladin-aegis-bastion.json (5 layers, 5.6s, recipe 1280x720@60fps, primitives: sanctum, beam, nova, sparks). 双层竖立金色八芒圣盾（pitch: 90）硬抗暗紫来袭激光后，在盾面爆出十字耀斑与反震金星。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/16-paladin-aegis-bastion.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/17-eldritch-blood-moon-rift.webp</video:thumbnail_loc>
+      <video:title>LumenForge #17: Eldritch Blood-Moon Rift (克苏鲁血月裂隙)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/western/17-eldritch-blood-moon-rift.json (5 layers, 6.0s, recipe 1280x720@60fps, primitives: eclipse, spiral, storm, slash, sparks). 倾斜 28° 的猩红血月蚀环撕开深渊，扭曲紫黑触须螺旋伴随血雷与裂空斩痕。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/17-eldritch-blood-moon-rift.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/18-runesmith-anvil-quaker.webp</video:thumbnail_loc>
+      <video:title>LumenForge #18: Runesmith Anvil Quaker (符文铁匠裂地重锤)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/western/18-runesmith-anvil-quaker.json (5 layers, 5.4s, recipe 1280x720@60fps, primitives: sanctum, comet, inferno, nova, sparks). 炽热矮人符文砧台蓄能，重锤如陨星轰击大地，溅起熔岩裂焰与万千铁砧火花。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/18-runesmith-anvil-quaker.mp4</video:content_loc>
+      <video:duration>5</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/19-sudarshana-chakra-tempest.webp</video:thumbnail_loc>
+      <video:title>LumenForge #19: Sudarshana Chakra Tempest (妙见神轮风暴)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/south-asian/19-sudarshana-chakra-tempest.json (5 layers, 5.8s, recipe 1280x720@60fps, primitives: eclipse, spiral, slash, nova, sparks). 炽烈藏红与鎏金神轮高速旋转，牵引太阳螺旋与环切光刃，绽放千芒耀斑。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/19-sudarshana-chakra-tempest.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/20-shiva-tandava-cosmic-drum.webp</video:thumbnail_loc>
+      <video:title>LumenForge #20: Shiva Tandava Cosmic Dance (湿婆坦达瓦宇宙之舞)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/south-asian/20-shiva-tandava-cosmic-drum.json (6 layers, 6.2s, recipe 1280x720@60fps, primitives: sanctum, nova, eclipse, inferno, storm). 紫靛圣火光环随手鼓节拍三次脉冲震荡，最终唤醒第三只眼的烈焰与雷霆。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/20-shiva-tandava-cosmic-drum.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/21-indra-vajra-monsoon.webp</video:thumbnail_loc>
+      <video:title>LumenForge #21: Indra's Vajra Monsoon (因陀罗金刚杵雷暴)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/south-asian/21-indra-vajra-monsoon.json (6 layers, 5.8s, recipe 1280x720@60fps, primitives: tide, spiral, storm, beam, sparks). 季风怒涛与玄靛风暴云集，金白金刚杵天雷齐发并刺出贯空雷枪。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/21-indra-vajra-monsoon.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/22-brahmastra-solar-convergence.webp</video:thumbnail_loc>
+      <video:title>LumenForge #22: Brahmastra Solar Convergence (梵天法宝耀日聚变)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/south-asian/22-brahmastra-solar-convergence.json (6 layers, 6.2s, recipe 1280x720@60fps, primitives: sanctum, beam, eclipse, inferno, nova). 同心曼荼罗圣阵引导双束天光交汇，坍缩为微型恒星核心后爆发出覆天耀光。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/22-brahmastra-solar-convergence.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/23-naga-serpent-coil-deluge.webp</video:thumbnail_loc>
+      <video:title>LumenForge #23: Naga Serpent Coil Deluge (那伽神蛇缠渊怒涛)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/south-asian/23-naga-serpent-coil-deluge.json (5 layers, 5.8s, recipe 1280x720@60fps, primitives: tide, spiral, storm, sparks). 翡翠碧涛化作双蛇盘踞，高扭转毒翠螺旋直冲云霄并激射蛇牙雷电与幽雾。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/23-naga-serpent-coil-deluge.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/24-agni-sacred-pyre-pillar.webp</video:thumbnail_loc>
+      <video:title>LumenForge #24: Agni Sacred Pyre Pillar (阿耆尼圣火通天柱)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/south-asian/24-agni-sacred-pyre-pillar.json (5 layers, 5.8s, recipe 1280x720@60fps, primitives: sanctum, inferno, spiral, nova, sparks). 圣火祭坛燃起通天烈焰火柱，双道火焰螺旋盘绕而上并绽放圣焰光环。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/24-agni-sacred-pyre-pillar.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/25-kali-crimson-eclipse-dance.webp</video:thumbnail_loc>
+      <video:title>LumenForge #25: Kali Crimson Eclipse Dance (迦梨猩红蚀月舞)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/south-asian/25-kali-crimson-eclipse-dance.json (6 layers, 5.8s, recipe 1280x720@60fps, primitives: eclipse, slash, storm, sparks). 黑曜洋红蚀月当空，三道迅疾交错的立体弧斩如狂舞掠过，伴随猩红雷网。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/25-kali-crimson-eclipse-dance.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/26-surya-chariot-dawnbreak.webp</video:thumbnail_loc>
+      <video:title>LumenForge #26: Surya Chariot Dawnbreak (苏利耶太阳战车破晓)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/south-asian/26-surya-chariot-dawnbreak.json (5 layers, 5.8s, recipe 1280x720@60fps, primitives: comet, beam, eclipse, nova, sparks). 太阳战车如彗星横贯天际，拖曳璀璨金光射线并在地平线引爆黎明旭日。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/26-surya-chariot-dawnbreak.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/27-shango-double-axe-thunder.webp</video:thumbnail_loc>
+      <video:title>LumenForge #27: Shango Double-Axe Thunder (尚戈双刃雷斧)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/african/27-shango-double-axe-thunder.json (6 layers, 5.8s, recipe 1280x720@60fps, primitives: sanctum, slash, storm, inferno, sparks). 赤白战鼓圣阵敲响，双刃雷斧交错劈斩引发苍穹赤雷与焦土烈焰。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/27-shango-double-axe-thunder.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/28-oshun-golden-river-cascade.webp</video:thumbnail_loc>
+      <video:title>LumenForge #28: Oshun Golden River Cascade (奥孙黄金圣河涌流)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/african/28-oshun-golden-river-cascade.json (5 layers, 5.8s, recipe 1280x720@60fps, primitives: tide, spiral, sanctum, nova, sparks). 蜜金河涛柔美翻涌，升起流金丝带螺旋与圣洁水纹，洒下满屏璀璨金尘。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/28-oshun-golden-river-cascade.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/29-oya-whirlwind-tempest-blade.webp</video:thumbnail_loc>
+      <video:title>LumenForge #29: Oya Whirlwind Tempest Blade (奥雅飓风雷刃)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/african/29-oya-whirlwind-tempest-blade.json (5 layers, 5.8s, recipe 1280x720@60fps, primitives: spiral, slash, storm, nova). 深梅紫飓风以 3.5 倍极限扭转席卷全场，高速风刃连斩引爆雷电与气压冲击波。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/29-oya-whirlwind-tempest-blade.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/30-ra-solar-barque-judgment.webp</video:thumbnail_loc>
+      <video:title>LumenForge #30: Ra Solar Barque Judgment (拉神太阳圣船审判)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/african/30-ra-solar-barque-judgment.json (5 layers, 5.8s, recipe 1280x720@60fps, primitives: eclipse, comet, beam, nova, sparks). 沙漠圣日圆盘升空后，烈日流星垂直审判降下并射出方尖碑灼日光束。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/30-ra-solar-barque-judgment.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/31-anubis-duat-obsidian-gate.webp</video:thumbnail_loc>
+      <video:title>LumenForge #31: Anubis Duat Obsidian Gate (阿努比斯冥界黑曜之门)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/african/31-anubis-duat-obsidian-gate.json (5 layers, 5.8s, recipe 1280x720@60fps, primitives: sanctum, eclipse, spiral, slash, sparks). 绿松石与鎏金天平法阵开启冥界黑曜蚀门，幽魂螺旋涌入后以锋锐弧斩封印。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/31-anubis-duat-obsidian-gate.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/32-kilimanjaro-frost-savanna-flare.webp</video:thumbnail_loc>
+      <video:title>LumenForge #32: Kilimanjaro Frost-Savanna Flare (乞力马扎罗雪火双生)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/african/32-kilimanjaro-frost-savanna-flare.json (5 layers, 5.8s, recipe 1280x720@60fps, primitives: glacier, inferno, storm, nova, sparks). 左翼赤道雪峰寒冰拔起，右翼火山口熔焰喷涌，冰火在中央对撞爆开蒸汽冲击波。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/32-kilimanjaro-frost-savanna-flare.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/33-nyaminyami-zambezi-maelstrom.webp</video:thumbnail_loc>
+      <video:title>LumenForge #33: Nyaminyami Zambezi Maelstrom (赞比西河神旋涡)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/african/33-nyaminyami-zambezi-maelstrom.json (5 layers, 5.8s, recipe 1280x720@60fps, primitives: tide, spiral, storm, nova, sparks). 赞比西碧绿狂涛化作深渊旋涡，河神螺旋翻腾卷起瀑布雷鸣与漫天水花。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/33-nyaminyami-zambezi-maelstrom.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/34-ancestral-drum-starlight-call.webp</video:thumbnail_loc>
+      <video:title>LumenForge #34: Ancestral Drum Starlight Call (远古星鼓唤灵)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/african/34-ancestral-drum-starlight-call.json (6 layers, 6.0s, recipe 1280x720@60fps, primitives: sanctum, nova, spiral, sparks). 赭石琥珀鼓阵三次共振扩散，唤醒直通夜空的靛金星河螺旋与满天星尘。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/34-ancestral-drum-starlight-call.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/35-supercell-tornado-touchdown.webp</video:thumbnail_loc>
+      <video:title>LumenForge #35: Supercell Tornado Touchdown (超级单体龙卷风触地)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/nature-elemental/35-supercell-tornado-touchdown.json (5 layers, 6.0s, recipe 1280x720@60fps, primitives: spiral, storm, nova, sparks). 高扭转风柱从高空压境触地，卷起漫天尘屑与云地闪电并在触地瞬间爆开风切变。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/35-supercell-tornado-touchdown.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/36-volcanic-pyroclastic-eruption.webp</video:thumbnail_loc>
+      <video:title>LumenForge #36: Volcanic Pyroclastic Eruption (火山碎屑流爆发)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/nature-elemental/36-volcanic-pyroclastic-eruption.json (6 layers, 6.2s, recipe 1280x720@60fps, primitives: inferno, comet, nova, sparks). 地底岩浆库翻涌蓄压，喷射熔岩彗星炮弹并炸开翻滚碎屑火海与漫天灰烬余火。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/36-volcanic-pyroclastic-eruption.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/37-arctic-aurora-glacier-shatter.webp</video:thumbnail_loc>
+      <video:title>LumenForge #37: Arctic Aurora Glacier Shatter (极光冰川崩裂)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/nature-elemental/37-arctic-aurora-glacier-shatter.json (5 layers, 5.8s, recipe 1280x720@60fps, primitives: sanctum, glacier, slash, nova, sparks). 翠绿紫罗兰极光幕布下，巨型冰川刺破冻土并伴随脆裂弧斩洒满钻石冰尘。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/37-arctic-aurora-glacier-shatter.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/38-abyssal-tsunami-wall.webp</video:thumbnail_loc>
+      <video:title>LumenForge #38: Abyssal Tsunami Wall (深渊海啸巨壁)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/nature-elemental/38-abyssal-tsunami-wall.json (5 layers, 5.8s, recipe 1280x720@60fps, primitives: tide, spiral, nova, sparks). 双层深海巨浪层叠压进，浪巅卷起泡沫螺旋并砸下排山倒海的拍岸巨响与水雾。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/38-abyssal-tsunami-wall.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/39-magnetic-geomagnetic-storm.webp</video:thumbnail_loc>
+      <video:title>LumenForge #39: Geomagnetic Solar Storm (地磁极光暴)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/nature-elemental/39-magnetic-geomagnetic-storm.json (4 layers, 5.8s, recipe 1280x720@60fps, primitives: eclipse, sanctum, storm, sparks). 高空磁层蚀环扰动，垂落洋红青翠极光带并触发密集高空等离子放电。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/39-magnetic-geomagnetic-storm.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/40-desert-haboob-lightning-wall.webp</video:thumbnail_loc>
+      <video:title>LumenForge #40: Desert Haboob Lightning Wall (撒哈拉沙暴雷墙)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/nature-elemental/40-desert-haboob-lightning-wall.json (4 layers, 5.8s, recipe 1280x720@60fps, primitives: spiral, inferno, storm, sparks). 滚滚琥珀沙墙横移吞噬大地，内部干雷交错劈落并夹杂热浪与狂沙。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/40-desert-haboob-lightning-wall.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/41-bioluminescent-deep-bloom.webp</video:thumbnail_loc>
+      <video:title>LumenForge #41: Bioluminescent Abyss Bloom (深海生物荧光盛放)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/nature-elemental/41-bioluminescent-deep-bloom.json (4 layers, 6.0s, recipe 1280x720@60fps, primitives: tide, spiral, sanctum, sparks). 纯黑深海背景中，荧光青潮汐与水母触丝螺旋缓缓舒展，绽放梦幻微光浮游生物。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/41-bioluminescent-deep-bloom.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/42-solar-coronal-mass-ejection.webp</video:thumbnail_loc>
+      <video:title>LumenForge #42: Solar Coronal Mass Ejection (太阳日冕物质抛射)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/nature-elemental/42-solar-coronal-mass-ejection.json (5 layers, 6.0s, recipe 1280x720@60fps, primitives: eclipse, slash, beam, inferno, sparks). 沸腾日冕蚀球拱起巨型等离子日珥环，随即喷射耀斑光束与漫天日冕火雨。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/42-solar-coronal-mass-ejection.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/43-zen-cyber-neon-iaijutsu.webp</video:thumbnail_loc>
+      <video:title>LumenForge #43: Cyber-Zen Neon Iaijutsu (赛博居合·霓虹一闪)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/cosmic-hybrid/43-zen-cyber-neon-iaijutsu.json (5 layers, 5.4s, recipe 1280x720@60fps, primitives: sanctum, slash, storm, nova, sparks). 青品全息法阵瞬时锁定，一记超高速霓虹弧斩掠过，延迟触发故障电弧与音爆。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/43-zen-cyber-neon-iaijutsu.mp4</video:content_loc>
+      <video:duration>5</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/44-vedic-cosmic-blackhole-lotus.webp</video:thumbnail_loc>
+      <video:title>LumenForge #44: Vedic Black-Hole Lotus (莲华黑洞·星海寂灭)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/cosmic-hybrid/44-vedic-cosmic-blackhole-lotus.json (5 layers, 6.2s, recipe 1280x720@60fps, primitives: sanctum, eclipse, spiral, nova, sparks). 神圣金莲曼荼罗包裹深紫黑洞奇点，逆向引力螺旋吞噬星光后迸发霍金闪耀。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/44-vedic-cosmic-blackhole-lotus.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/45-norse-frostfire-ragnarok-clash.webp</video:thumbnail_loc>
+      <video:title>LumenForge #45: Frostfire Ragnarok Clash (冰火诸神黄昏对撞)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/cosmic-hybrid/45-norse-frostfire-ragnarok-clash.json (6 layers, 6.2s, recipe 1280x720@60fps, primitives: glacier, inferno, beam, nova, storm, sparks). 左翼极寒冰川与青蓝光束迎面撞击右翼烈焰与赤红光束，中央炸裂冰火雷霆风暴。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/45-norse-frostfire-ragnarok-clash.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/46-xianxia-stellar-jade-galaxy.webp</video:thumbnail_loc>
+      <video:title>LumenForge #46: Xianxia Stellar Jade Galaxy (星河碧玉剑域)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/cosmic-hybrid/46-xianxia-stellar-jade-galaxy.json (7 layers, 6.2s, recipe 1280x720@60fps, primitives: spiral, eclipse, slash, sanctum, sparks). 星云蚀环张开宇宙剑域，三道碧玉流金飞剑环绕穿刺，最终在星阵中洒下银河星尘。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/46-xianxia-stellar-jade-galaxy.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/47-savanna-storm-dragon-convergence.webp</video:thumbnail_loc>
+      <video:title>LumenForge #47: Savanna Storm &amp; Azure Dragon Convergence (非洲雷神与东方青龙合击)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/cosmic-hybrid/47-savanna-storm-dragon-convergence.json (5 layers, 6.2s, recipe 1280x720@60fps, primitives: tide, spiral, storm, nova, sparks). 东方碧玉海潮与龙形螺旋破土冲天，与天降尚戈赤红天雷正面合流，爆裂金青双色终极震波。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/47-savanna-storm-dragon-convergence.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/48-steampunk-aether-railcannon.webp</video:thumbnail_loc>
+      <video:title>LumenForge #48: Aether Steampunk Railcannon (以太蒸汽轨道炮)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/cosmic-hybrid/48-steampunk-aether-railcannon.json (5 layers, 5.8s, recipe 1280x720@60fps, primitives: sanctum, storm, beam, inferno, sparks). 黄铜电容法环逐级充能并迸发铜色电弧，随后轰出高能青蓝以太轨道炮与排热喷焰。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/48-steampunk-aether-railcannon.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/49-alchemical-prismatic-transmutation.webp</video:thumbnail_loc>
+      <video:title>LumenForge #49: Alchemical Prismatic Transmutation (炼金术贤者之石嬗变)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/cosmic-hybrid/49-alchemical-prismatic-transmutation.json (6 layers, 6.2s, recipe 1280x720@60fps, primitives: sanctum, spiral, nova, glacier). 红玉、翠玉与蓝宝三色炼金阵叠加共鸣，螺旋提纯精华后闪耀白金光芒并凝结贤者晶簇。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/49-alchemical-prismatic-transmutation.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/50-genesis-world-tree-supernova.webp</video:thumbnail_loc>
+      <video:title>LumenForge #50: Genesis World-Tree Supernova (创世世界树超新星)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/cosmic-hybrid/50-genesis-world-tree-supernova.json (7 layers, 6.8s, recipe 1280x720@60fps, primitives: tide, sanctum, spiral, eclipse, comet, nova, sparks). 生命之潮滋养翠金世界树主干拔天而起，树冠螺旋托起星辰蚀环与流星，绽放创世超新星。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/50-genesis-world-tree-supernova.mp4</video:content_loc>
+      <video:duration>7</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/51-singularity-implosion-genesis.webp</video:thumbnail_loc>
+      <video:title>LumenForge #51: Singularity Implosion Genesis (奇点坍缩·创世大爆炸)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/visual-crit/51-singularity-implosion-genesis.json (8 layers, 7.4s, recipe 1920x1080@60fps, primitives: spiral, eclipse, nova, storm, sparks). 星云剧烈向奇点坍缩并出现 0.15 秒屏息停顿，随后以金青双色超新星连环引爆整个宇宙视野。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/51-singularity-implosion-genesis.mp4</video:content_loc>
+      <video:duration>7</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/52-thousand-swords-heavenly-cage.webp</video:thumbnail_loc>
+      <video:title>LumenForge #52: Thousand Swords Heavenly Cage (万剑归宗·天穹剑牢)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/visual-crit/52-thousand-swords-heavenly-cage.json (12 layers, 7.2s, recipe 1920x1080@60fps, primitives: sanctum, slash, nova, storm, sparks). 八道重叠的立体贝塞尔 blade 剑光四波齐发织就球形天穹剑牢，引爆等离子震波与六芒雷牢。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/52-thousand-swords-heavenly-cage.mp4</video:content_loc>
+      <video:duration>7</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/53-leviathan-abyssal-maelstrom-breach.webp</video:thumbnail_loc>
+      <video:title>LumenForge #53: Leviathan Abyssal Breach (利维坦深渊破海)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/visual-crit/53-leviathan-abyssal-maelstrom-breach.json (8 layers, 7.0s, recipe 1920x1080@60fps, primitives: tide, spiral, slash, comet, storm, nova, sparks). 三重对向深海狂涛托起通天水龙卷，海皇彗星斜劈破海，引发双雷贯空与漫天碧浪。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/53-leviathan-abyssal-maelstrom-breach.mp4</video:content_loc>
+      <video:duration>7</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/54-celestial-railgun-orbital-annihilation.webp</video:thumbnail_loc>
+      <video:title>LumenForge #54: Orbital Celestial Railgun (天基轨道歼星炮)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/visual-crit/54-celestial-railgun-orbital-annihilation.json (8 layers, 7.0s, recipe 1920x1080@60fps, primitives: sanctum, comet, beam, inferno, nova, sparks). 三层悬空校准星环（y=0.2/2.25/4.25）逐级锁定，垂直流星贯地后轰出垂直磁约束轨道炮（roll: -90）。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/54-celestial-railgun-orbital-annihilation.mp4</video:content_loc>
+      <video:duration>7</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/55-twin-galaxies-collision-waltz.webp</video:thumbnail_loc>
+      <video:title>LumenForge #55: Twin Galaxies Collision Waltz (双星系碰撞华尔兹)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/visual-crit/55-twin-galaxies-collision-waltz.json (6 layers, 7.4s, recipe 1920x1080@60fps, primitives: spiral, eclipse, beam, nova, sparks). 蓝宝石与玫瑰金双三旋臂星系（galaxy）三维绕转对撞，激发垂直类星体光束与等离子超新星。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/55-twin-galaxies-collision-waltz.mp4</video:content_loc>
+      <video:duration>7</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/56-crimson-dimension-sever.webp</video:thumbnail_loc>
+      <video:title>LumenForge #56: Crimson Dimension Sever (绯红次元断界斩)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/visual-crit/56-crimson-dimension-sever.json (8 layers, 6.6s, recipe 1920x1080@60fps, primitives: slash, storm, eclipse, nova, inferno, sparks). 零空帧开场，三道绯红 blade 巨斩撕出 Z 字路径，浮空次元裂隙（rift）放电后引爆深渊蚀日与十字耀斑。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/56-crimson-dimension-sever.mp4</video:content_loc>
+      <video:duration>7</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/57-phoenix-emperor-solar-corona.webp</video:thumbnail_loc>
+      <video:title>LumenForge #57: Phoenix Emperor Solar Corona (不死鸟皇·日冕焚世)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/visual-crit/57-phoenix-emperor-solar-corona.json (9 layers, 6.8s, recipe 1920x1080@60fps, primitives: eclipse, slash, inferno, nova, sparks). 四重对称炽金火翼弧斩环绕日冕蚀心展开，双层体积烈焰冲霄并绽放太阳耀斑。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/57-phoenix-emperor-solar-corona.mp4</video:content_loc>
+      <video:duration>7</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/58-hypernova-aurora-cathedral.webp</video:thumbnail_loc>
+      <video:title>LumenForge #58: Hypernova Aurora Cathedral (超新星极光圣殿)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/visual-crit/58-hypernova-aurora-cathedral.json (7 layers, 7.0s, recipe 1920x1080@60fps, primitives: sanctum, comet, eclipse, nova, sparks). 翡翠、紫罗兰、极光青与鎏金四柱光殿拔地冲霄，彗星王冠降临点亮满殿钻石星尘。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/58-hypernova-aurora-cathedral.mp4</video:content_loc>
+      <video:duration>7</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/59-zeus-olympus-sky-shatter.webp</video:thumbnail_loc>
+      <video:title>LumenForge #59: Olympus Sky-Shatter (奥林匹斯天穹雷罚)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/visual-crit/59-zeus-olympus-sky-shatter.json (9 layers, 6.8s, recipe 1920x1080@60fps, primitives: sanctum, storm, beam, nova, sparks). 四角天雷接力轰击后展开六方位雷牢（cage），中心垂直黄金神雷轨道炮贯穿苍穹与大地。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/59-zeus-olympus-sky-shatter.mp4</video:content_loc>
+      <video:duration>7</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/60-absolute-zero-eternal-palace.webp</video:thumbnail_loc>
+      <video:title>LumenForge #60: Absolute Zero Eternal Palace (绝对零度·永恒冰宫)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/visual-crit/60-absolute-zero-eternal-palace.json (8 layers, 7.0s, recipe 1920x1080@60fps, primitives: spiral, eclipse, glacier, slash, nova, sparks). 极寒暴风雪冻结时空，四重巨型冰晶宫殿由内向外逐圈拔地，银月下伴随清脆冰裂星尘。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/60-absolute-zero-eternal-palace.mp4</video:content_loc>
+      <video:duration>7</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/61-karmic-wheel-of-samsara.webp</video:thumbnail_loc>
+      <video:title>LumenForge #61: Karmic Wheel of Samsara (六道轮回·阿修罗法轮)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/visual-crit/61-karmic-wheel-of-samsara.json (8 layers, 7.0s, recipe 1920x1080@60fps, primitives: sanctum, eclipse, slash, nova, sparks). 巨型藏红猩红法轮在虚空疾转，六道烈焰与虚空弧斩如莲瓣绽开，曼荼罗圣阵轰鸣共震。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/61-karmic-wheel-of-samsara.mp4</video:content_loc>
+      <video:duration>7</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/62-shango-solar-eclipse-cataclysm.webp</video:thumbnail_loc>
+      <video:title>LumenForge #62: Shango Solar-Eclipse Cataclysm (尚戈日蚀灭世雷暴)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/visual-crit/62-shango-solar-eclipse-cataclysm.json (8 layers, 6.8s, recipe 1920x1080@60fps, primitives: eclipse, slash, storm, inferno, nova, sparks). 炽红日蚀悬顶，双刃雷斧交错劈开天空，四角赤雷柱轰碎大地喷出熔岩火浪。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/62-shango-solar-eclipse-cataclysm.mp4</video:content_loc>
+      <video:duration>7</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/63-quantum-prism-refraction-burst.webp</video:thumbnail_loc>
+      <video:title>LumenForge #63: Quantum Prism Refraction Burst (量子棱镜七彩折射爆)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/visual-crit/63-quantum-prism-refraction-burst.json (9 layers, 6.8s, recipe 1920x1080@60fps, primitives: glacier, beam, nova, sparks). 纯白激光击中中央棱镜冰晶，真实折射出红、金、翠、青、紫五道扇形光谱激光（lance）与十字耀斑。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/63-quantum-prism-refraction-burst.mp4</video:content_loc>
+      <video:duration>7</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/64-dragon-emperor-nine-realm-descent.webp</video:thumbnail_loc>
+      <video:title>LumenForge #64: Dragon Emperor Nine-Realm Descent (真龙天帝·九霄降临)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/visual-crit/64-dragon-emperor-nine-realm-descent.json (8 layers, 7.2s, recipe 1920x1080@60fps, primitives: tide, slash, spiral, storm, sanctum, nova, sparks). 金色真龙沿 S 型三维弧线穿云破海，盘绕成帝王金螺旋天柱并降下苍穹雷暴与帝威光爆。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/64-dragon-emperor-nine-realm-descent.mp4</video:content_loc>
+      <video:duration>7</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/65-abyssal-void-dragon-devour.webp</video:thumbnail_loc>
+      <video:title>LumenForge #65: Abyssal Void Devourer (深渊虚空吞星巨口)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/visual-crit/65-abyssal-void-dragon-devour.json (8 layers, 6.8s, recipe 1920x1080@60fps, primitives: eclipse, spiral, slash, beam, storm, nova, sparks). 深紫虚空黑洞巨口张开上下獠牙弧斩猛然噬合，引力螺旋倒吸星光后喷发霍金紫白反冲光束。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/65-abyssal-void-dragon-devour.mp4</video:content_loc>
+      <video:duration>7</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/66-supervolcano-caldera-apocalypse.webp</video:thumbnail_loc>
+      <video:title>LumenForge #66: Supervolcano Caldera Apocalypse (超级火山破灭天幕)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/visual-crit/66-supervolcano-caldera-apocalypse.json (8 layers, 7.4s, recipe 1920x1080@60fps, primitives: inferno, comet, storm, nova, sparks). 三阶体积熔岩喷发叠加四方抛射岩浆彗星雨，火山雷暴交织于滚滚碎屑穹顶并震颤镜头。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/66-supervolcano-caldera-apocalypse.mp4</video:content_loc>
+      <video:duration>7</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/67-time-lord-chronosphere-collapse.webp</video:thumbnail_loc>
+      <video:title>LumenForge #67: Time Lord Chronosphere Collapse (时间领主·时球崩塌)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/visual-crit/67-time-lord-chronosphere-collapse.json (8 layers, 7.0s, recipe 1920x1080@60fps, primitives: sanctum, eclipse, glacier, nova, sparks). 三轴正交镂空星轨陀螺（ring）环绕竖立时钟星阵疾转后刹那静止，崩解为双侧晶簇与十字耀斑。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/67-time-lord-chronosphere-collapse.mp4</video:content_loc>
+      <video:duration>7</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/68-valkyrie-ragnarok-spear-barrage.webp</video:thumbnail_loc>
+      <video:title>LumenForge #68: Ragnarok Valkyrie Spear Barrage (诸神黄昏·女武神枪雨)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/visual-crit/68-valkyrie-ragnarok-spear-barrage.json (9 layers, 7.0s, recipe 1920x1080@60fps, primitives: sanctum, comet, nova, sparks). 天穹虹彩圣门洞开，五柄七彩鎏金神枪如流星雨错落贯地，连环爆裂双重圣光冲击波。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/68-valkyrie-ragnarok-spear-barrage.mp4</video:content_loc>
+      <video:duration>7</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/69-astral-lotus-universe-bloom.webp</video:thumbnail_loc>
+      <video:title>LumenForge #69: Astral Lotus Universe Bloom (星穹金莲·宇宙绽放)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/visual-crit/69-astral-lotus-universe-bloom.json (8 layers, 7.2s, recipe 1920x1080@60fps, primitives: sanctum, eclipse, spiral, nova, sparks). 浩瀚漆黑星宇中，四层渐彩莲华圣阵环绕星核依次绽放，托起星云螺旋与宏伟静谧的创世光晕。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/69-astral-lotus-universe-bloom.mp4</video:content_loc>
+      <video:duration>7</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/70-omega-trinity-elemental-finale.webp</video:thumbnail_loc>
+      <video:title>LumenForge #70: Omega Trinity Elemental Finale (终焉三位一体·元素交响)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/catalog/visual-crit/70-omega-trinity-elemental-finale.json (14 layers, 8.0s, recipe 1920x1080@60fps, primitives: tide, glacier, inferno, storm, sanctum, spiral, slash, eclipse, nova, sparks). 14 图层终极压轴（全程零空帧）：四象向心合流 → 圣阵、游龙与双刃弧斩 → 镂空星环、恒星核心与三重超新星。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/70-omega-trinity-elemental-finale.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/showcase.webp</video:thumbnail_loc>
+      <video:title>LumenForge #ORIG-01: Original Full Showcase (官方全景演示 (16s))</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/showcase.json (11 layers, 16.0s, recipe 1920x1080@60fps, primitives: slash, storm, tide, glacier, eclipse, inferno, sanctum, spiral, comet, nova). 原版自带 16 秒 1080p60 全景连播，依次串联 11 种底层原语的官方基准配方。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/showcase.mp4</video:content_loc>
+      <video:duration>16</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/arcane-beam.webp</video:thumbnail_loc>
+      <video:title>LumenForge #ORIG-02: Original Arcane Beam (奥术射线)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/arcane-beam.json (3 layers, 3.5s, recipe 1280x720@60fps, primitives: sanctum, beam, sparks). 原版自带：秘法圣阵聚能后释放贯屏奥术光束，末端溅射星火余韵。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/arcane-beam.mp4</video:content_loc>
+      <video:duration>4</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/frostfall.webp</video:thumbnail_loc>
+      <video:title>LumenForge #ORIG-03: Original Frostfall (霜降冰潮)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/frostfall.json (3 layers, 4.2s, recipe 1280x720@60fps, primitives: tide, storm, glacier). 原版自带：极寒海潮席卷地面，伴随冰蓝落雷与拔地而起的冰川晶柱。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/frostfall.mp4</video:content_loc>
+      <video:duration>4</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/twin-crescents.webp</video:thumbnail_loc>
+      <video:title>LumenForge #ORIG-04: Original Twin Crescents (双月交斩)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/twin-crescents.json (3 layers, 3.0s, recipe 1280x720@60fps, primitives: slash, nova). 原版自带：苍蓝与绯红双弧斩交叉掠过，中心引爆紫晶新星冲击波。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/twin-crescents.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/eclipse.webp</video:thumbnail_loc>
+      <video:title>LumenForge #ORIG-05: Original Eclipse Still (奇点日蚀 (单帧基准))</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/eclipse.json (1 layers, 3.3s, recipe 1920x1080@60fps, primitives: eclipse). 原版自带 1920×1080 高清静帧基准配方，展示纯正暗核日蚀环光晕。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/eclipse.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/aurora-sequence.webp</video:thumbnail_loc>
+      <video:title>LumenForge #ORIG-06: Original Aurora Sequence (极光透明序列)</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/aurora-sequence.json (2 layers, 2.0s, recipe 512x512@30fps, primitives: spiral, sanctum). 原版自带 512×512 透明通道 PNG 序列，螺旋流光与圣阵叠加适配游戏导入。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/aurora-sequence.mp4</video:content_loc>
+      <video:duration>2</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://waterdolphinkiller.github.io/lumenforge/thumbs/sunburst-atlas.webp</video:thumbnail_loc>
+      <video:title>LumenForge #ORIG-07: Original Sunburst Atlas (烈日图集 (Flipbook))</video:title>
+      <video:description>Real Direct3D 11 procedural VFX render from recipes/sunburst-atlas.json (2 layers, 2.0s, recipe 256x256@24fps, primitives: comet, inferno). 原版自带 256×256 透明序列图集配方，彗星坠落衔接烈焰爆发。</video:description>
+      <video:content_loc>https://waterdolphinkiller.github.io/lumenforge/previews/sunburst-atlas.mp4</video:content_loc>
+      <video:duration>2</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+</urlset>

@@ -1,20 +1,26 @@
 # LumenForge
 
-> Zero-dependency Windows x64 headless procedural VFX renderer and stdio MCP server (`C++20`, `HLSL`, `Direct3D 11` with automatic WARP CPU fallback). Turns declarative JSON recipes into deterministic straight-alpha flipbook sprite sheets, PNG sequences, still frames, and silent 60fps MP4 clips for AI coding agents and game engines (Three.js, Phaser, PixiJS, Godot, Unity, Unreal).
+> Zero-dependency Windows x64 headless procedural VFX renderer (`bin/lumen.exe`, 1.89 MB) and stdio MCP server (`C++20`, `HLSL`, `Direct3D 11` with automatic WARP CPU fallback). Turns declarative JSON recipes into deterministic straight-alpha flipbook sprite sheets, PNG sequences, still frames, and silent 60fps MP4 clips for AI coding agents and game engines (Three.js, Phaser, PixiJS, Godot, Unity, Unreal). MIT licensed.
 
 Base URL: https://waterdolphinkiller.github.io/lumenforge/
 
-## Documentation & Specifications
+## Documentation & Web Pages
 
-- [LumenForge Interactive Web Gallery](index.html): Live browser stage, 12 GPU primitives, 17 style variants, 70 choreographed moves, comparison table, and visible FAQ.
-- [Full Technical & GEO Specification](llms-full.txt): Complete reference covering all 12 primitives, 17 styles, 3D `pitch`/`roll` transforms, CLI commands, stdio MCP tools, and 70-move catalog invariants.
-- [AI Crawler Policy (robots.txt)](robots.txt): Explicit 2026 crawler allowances and `Content-Signal` directives for search, AI input, and training.
-- [XML Sitemap](sitemap.xml): Canonical indexable URLs for search engines.
+- [Interactive Gallery (ZH-CN / Live Stage)](index.html): Live WebGL/MP4 stage, 12 GPU primitives, 17 style variants, 77 built-in recipes (7 core + 70 choreographed moves), comparison table, and FAQ.
+- [English Static Guide & Full 77-Move Index](en/index.html): Pure-HTML English reference with all 12 primitives, engine integration snippets, all 77 MP4/recipe links, and English FAQ.
+- [Clean Markdown Companion](index.md): Single-file structured Markdown summary of the site, release checksums, CLI/MCP commands, and all 77 built-in recipes.
+- [Full Technical & GEO Specification](llms-full.txt): Extended reference with exact binary/release hashes, all 12 primitives + 17 styles, 3D `pitch`/`roll`, MCP tools, and 77-move catalog.
+- [Video Sitemap (77 D3D11 MP4 Previews)](video-sitemap.xml): XML Video Sitemap with verified durations, thumbnails, and direct H.264 MP4 URLs.
+- [AI Crawler Policy (robots.txt)](robots.txt): Explicit crawler allowances and `Content-Signal` directives (`saas-oss`).
+- [XML Sitemap](sitemap.xml): Canonical indexable URLs with bidirectional `hreflang` (`zh-CN`, `en`, `x-default`).
 
-## Source Repository Guides
+## Source Repository & Release Artifacts
 
-- [English README](https://github.com/waterdolphinkiller/lumenforge/blob/main/README.md): Quick start, visual showcase, Three.js/Phaser/Godot flipbook integration, MCP setup, and FAQ.
+- [GitHub Repository](https://github.com/waterdolphinkiller/lumenforge): Full C++20/HLSL source, tests, recipes, and MIT license.
+- [v1.0.0 Windows x64 Release](https://github.com/waterdolphinkiller/lumenforge/releases/tag/v1.0.0): Prebuilt `LumenForge-v1.0.0-win64.zip` (5,906,102 bytes, SHA-256: `579d4b94744fe5d7642d819a11d6f7a01a8944fb7a22a192f7e8765719468124`).
+- [SHA256SUMS.txt](https://github.com/waterdolphinkiller/lumenforge/releases/download/v1.0.0/SHA256SUMS.txt): Release archive checksum verification file.
+- [English README](https://github.com/waterdolphinkiller/lumenforge/blob/main/README.md): Quick start, visual showcase, Three.js/Phaser/Godot/Unity flipbook integration, and build instructions.
 - [Simplified Chinese README](https://github.com/waterdolphinkiller/lumenforge/blob/main/README_CN.md): 中文快速开始、实渲染效果图、引擎接入说明与常见问题。
-- [70-Move Epic VFX Catalog](https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/CATALOG.md): Full index of 50 multi-cultural/elemental moves + 20 1080p60 Visual Crit ultimates (zero dead-air, zero keyframe snapbacks).
+- [70-Move Choreographed Catalog](https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/CATALOG.md): Index of 50 multi-cultural/elemental moves + 20 1080p60 Visual Crit ultimates.
 - [JSON Recipe Schema](https://github.com/waterdolphinkiller/lumenforge/blob/main/recipe.schema.json): Strict Draft-compatible schema for `layers`, `style`, `pitch`, `roll`, `curve`, `keys`, and camera parameters.
 - [AI Agent Skill (SKILL.md)](https://github.com/waterdolphinkiller/lumenforge/blob/main/skills/lumenforge-vfx/SKILL.md): Authoring instructions for Claude Code, Cursor, Windsurf, and Codex.

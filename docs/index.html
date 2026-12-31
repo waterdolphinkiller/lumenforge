@@ -3,29 +3,43 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LumenForge — AI Game Skill VFX Generator &amp; Headless D3D11 MCP Server for Vibe Coding Games</title>
-  <meta name="description" content="Zero-dependency Windows x64 Direct3D 11 HLSL procedural VFX engine &amp; stdio MCP server for vibe coding games and AI game skill pipelines. Generate deterministic transparent flipbook sprite sheets, combat spells, and 77 built-in moves directly from Claude Code, Cursor, Windsurf, or Codex." />
-  <meta name="keywords" content="vibe coding game VFX, AI game skill VFX, game skill sprite sheet generator, procedural spell VFX MCP, Claude Code game VFX, Cursor game dev MCP, Codex VFX skill, transparent flipbook atlas, Three.js Phaser Godot Unity skill effects, headless Direct3D 11 HLSL renderer, LumenForge, 77 VFX recipes" />
+  <title>LumenForge — AI 游戏技能特效与 D3D11 MCP 引擎 | VFX Foundry</title>
+  <meta name="description" content="零依赖 Windows x64 Direct3D 11/HLSL 程序化特效引擎与 stdio MCP 服务。用 JSON 配方确定性导出直通透明 Flipbook 图集与 60fps MP4，内置 12 原语与 77 款招式，MIT 开源。" />
+  <meta name="author" content="waterdolphinkiller" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="theme-color" content="#07080C" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
   <link rel="canonical" href="https://waterdolphinkiller.github.io/lumenforge/" />
+  <link rel="alternate" hreflang="zh-CN" href="https://waterdolphinkiller.github.io/lumenforge/" />
+  <link rel="alternate" hreflang="en" href="https://waterdolphinkiller.github.io/lumenforge/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://waterdolphinkiller.github.io/lumenforge/" />
   <link rel="describedby" type="text/plain" href="https://waterdolphinkiller.github.io/lumenforge/llms.txt" />
   <link rel="alternate" type="text/plain" title="LLMs.txt — AI Crawler Index" href="https://waterdolphinkiller.github.io/lumenforge/llms.txt" />
   <link rel="alternate" type="text/plain" title="LLMs Full Technical Spec" href="https://waterdolphinkiller.github.io/lumenforge/llms-full.txt" />
+  <link rel="alternate" type="text/markdown" title="LumenForge Markdown Companion" href="https://waterdolphinkiller.github.io/lumenforge/index.md" />
 
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="LumenForge — Procedural Light Foundry &amp; Headless D3D11 VFX Engine" />
-  <meta property="og:description" content="Zero-dependency Windows x64 C++20/HLSL procedural VFX engine &amp; stdio MCP server. 12 GPU primitives, 17 styles + 3D tilt, 70 choreographed &amp; 1080p60 Visual Crit moves, straight-alpha PNG/atlas &amp; MP4." />
+  <meta property="og:site_name" content="LumenForge" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:title" content="LumenForge — AI 游戏技能特效与 D3D11 MCP 引擎" />
+  <meta property="og:description" content="单文件 1.89 MB Windows x64 C++20/HLSL 无界面特效引擎与 stdio MCP 服务：12 GPU 原语、17 种样式与 3D 倾角、77 款内置配方（7 核心 + 70 扩展），直出透明图集与 60fps MP4。" />
   <meta property="og:url" content="https://waterdolphinkiller.github.io/lumenforge/" />
   <meta property="og:image" content="https://waterdolphinkiller.github.io/lumenforge/og-cover.png" />
+  <meta property="og:image:secure_url" content="https://waterdolphinkiller.github.io/lumenforge/og-cover.png" />
+  <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="LumenForge Direct3D 11 procedural VFX showcase — orbital railgun, rainbow prism refraction, 3-axis chronosphere, and astral lotus" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="LumenForge — Headless D3D11 Procedural VFX Foundry" />
-  <meta name="twitter:description" content="Deterministic GPU VFX for AI agents &amp; game studios. Single exe, 12 HLSL primitives, 17 styles + 3D tilt, 70 epic moves, native stdio MCP." />
+  <meta name="twitter:title" content="LumenForge — Headless D3D11 VFX Foundry &amp; MCP Server" />
+  <meta name="twitter:description" content="Deterministic GPU VFX for AI agents &amp; game devs. 1.89 MB exe, 12 HLSL primitives, 17 styles, 77 built-in recipes, stdio MCP." />
   <meta name="twitter:image" content="https://waterdolphinkiller.github.io/lumenforge/og-cover.png" />
+  <meta name="twitter:image:alt" content="LumenForge Direct3D 11 procedural VFX showcase" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -36,77 +50,237 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Person",
+        "@id": "https://waterdolphinkiller.github.io/#author",
+        "name": "waterdolphinkiller",
+        "jobTitle": "Independent Open-Source Developer",
+        "url": "https://github.com/waterdolphinkiller",
+        "sameAs": [
+          "https://github.com/waterdolphinkiller",
+          "https://waterdolphinkiller.github.io/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://waterdolphinkiller.github.io/lumenforge/#website",
+        "name": "LumenForge",
+        "description": "Zero-dependency Windows x64 Direct3D 11/HLSL procedural VFX engine & stdio MCP server with 12 GPU primitives, 17 styles, and 77 built-in JSON recipes.",
+        "url": "https://waterdolphinkiller.github.io/lumenforge/",
+        "inLanguage": [
+          "zh-CN",
+          "en"
+        ],
+        "publisher": {
+          "@id": "https://waterdolphinkiller.github.io/#author"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://waterdolphinkiller.github.io/lumenforge/#webpage",
+        "url": "https://waterdolphinkiller.github.io/lumenforge/",
+        "name": "LumenForge — AI 游戏技能特效与 D3D11 MCP 引擎 | VFX Foundry",
+        "description": "零依赖 Windows x64 Direct3D 11/HLSL 程序化特效引擎与 stdio MCP 服务。用 JSON 配方确定性导出直通透明 Flipbook 图集与 60fps MP4，内置 12 原语与 77 款招式，MIT 开源。",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@id": "https://waterdolphinkiller.github.io/lumenforge/#website"
+        },
+        "about": {
+          "@id": "https://waterdolphinkiller.github.io/lumenforge/#software"
+        },
+        "mainEntity": {
+          "@id": "https://waterdolphinkiller.github.io/lumenforge/#software"
+        },
+        "author": {
+          "@id": "https://waterdolphinkiller.github.io/#author"
+        },
+        "datePublished": "2026-12-17",
+        "dateModified": "2026-12-31",
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://waterdolphinkiller.github.io/lumenforge/og-cover.png",
+          "width": 1200,
+          "height": 630
+        },
+        "breadcrumb": {
+          "@id": "https://waterdolphinkiller.github.io/lumenforge/#breadcrumb"
+        },
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "h1",
+            "#tldr-brief"
+          ]
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://waterdolphinkiller.github.io/lumenforge/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Waterdolphin",
+            "item": "https://waterdolphinkiller.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "LumenForge",
+            "item": "https://waterdolphinkiller.github.io/lumenforge/"
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "@id": "https://waterdolphinkiller.github.io/lumenforge/#source",
+        "name": "LumenForge Source Code",
+        "codeRepository": "https://github.com/waterdolphinkiller/lumenforge",
+        "programmingLanguage": [
+          "C++20",
+          "HLSL"
+        ],
+        "runtimePlatform": "Windows 10/11 x64 (Direct3D 11 / WARP)",
+        "license": "https://opensource.org/licenses/MIT",
+        "author": {
+          "@id": "https://waterdolphinkiller.github.io/#author"
+        },
+        "targetProduct": {
+          "@id": "https://waterdolphinkiller.github.io/lumenforge/#software"
+        }
+      },
+      {
         "@type": "SoftwareApplication",
         "@id": "https://waterdolphinkiller.github.io/lumenforge/#software",
         "name": "LumenForge",
         "url": "https://waterdolphinkiller.github.io/lumenforge/",
         "image": "https://waterdolphinkiller.github.io/lumenforge/og-cover.png",
+        "screenshot": "https://waterdolphinkiller.github.io/lumenforge/og-cover.png",
         "softwareVersion": "1.0.0",
         "applicationCategory": "MultimediaApplication",
         "operatingSystem": "Windows 10, Windows 11 (x64)",
         "license": "https://opensource.org/licenses/MIT",
         "isAccessibleForFree": true,
+        "fileSize": "5.9MB",
+        "downloadUrl": "https://github.com/waterdolphinkiller/lumenforge/releases/download/v1.0.0/LumenForge-v1.0.0-win64.zip",
+        "releaseNotes": "https://github.com/waterdolphinkiller/lumenforge/releases/tag/v1.0.0",
+        "author": {
+          "@id": "https://waterdolphinkiller.github.io/#author"
+        },
+        "publisher": {
+          "@id": "https://waterdolphinkiller.github.io/#author"
+        },
+        "isPartOf": {
+          "@id": "https://waterdolphinkiller.github.io/lumenforge/#website"
+        },
+        "sameAs": [
+          "https://github.com/waterdolphinkiller/lumenforge",
+          "https://github.com/waterdolphinkiller/lumenforge/releases/tag/v1.0.0"
+        ],
         "offers": {
           "@type": "Offer",
           "price": "0",
           "priceCurrency": "USD"
         },
-        "description": "Zero-dependency headless procedural VFX renderer and stdio MCP server for Windows x64 written in C++20, HLSL, and Direct3D 11 with automatic WARP software fallback, 12 procedural primitives, 17 visual style variants, 3D pitch/roll orientation, and 70 choreographed zero-dead-air moves.",
+        "description": "Zero-dependency Windows x64 headless procedural VFX renderer (1.89 MB lumen.exe) and stdio MCP server in C++20, HLSL, and Direct3D 11 with automatic WARP CPU fallback, 12 GPU primitives, 17 visual style variants, 3D pitch/roll orientation, and 77 built-in JSON recipes (7 core + 70 choreographed moves).",
         "featureList": [
           "12 built-in GPU procedural VFX primitives (slash, storm, tide, glacier, eclipse, inferno, nova, sanctum, comet, spiral, beam, sparks)",
           "17 distinct visual style variants plus 3D pitch and roll layer orientation",
-          "70 choreographed multi-cultural, elemental, and 1080p60 Visual Crit moves (zero dead-air verified)",
+          "77 built-in recipes: 7 original core showcases + 70 choreographed multi-cultural, elemental, and 1080p60 Visual Crit moves (zero dead-air verified)",
           "Native stdio JSON-RPC 2.0 MCP server (vfx_catalog, vfx_validate, vfx_render)",
-          "Deterministic seed repeatability and straight-alpha PNG, sequence, flipbook atlas, and MP4 export",
-          "Zero runtime dependencies: single lumen.exe with Direct3D 11 and Windows WARP fallback"
+          "Deterministic seed repeatability and straight-alpha PNG, sequence, flipbook atlas (up to 8192px), and MP4 export",
+          "Zero runtime dependencies: single 1.89 MB lumen.exe with Direct3D 11 and automatic Windows WARP fallback"
         ]
       },
       {
         "@type": "TechArticle",
         "@id": "https://waterdolphinkiller.github.io/lumenforge/#article",
         "headline": "LumenForge 1.0: Deterministic Headless Direct3D 11 VFX Rendering for AI Agents and Game Studios",
-        "datePublished": "2026-12-17",
-        "dateModified": "2026-12-28",
-        "author": {
-          "@type": "Organization",
-          "name": "LumenForge Contributors"
+        "description": "Architecture, 12 HLSL procedural primitives, 17 style variants, stdio MCP integration, and 77 verified JSON recipes for deterministic game VFX export.",
+        "url": "https://waterdolphinkiller.github.io/lumenforge/",
+        "mainEntityOfPage": {
+          "@id": "https://waterdolphinkiller.github.io/lumenforge/#webpage"
         },
-        "speakable": {
-          "@type": "SpeakableSpecification",
-          "cssSelector": ["h1", "#tldr-brief"]
+        "image": "https://waterdolphinkiller.github.io/lumenforge/og-cover.png",
+        "inLanguage": "zh-CN",
+        "datePublished": "2026-12-17",
+        "dateModified": "2026-12-31",
+        "author": {
+          "@id": "https://waterdolphinkiller.github.io/#author"
+        },
+        "publisher": {
+          "@id": "https://waterdolphinkiller.github.io/#author"
+        },
+        "about": {
+          "@id": "https://waterdolphinkiller.github.io/lumenforge/#software"
         }
       },
       {
-        "@type": "HowTo",
-        "@id": "https://waterdolphinkiller.github.io/lumenforge/#howto",
-        "name": "How to Render Procedural VFX and Connect LumenForge MCP on Windows x64",
-        "description": "Download or build lumen.exe, validate a JSON VFX recipe, render straight-alpha flipbooks or 60fps MP4 clips, and connect the stdio MCP server to Claude Code, Cursor, Windsurf, or Codex.",
-        "totalTime": "PT5M",
-        "image": "https://waterdolphinkiller.github.io/lumenforge/og-cover.png",
-        "step": [
+        "@type": "VideoObject",
+        "@id": "https://waterdolphinkiller.github.io/lumenforge/#hero-video",
+        "name": "LumenForge Official Full Showcase (1080p30 H.264, 16s)",
+        "description": "Real Direct3D 11 procedural VFX showcase cycling 11 layers across 10 core primitives from recipes/showcase.json.",
+        "thumbnailUrl": "https://waterdolphinkiller.github.io/lumenforge/thumbs/showcase.webp",
+        "contentUrl": "https://waterdolphinkiller.github.io/lumenforge/previews/showcase.mp4",
+        "uploadDate": "2026-12-28",
+        "duration": "PT16S",
+        "encodingFormat": "video/mp4",
+        "width": 1920,
+        "height": 1080,
+        "isPartOf": {
+          "@id": "https://waterdolphinkiller.github.io/lumenforge/#webpage"
+        }
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://waterdolphinkiller.github.io/lumenforge/#catalog",
+        "name": "LumenForge 77 Built-In VFX Recipes (7 Original Core + 70 Choreographed Moves)",
+        "numberOfItems": 8,
+        "isPartOf": {
+          "@id": "https://waterdolphinkiller.github.io/lumenforge/#webpage"
+        },
+        "about": {
+          "@id": "https://waterdolphinkiller.github.io/lumenforge/#software"
+        },
+        "itemListElement": [
           {
-            "@type": "HowToStep",
+            "@type": "ListItem",
             "position": 1,
-            "name": "Download or build lumen.exe",
-            "text": "Download LumenForge-v1.0.0-win64.zip from GitHub Releases or compile from source with MinGW-w64, CMake 3.21+, and Ninja."
+            "name": "Original Core Recipes (7 Built-In Engine Showcases)"
           },
           {
-            "@type": "HowToStep",
+            "@type": "ListItem",
             "position": 2,
-            "name": "Inspect presets and validate a recipe",
-            "text": "Run lumen.exe list and lumen.exe validate recipes/catalog/visual-crit/54-celestial-railgun-orbital-annihilation.json to verify schema, styles, and cross-field rules."
+            "name": "Visual Crit Ultimates (20 1080p60 Cinema Moves)"
           },
           {
-            "@type": "HowToStep",
+            "@type": "ListItem",
             "position": 3,
-            "name": "Render PNG, Flipbook Atlas, Sequence, or MP4",
-            "text": "Execute lumen.exe render with any of the 70 built-in recipes or pipe custom JSON over stdin to produce deterministic output and manifest.json."
+            "name": "Eastern Xianxia & Mythos (9 Moves)"
           },
           {
-            "@type": "HowToStep",
+            "@type": "ListItem",
             "position": 4,
-            "name": "Connect AI agents via stdio MCP",
-            "text": "Add lumen.exe mcp --out <dir> to Claude Code, Codex, Windsurf, or Cursor using codex.example.toml or mcp.example.json."
+            "name": "Western Arcane & High Fantasy (9 Moves)"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "South Asian Vedic & Mythic (8 Moves)"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "African Mythos & Savanna (8 Moves)"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Pure Nature & Cataclysm (8 Moves)"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Cross-Cultural & Cosmic Hybrids (8 Moves)"
           }
         ]
       },
@@ -115,6 +289,13 @@
         "@id": "https://waterdolphinkiller.github.io/lumenforge/#faq",
         "name": "LumenForge 常见问题 (FAQ)",
         "url": "https://waterdolphinkiller.github.io/lumenforge/#comparison",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@id": "https://waterdolphinkiller.github.io/lumenforge/#webpage"
+        },
+        "about": {
+          "@id": "https://waterdolphinkiller.github.io/lumenforge/#software"
+        },
         "mainEntity": [
           {
             "@type": "Question",
@@ -164,22 +345,6 @@
               "text": "云端 AI 视频既难以扣出干净的直通 Alpha 透明边缘，也无法保证同一 Seed 帧级复现。LumenForge 100% 本地离线 GPU 渲染，零 API 费用、防串色半像素 UV 内缩，天生为游戏战斗招式与 AI Agent 自动化管线设计。"
             }
           }
-        ]
-      },
-      {
-        "@type": "ItemList",
-        "@id": "https://waterdolphinkiller.github.io/lumenforge/#catalog",
-        "name": "LumenForge 77 Built-In VFX Recipes (7 Original Core + 70 Choreographed Moves)",
-        "numberOfItems": 8,
-        "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "Original Core Recipes (7 Built-In Engine Showcases)"},
-          {"@type": "ListItem", "position": 2, "name": "Visual Crit Ultimates (20 1080p60 Cinema Moves)"},
-          {"@type": "ListItem", "position": 3, "name": "Eastern Xianxia & Mythos (9 Moves)"},
-          {"@type": "ListItem", "position": 4, "name": "Western Arcane & High Fantasy (9 Moves)"},
-          {"@type": "ListItem", "position": 5, "name": "South Asian Vedic & Mythic (8 Moves)"},
-          {"@type": "ListItem", "position": 6, "name": "African Mythos & Savanna (8 Moves)"},
-          {"@type": "ListItem", "position": 7, "name": "Pure Nature & Cataclysm (8 Moves)"},
-          {"@type": "ListItem", "position": 8, "name": "Cross-Cultural & Cosmic Hybrids (8 Moves)"}
         ]
       }
     ]
@@ -2174,6 +2339,105 @@
       background: rgba(246, 243, 236, 0.08);
       border-color: rgba(232, 184, 90, 0.35);
     }
+
+    /* ===== VERIFIED RELEASE STRIP, STATIC INDEX & ENGINE INTEGRATION ===== */
+    .release-facts {
+      margin-top: 20px;
+      padding: 14px 18px;
+      border-radius: 14px;
+      border: 1px solid var(--ink-line);
+      background: var(--ivory-card);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 20px;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+    .release-facts a, .inline-link, .footer-links a {
+      color: #8A5A12;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    .release-facts a:hover, .inline-link:hover, .footer-links a:hover { color: #5C3A06; }
+    .atelier-band .inline-link { color: var(--gold-bright); }
+    .atelier-band .inline-link:hover { color: #FFE19A; }
+    .release-links { display: flex; flex-wrap: wrap; gap: 8px 16px; font-weight: 600; }
+    .prim-styles-meta { font-family: var(--font-mono); font-size: 0.7rem; color: var(--ink-muted); margin-bottom: 6px; }
+    .catalog-index-details {
+      margin-top: 28px;
+      border: 1px solid var(--ink-line);
+      border-radius: 14px;
+      background: var(--ivory-card);
+      overflow: hidden;
+    }
+    .catalog-index-details > summary {
+      cursor: pointer;
+      padding: 14px 20px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--ink);
+      background: var(--ivory-soft);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .catalog-index-details > summary::-webkit-details-marker { display: none; }
+    .catalog-index-details > summary::after { content: "展开 +"; font-family: var(--font-mono); font-size: 0.76rem; color: var(--gold); }
+    .catalog-index-details[open] > summary::after { content: "收起 −"; }
+    .catalog-index-scroll { overflow-x: auto; max-height: 520px; }
+    .catalog-index-table { width: 100%; border-collapse: collapse; font-size: 0.8rem; min-width: 780px; }
+    .catalog-index-table th, .catalog-index-table td {
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--ink-line);
+      text-align: left;
+      white-space: nowrap;
+    }
+    .catalog-index-table td.wrap-col { white-space: normal; min-width: 220px; }
+    .catalog-index-table th { position: sticky; top: 0; background: var(--ivory-card); font-size: 0.74rem; color: var(--ink-muted); z-index: 1; }
+    .catalog-index-table a { color: #8A5A12; font-weight: 500; text-decoration: underline; text-underline-offset: 2px; }
+    .engine-grid {
+      margin-top: 22px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .engine-card {
+      padding: 18px 20px;
+      border-radius: 14px;
+      background: rgba(246, 243, 236, 0.04);
+      border: 1px solid rgba(246, 243, 236, 0.12);
+      color: rgba(246, 243, 236, 0.82);
+      font-size: 0.84rem;
+      line-height: 1.6;
+    }
+    .engine-card h3 { margin: 0 0 8px; font-size: 0.96rem; color: var(--gold-bright); font-weight: 600; }
+    .engine-card code { color: #FFE19A; background: rgba(255, 255, 255, 0.07); padding: 1px 5px; border-radius: 4px; font-size: 0.82em; }
+    .engine-card ul { margin: 6px 0 0; padding-left: 18px; }
+    .scope-note {
+      margin-top: 16px;
+      padding: 13px 16px;
+      border-radius: 10px;
+      background: rgba(232, 184, 90, 0.07);
+      border: 1px solid rgba(232, 184, 90, 0.24);
+      color: rgba(246, 243, 236, 0.8);
+      font-size: 0.82rem;
+      line-height: 1.6;
+    }
+    .footer-meta { display: flex; flex-wrap: wrap; justify-content: space-between; width: 100%; gap: 8px 20px; }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      width: 100%;
+      gap: 8px 16px;
+      padding-top: 12px;
+      border-top: 1px solid var(--ink-line);
+      font-size: 0.8rem;
+    }
   </style>
 </head>
 <body>
@@ -2231,6 +2495,7 @@
         <div class="hero-actions">
           <a class="btn btn-gold" href="#catalog"><span data-i18n="cta_explore">探索 77 款招式</span> <span class="btn-arrow" aria-hidden="true">→</span></a>
           <button class="btn btn-ghost" id="btn-detonate" type="button" data-i18n="cta_detonate">触发高潮冲击帧</button>
+          <a class="btn btn-ghost" href="https://github.com/waterdolphinkiller/lumenforge/releases/tag/v1.0.0" target="_blank" rel="noopener">下载 v1.0.0 (5.9 MB)</a>
         </div>
       </div>
 
@@ -2285,7 +2550,7 @@
         <div class="tldr-box">
           <div class="tldr-label">Executive Summary · 100% Local · Zero Cloud Upload</div>
           <p id="tldr-brief" lang="en">
-            <strong>LumenForge 1.0</strong> is a single-binary Windows x64 procedural VFX renderer (<code>lumen.exe</code>) built in C++20, HLSL, and Direct3D 11 with automatic WARP software fallback. It gives AI agents and game teams deterministic JSON-driven control over 12 GPU primitives, 17 visual style variants, 3D <code>pitch</code>/<code>roll</code> orientation, and 70 zero-dead-air choreographed moves—exporting straight-alpha PNGs, flipbook atlases, and 60fps MP4 clips via CLI or stdio MCP with zero Python, Unity, or cloud fees.
+            <strong>LumenForge 1.0</strong> is a single-binary Windows x64 procedural VFX renderer (<code>lumen.exe</code>) built in C++20, HLSL, and Direct3D 11 with automatic WARP software fallback. It gives AI agents and game teams deterministic JSON-driven control over 12 GPU primitives, 17 visual style variants, 3D <code>pitch</code>/<code>roll</code> orientation, and 77 built-in recipes (7 core + 70 zero-dead-air choreographed moves)—exporting straight-alpha PNGs, flipbook atlases, and 60fps MP4 clips via CLI or stdio MCP with zero Python, Unity, or cloud fees.
           </p>
         </div>
         <div class="metrics-quad">
@@ -2298,13 +2563,22 @@
             <div class="metric-lbl">HLSL 原语 · 17 变体样式</div>
           </div>
           <div class="metric-cell">
-            <div class="metric-val">70+</div>
-            <div class="metric-lbl">内置多文明与视觉暴击招式</div>
+            <div class="metric-val">77</div>
+            <div class="metric-lbl">内置配方（7 核心 + 70 精修）</div>
           </div>
           <div class="metric-cell">
             <div class="metric-val">MCP</div>
             <div class="metric-lbl">原生 stdio JSON-RPC 2.0</div>
           </div>
+        </div>
+      </div>
+      <div class="release-facts" role="region" aria-label="Verified v1.0.0 Release Specifications">
+        <span><strong>已验证发布包 v1.0.0</strong>：<code>lumen.exe</code> 1.89 MB · <code>win64.zip</code> 5.91 MB · <code>SHA-256: 579d4b94744f…</code> · CI <code>tests/smoke.py</code> 通过 20 Hz 零空帧与 WARP 回退校验 · MIT 开源</span>
+        <div class="release-links">
+          <a href="https://github.com/waterdolphinkiller/lumenforge" target="_blank" rel="noopener">GitHub 源码</a>
+          <a href="https://github.com/waterdolphinkiller/lumenforge/releases/download/v1.0.0/LumenForge-v1.0.0-win64.zip" target="_blank" rel="noopener">下载 win64.zip</a>
+          <a href="https://github.com/waterdolphinkiller/lumenforge/releases/download/v1.0.0/SHA256SUMS.txt" target="_blank" rel="noopener">SHA256SUMS.txt</a>
+          <a href="en/" hreflang="en">English Static Guide →</a>
         </div>
       </div>
     </section>
@@ -2314,17 +2588,162 @@
       <span class="kicker">01 · Core Foundry Primitives</span>
       <h2>12 种 GPU 程序化特效原语</h2>
       <p class="section-lead">
-        所有 70 款宏大招式均由以下 12 种内置 C++/HLSL 原语在最多 16 个时间轴图层上叠加、关键帧插值与 3D 空间编排而成。点击任意原语，立即在顶部暗曜舞台试演其光效特征。
+        全部 77 款内置配方（7 款原版核心 + 70 款扩展精修）均由以下 12 种 C++/HLSL 原语（共 17 种 <code>style</code> 变体）在最多 16 个时间轴图层上叠加、关键帧插值与 3D 空间编排而成。点击任意原语，立即在顶部暗曜舞台试演其光效特征。
       </p>
-      <div class="primitives-grid" id="primitives-grid"></div>
+      <div class="primitives-grid" id="primitives-grid">
+        <div class="prim-card" data-fx="slash">
+          <div class="prim-top">
+            <div><span class="prim-name">slash</span><span class="prim-cn">弧光斩击</span></div>
+            <div class="prim-swatches">
+              <span class="prim-dot" style="background:#ff4e0e"></span>
+              <span class="prim-dot" style="background:#ffcf65"></span>
+            </div>
+          </div>
+          <div class="prim-styles-meta">styles: default / blade</div>
+          <p class="prim-desc">Sweeping 3D Bezier plasma crescent &amp; embers</p>
+          <div class="prim-foot"><span>peak 0.39</span><span>点击试演 →</span></div>
+        </div>
+        <div class="prim-card" data-fx="storm">
+          <div class="prim-top">
+            <div><span class="prim-name">storm</span><span class="prim-cn">分支天雷</span></div>
+            <div class="prim-swatches">
+              <span class="prim-dot" style="background:#228cff"></span>
+              <span class="prim-dot" style="background:#95faff"></span>
+            </div>
+          </div>
+          <div class="prim-styles-meta">styles: default / cage / rift</div>
+          <p class="prim-desc">Branching electric discharge with ground arcs</p>
+          <div class="prim-foot"><span>peak 0.36</span><span>点击试演 →</span></div>
+        </div>
+        <div class="prim-card" data-fx="tide">
+          <div class="prim-top">
+            <div><span class="prim-name">tide</span><span class="prim-cn">卷涌怒涛</span></div>
+            <div class="prim-swatches">
+              <span class="prim-dot" style="background:#008b98"></span>
+              <span class="prim-dot" style="background:#8dfff2"></span>
+            </div>
+          </div>
+          <div class="prim-styles-meta">styles: default</div>
+          <p class="prim-desc">Twin curling waves, foam &amp; ballistic spray</p>
+          <div class="prim-foot"><span>peak 0.43</span><span>点击试演 →</span></div>
+        </div>
+        <div class="prim-card" data-fx="glacier">
+          <div class="prim-top">
+            <div><span class="prim-name">glacier</span><span class="prim-cn">棱面冰晶</span></div>
+            <div class="prim-swatches">
+              <span class="prim-dot" style="background:#208fc6"></span>
+              <span class="prim-dot" style="background:#bbffff"></span>
+            </div>
+          </div>
+          <div class="prim-styles-meta">styles: default</div>
+          <p class="prim-desc">Staggered faceted crystals &amp; frost splinters</p>
+          <div class="prim-foot"><span>peak 0.52</span><span>点击试演 →</span></div>
+        </div>
+        <div class="prim-card" data-fx="eclipse">
+          <div class="prim-top">
+            <div><span class="prim-name">eclipse</span><span class="prim-cn">黑洞吸积</span></div>
+            <div class="prim-swatches">
+              <span class="prim-dot" style="background:#6c36ff"></span>
+              <span class="prim-dot" style="background:#ff9954"></span>
+            </div>
+          </div>
+          <div class="prim-styles-meta">styles: default / sun / ring</div>
+          <p class="prim-desc">Lensed rotating accretion disk &amp; inward stars</p>
+          <div class="prim-foot"><span>peak 0.53</span><span>点击试演 →</span></div>
+        </div>
+        <div class="prim-card" data-fx="inferno">
+          <div class="prim-top">
+            <div><span class="prim-name">inferno</span><span class="prim-cn">体积烈焰</span></div>
+            <div class="prim-swatches">
+              <span class="prim-dot" style="background:#ff4208"></span>
+              <span class="prim-dot" style="background:#ffb32c"></span>
+            </div>
+          </div>
+          <div class="prim-styles-meta">styles: default</div>
+          <p class="prim-desc">Ray-marched expanding flame, soot &amp; embers</p>
+          <div class="prim-foot"><span>peak 0.32</span><span>点击试演 →</span></div>
+        </div>
+        <div class="prim-card" data-fx="nova">
+          <div class="prim-top">
+            <div><span class="prim-name">nova</span><span class="prim-cn">辐射震波</span></div>
+            <div class="prim-swatches">
+              <span class="prim-dot" style="background:#ff3916"></span>
+              <span class="prim-dot" style="background:#ffda85"></span>
+            </div>
+          </div>
+          <div class="prim-styles-meta">styles: default / sphere / slice</div>
+          <p class="prim-desc">Radial shock rings &amp; radiant energy spokes</p>
+          <div class="prim-foot"><span>peak 0.30</span><span>点击试演 →</span></div>
+        </div>
+        <div class="prim-card" data-fx="sanctum">
+          <div class="prim-top">
+            <div><span class="prim-name">sanctum</span><span class="prim-cn">极光法阵</span></div>
+            <div class="prim-swatches">
+              <span class="prim-dot" style="background:#00ad75"></span>
+              <span class="prim-dot" style="background:#adffb8"></span>
+            </div>
+          </div>
+          <div class="prim-styles-meta">styles: default / lotus / portal / pillars</div>
+          <p class="prim-desc">Rising aurora, rotating sigils &amp; light motes</p>
+          <div class="prim-foot"><span>peak 0.54</span><span>点击试演 →</span></div>
+        </div>
+        <div class="prim-card" data-fx="comet">
+          <div class="prim-top">
+            <div><span class="prim-name">comet</span><span class="prim-cn">弹道彗星</span></div>
+            <div class="prim-swatches">
+              <span class="prim-dot" style="background:#fa3510"></span>
+              <span class="prim-dot" style="background:#ffbe45"></span>
+            </div>
+          </div>
+          <div class="prim-styles-meta">styles: default / drop / skimmer</div>
+          <p class="prim-desc">Ballistic descent, streaming tail &amp; impact</p>
+          <div class="prim-foot"><span>peak 0.43</span><span>点击试演 →</span></div>
+        </div>
+        <div class="prim-card" data-fx="spiral">
+          <div class="prim-top">
+            <div><span class="prim-name">spiral</span><span class="prim-cn">螺旋风带</span></div>
+            <div class="prim-swatches">
+              <span class="prim-dot" style="background:#633dff"></span>
+              <span class="prim-dot" style="background:#df91ff"></span>
+            </div>
+          </div>
+          <div class="prim-styles-meta">styles: default / vortex / galaxy / dragon</div>
+          <p class="prim-desc">Helical wind ribbons &amp; spiralling dust vortex</p>
+          <div class="prim-foot"><span>peak 0.42</span><span>点击试演 →</span></div>
+        </div>
+        <div class="prim-card" data-fx="beam">
+          <div class="prim-top">
+            <div><span class="prim-name">beam</span><span class="prim-cn">聚能光束</span></div>
+            <div class="prim-swatches">
+              <span class="prim-dot" style="background:#d51a8d"></span>
+              <span class="prim-dot" style="background:#ffaddd"></span>
+            </div>
+          </div>
+          <div class="prim-styles-meta">styles: default / railgun / lance</div>
+          <p class="prim-desc">Gathering energy &amp; horizontal arcane beam</p>
+          <div class="prim-foot"><span>peak 0.44</span><span>点击试演 →</span></div>
+        </div>
+        <div class="prim-card" data-fx="sparks">
+          <div class="prim-top">
+            <div><span class="prim-name">sparks</span><span class="prim-cn">定向星火</span></div>
+            <div class="prim-swatches">
+              <span class="prim-dot" style="background:#fe6516"></span>
+              <span class="prim-dot" style="background:#ffe68e"></span>
+            </div>
+          </div>
+          <div class="prim-styles-meta">styles: default</div>
+          <p class="prim-desc">Directional particles with drag &amp; gravity</p>
+          <div class="prim-foot"><span>peak 0.35</span><span>点击试演 →</span></div>
+        </div>
+      </div>
     </section>
 
     <!-- ===== COMPLETE 70-MOVE EXHIBITION GALLERY ===== -->
     <section class="section section-divider reveal" id="catalog">
-      <span class="kicker">02 · Complete 70-Move Exhibition</span>
+      <span class="kicker">02 · Complete 77-Recipe Exhibition (7 Core + 70 Moves)</span>
       <h2 data-i18n="sec_cat_h2">全量 77 款招式图鉴（7 款原版核心 + 70 款扩展）</h2>
       <p class="section-lead">
-        涵盖 <strong>20 款 1080p60 电影级「视觉暴击」终极招式</strong> 与 <strong>50 款跨文明自然招式</strong>（东方仙侠、西方魔幻、南亚吠陀、非洲秘法、极致自然与星海融合）。全部 70 款配方均已通过严格 Schema 校验，可直接点选在舞台预览或一键复制渲染命令。
+        涵盖 <strong>20 款 1080p60 电影级「视觉暴击」终极招式</strong> 与 <strong>50 款跨文明自然招式</strong>（东方仙侠、西方魔幻、南亚吠陀、非洲秘法、极致自然与星海融合）。全部 77 款配方（含 7 款原版核心与 70 款扩展招式）均已通过严格 Schema 校验与 20 Hz 零空帧测试，可直接点选在舞台预览或一键复制渲染命令。
       </p>
 
       <div class="catalog-controls">
@@ -2346,6 +2765,94 @@
       </div>
 
       <div class="moves-grid" id="moves-grid"></div>
+
+      <details class="catalog-index-details">
+        <summary>全量 77 款招式静态索引表（含分类、图层数、时长、原语组合与配方 / MP4 直链）</summary>
+        <div class="catalog-index-scroll">
+          <table class="catalog-index-table">
+            <thead><tr><th>编号</th><th>招式名（中 / 英）</th><th>分类</th><th>图层</th><th>时长</th><th>原语</th><th>直链</th></tr></thead>
+            <tbody>
+            <tr><td><code>01</code></td><td class="wrap-col"><strong>青龙出海</strong> · Azure Dragon Ascent</td><td>东方仙侠</td><td>5</td><td>5.8s</td><td><code>tide, spiral, slash, storm, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/eastern/01-azure-dragon-ascent.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/01-azure-dragon-ascent.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>02</code></td><td class="wrap-col"><strong>朱雀焚天</strong> · Vermilion Bird Rebirth</td><td>东方仙侠</td><td>6</td><td>5.6s</td><td><code>sanctum, slash, eclipse, inferno, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/eastern/02-vermilion-bird-rebirth.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/02-vermilion-bird-rebirth.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>03</code></td><td class="wrap-col"><strong>九天剑阵</strong> · Nine-Heavens Sword Array</td><td>东方仙侠</td><td>8</td><td>6.2s</td><td><code>sanctum, slash, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/eastern/03-nine-heavens-sword-array.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/03-nine-heavens-sword-array.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>04</code></td><td class="wrap-col"><strong>太极两仪逆转</strong> · Taiji Yin-Yang Reversal</td><td>东方仙侠</td><td>5</td><td>6.0s</td><td><code>spiral, eclipse, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/eastern/04-taiji-yin-yang-reversal.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/04-taiji-yin-yang-reversal.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>05</code></td><td class="wrap-col"><strong>鲲鹏破渊</strong> · Kunpeng Abyssal Leap</td><td>东方仙侠</td><td>5</td><td>6.2s</td><td><code>tide, spiral, slash, comet, storm</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/eastern/05-kunpeng-abyssal-leap.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/05-kunpeng-abyssal-leap.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>06</code></td><td class="wrap-col"><strong>金莲法界</strong> · Golden Lotus Dharma Bloom</td><td>东方仙侠</td><td>5</td><td>5.6s</td><td><code>sanctum, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/eastern/06-lotus-dharma-bloom.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/06-lotus-dharma-bloom.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>07</code></td><td class="wrap-col"><strong>奔雷八卦掌</strong> · Eight-Trigram Thunder Palms</td><td>东方仙侠</td><td>5</td><td>5.6s</td><td><code>sanctum, storm, beam, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/eastern/07-thunder-palms-of-wudang.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/07-thunder-palms-of-wudang.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>08</code></td><td class="wrap-col"><strong>寒月广陵散</strong> · Frost-Moon Guqin Wave</td><td>东方仙侠</td><td>6</td><td>6.0s</td><td><code>eclipse, slash, glacier, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/eastern/08-frost-moon-guqin-wave.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/08-frost-moon-guqin-wave.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>09</code></td><td class="wrap-col"><strong>定海神针破苍穹</strong> · Ruyi Jingu Bang Sky-Splitter</td><td>东方仙侠</td><td>5</td><td>5.6s</td><td><code>sanctum, comet, inferno, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/eastern/09-monkey-king-golden-cudgel.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/09-monkey-king-golden-cudgel.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>10</code></td><td class="wrap-col"><strong>圣剑断光斩</strong> · Excalibur Radiant Cleave</td><td>西方魔幻</td><td>5</td><td>5.8s</td><td><code>sanctum, slash, beam, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/western/10-excalibur-radiant-cleave.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/10-excalibur-radiant-cleave.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>11</code></td><td class="wrap-col"><strong>女武神彩虹桥降临</strong> · Valkyrie Bifrost Descent</td><td>西方魔幻</td><td>7</td><td>5.8s</td><td><code>sanctum, spiral, comet, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/western/11-valkyrie-bifrost-descent.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/11-valkyrie-bifrost-descent.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>12</code></td><td class="wrap-col"><strong>大魔导师陨星灾变</strong> · Archmage Meteor Cataclysm</td><td>西方魔幻</td><td>7</td><td>6.4s</td><td><code>sanctum, comet, inferno, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/western/12-archmage-meteor-cataclysm.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/12-archmage-meteor-cataclysm.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>13</code></td><td class="wrap-col"><strong>虚空巫妖灵魂收割</strong> · Void Lich Soul Harvest</td><td>西方魔幻</td><td>5</td><td>5.8s</td><td><code>eclipse, slash, spiral, storm, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/western/13-void-lich-soul-harvest.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/13-void-lich-soul-harvest.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>14</code></td><td class="wrap-col"><strong>黑曜古龙吐息</strong> · Obsidian Dragonbreath</td><td>西方魔幻</td><td>4</td><td>5.8s</td><td><code>inferno, beam, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/western/14-dragonbreath-obsidian-forge.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/14-dragonbreath-obsidian-forge.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>15</code></td><td class="wrap-col"><strong>时空法师裂隙静止</strong> · Chronomancer Time Fracture</td><td>西方魔幻</td><td>5</td><td>6.0s</td><td><code>sanctum, eclipse, glacier, nova</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/western/15-chronomancer-time-fracture.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/15-chronomancer-time-fracture.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>16</code></td><td class="wrap-col"><strong>圣骑士神盾结界</strong> · Paladin Aegis Bastion</td><td>西方魔幻</td><td>5</td><td>5.6s</td><td><code>sanctum, beam, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/western/16-paladin-aegis-bastion.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/16-paladin-aegis-bastion.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>17</code></td><td class="wrap-col"><strong>克苏鲁血月裂隙</strong> · Eldritch Blood-Moon Rift</td><td>西方魔幻</td><td>5</td><td>6.0s</td><td><code>eclipse, spiral, storm, slash, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/western/17-eldritch-blood-moon-rift.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/17-eldritch-blood-moon-rift.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>18</code></td><td class="wrap-col"><strong>符文铁匠裂地重锤</strong> · Runesmith Anvil Quaker</td><td>西方魔幻</td><td>5</td><td>5.4s</td><td><code>sanctum, comet, inferno, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/western/18-runesmith-anvil-quaker.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/18-runesmith-anvil-quaker.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>19</code></td><td class="wrap-col"><strong>妙见神轮风暴</strong> · Sudarshana Chakra Tempest</td><td>南亚吠陀</td><td>5</td><td>5.8s</td><td><code>eclipse, spiral, slash, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/south-asian/19-sudarshana-chakra-tempest.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/19-sudarshana-chakra-tempest.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>20</code></td><td class="wrap-col"><strong>湿婆坦达瓦宇宙之舞</strong> · Shiva Tandava Cosmic Dance</td><td>南亚吠陀</td><td>6</td><td>6.2s</td><td><code>sanctum, nova, eclipse, inferno, storm</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/south-asian/20-shiva-tandava-cosmic-drum.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/20-shiva-tandava-cosmic-drum.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>21</code></td><td class="wrap-col"><strong>因陀罗金刚杵雷暴</strong> · Indra&#x27;s Vajra Monsoon</td><td>南亚吠陀</td><td>6</td><td>5.8s</td><td><code>tide, spiral, storm, beam, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/south-asian/21-indra-vajra-monsoon.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/21-indra-vajra-monsoon.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>22</code></td><td class="wrap-col"><strong>梵天法宝耀日聚变</strong> · Brahmastra Solar Convergence</td><td>南亚吠陀</td><td>6</td><td>6.2s</td><td><code>sanctum, beam, eclipse, inferno, nova</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/south-asian/22-brahmastra-solar-convergence.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/22-brahmastra-solar-convergence.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>23</code></td><td class="wrap-col"><strong>那伽神蛇缠渊怒涛</strong> · Naga Serpent Coil Deluge</td><td>南亚吠陀</td><td>5</td><td>5.8s</td><td><code>tide, spiral, storm, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/south-asian/23-naga-serpent-coil-deluge.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/23-naga-serpent-coil-deluge.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>24</code></td><td class="wrap-col"><strong>阿耆尼圣火通天柱</strong> · Agni Sacred Pyre Pillar</td><td>南亚吠陀</td><td>5</td><td>5.8s</td><td><code>sanctum, inferno, spiral, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/south-asian/24-agni-sacred-pyre-pillar.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/24-agni-sacred-pyre-pillar.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>25</code></td><td class="wrap-col"><strong>迦梨猩红蚀月舞</strong> · Kali Crimson Eclipse Dance</td><td>南亚吠陀</td><td>6</td><td>5.8s</td><td><code>eclipse, slash, storm, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/south-asian/25-kali-crimson-eclipse-dance.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/25-kali-crimson-eclipse-dance.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>26</code></td><td class="wrap-col"><strong>苏利耶太阳战车破晓</strong> · Surya Chariot Dawnbreak</td><td>南亚吠陀</td><td>5</td><td>5.8s</td><td><code>comet, beam, eclipse, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/south-asian/26-surya-chariot-dawnbreak.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/26-surya-chariot-dawnbreak.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>27</code></td><td class="wrap-col"><strong>尚戈双刃雷斧</strong> · Shango Double-Axe Thunder</td><td>非洲秘法</td><td>6</td><td>5.8s</td><td><code>sanctum, slash, storm, inferno, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/african/27-shango-double-axe-thunder.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/27-shango-double-axe-thunder.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>28</code></td><td class="wrap-col"><strong>奥孙黄金圣河涌流</strong> · Oshun Golden River Cascade</td><td>非洲秘法</td><td>5</td><td>5.8s</td><td><code>tide, spiral, sanctum, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/african/28-oshun-golden-river-cascade.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/28-oshun-golden-river-cascade.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>29</code></td><td class="wrap-col"><strong>奥雅飓风雷刃</strong> · Oya Whirlwind Tempest Blade</td><td>非洲秘法</td><td>5</td><td>5.8s</td><td><code>spiral, slash, storm, nova</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/african/29-oya-whirlwind-tempest-blade.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/29-oya-whirlwind-tempest-blade.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>30</code></td><td class="wrap-col"><strong>拉神太阳圣船审判</strong> · Ra Solar Barque Judgment</td><td>非洲秘法</td><td>5</td><td>5.8s</td><td><code>eclipse, comet, beam, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/african/30-ra-solar-barque-judgment.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/30-ra-solar-barque-judgment.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>31</code></td><td class="wrap-col"><strong>阿努比斯冥界黑曜之门</strong> · Anubis Duat Obsidian Gate</td><td>非洲秘法</td><td>5</td><td>5.8s</td><td><code>sanctum, eclipse, spiral, slash, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/african/31-anubis-duat-obsidian-gate.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/31-anubis-duat-obsidian-gate.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>32</code></td><td class="wrap-col"><strong>乞力马扎罗雪火双生</strong> · Kilimanjaro Frost-Savanna Flare</td><td>非洲秘法</td><td>5</td><td>5.8s</td><td><code>glacier, inferno, storm, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/african/32-kilimanjaro-frost-savanna-flare.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/32-kilimanjaro-frost-savanna-flare.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>33</code></td><td class="wrap-col"><strong>赞比西河神旋涡</strong> · Nyaminyami Zambezi Maelstrom</td><td>非洲秘法</td><td>5</td><td>5.8s</td><td><code>tide, spiral, storm, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/african/33-nyaminyami-zambezi-maelstrom.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/33-nyaminyami-zambezi-maelstrom.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>34</code></td><td class="wrap-col"><strong>远古星鼓唤灵</strong> · Ancestral Drum Starlight Call</td><td>非洲秘法</td><td>6</td><td>6.0s</td><td><code>sanctum, nova, spiral, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/african/34-ancestral-drum-starlight-call.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/34-ancestral-drum-starlight-call.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>35</code></td><td class="wrap-col"><strong>超级单体龙卷风触地</strong> · Supercell Tornado Touchdown</td><td>极致自然</td><td>5</td><td>6.0s</td><td><code>spiral, storm, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/nature-elemental/35-supercell-tornado-touchdown.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/35-supercell-tornado-touchdown.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>36</code></td><td class="wrap-col"><strong>火山碎屑流爆发</strong> · Volcanic Pyroclastic Eruption</td><td>极致自然</td><td>6</td><td>6.2s</td><td><code>inferno, comet, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/nature-elemental/36-volcanic-pyroclastic-eruption.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/36-volcanic-pyroclastic-eruption.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>37</code></td><td class="wrap-col"><strong>极光冰川崩裂</strong> · Arctic Aurora Glacier Shatter</td><td>极致自然</td><td>5</td><td>5.8s</td><td><code>sanctum, glacier, slash, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/nature-elemental/37-arctic-aurora-glacier-shatter.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/37-arctic-aurora-glacier-shatter.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>38</code></td><td class="wrap-col"><strong>深渊海啸巨壁</strong> · Abyssal Tsunami Wall</td><td>极致自然</td><td>5</td><td>5.8s</td><td><code>tide, spiral, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/nature-elemental/38-abyssal-tsunami-wall.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/38-abyssal-tsunami-wall.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>39</code></td><td class="wrap-col"><strong>地磁极光暴</strong> · Geomagnetic Solar Storm</td><td>极致自然</td><td>4</td><td>5.8s</td><td><code>eclipse, sanctum, storm, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/nature-elemental/39-magnetic-geomagnetic-storm.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/39-magnetic-geomagnetic-storm.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>40</code></td><td class="wrap-col"><strong>撒哈拉沙暴雷墙</strong> · Desert Haboob Lightning Wall</td><td>极致自然</td><td>4</td><td>5.8s</td><td><code>spiral, inferno, storm, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/nature-elemental/40-desert-haboob-lightning-wall.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/40-desert-haboob-lightning-wall.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>41</code></td><td class="wrap-col"><strong>深海生物荧光盛放</strong> · Bioluminescent Abyss Bloom</td><td>极致自然</td><td>4</td><td>6.0s</td><td><code>tide, spiral, sanctum, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/nature-elemental/41-bioluminescent-deep-bloom.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/41-bioluminescent-deep-bloom.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>42</code></td><td class="wrap-col"><strong>太阳日冕物质抛射</strong> · Solar Coronal Mass Ejection</td><td>极致自然</td><td>5</td><td>6.0s</td><td><code>eclipse, slash, beam, inferno, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/nature-elemental/42-solar-coronal-mass-ejection.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/42-solar-coronal-mass-ejection.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>43</code></td><td class="wrap-col"><strong>赛博居合·霓虹一闪</strong> · Cyber-Zen Neon Iaijutsu</td><td>跨文明星海</td><td>5</td><td>5.4s</td><td><code>sanctum, slash, storm, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/cosmic-hybrid/43-zen-cyber-neon-iaijutsu.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/43-zen-cyber-neon-iaijutsu.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>44</code></td><td class="wrap-col"><strong>莲华黑洞·星海寂灭</strong> · Vedic Black-Hole Lotus</td><td>跨文明星海</td><td>5</td><td>6.2s</td><td><code>sanctum, eclipse, spiral, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/cosmic-hybrid/44-vedic-cosmic-blackhole-lotus.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/44-vedic-cosmic-blackhole-lotus.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>45</code></td><td class="wrap-col"><strong>冰火诸神黄昏对撞</strong> · Frostfire Ragnarok Clash</td><td>跨文明星海</td><td>6</td><td>6.2s</td><td><code>glacier, inferno, beam, nova, storm, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/cosmic-hybrid/45-norse-frostfire-ragnarok-clash.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/45-norse-frostfire-ragnarok-clash.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>46</code></td><td class="wrap-col"><strong>星河碧玉剑域</strong> · Xianxia Stellar Jade Galaxy</td><td>跨文明星海</td><td>7</td><td>6.2s</td><td><code>spiral, eclipse, slash, sanctum, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/cosmic-hybrid/46-xianxia-stellar-jade-galaxy.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/46-xianxia-stellar-jade-galaxy.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>47</code></td><td class="wrap-col"><strong>非洲雷神与东方青龙合击</strong> · Savanna Storm &amp; Azure Dragon Convergence</td><td>跨文明星海</td><td>5</td><td>6.2s</td><td><code>tide, spiral, storm, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/cosmic-hybrid/47-savanna-storm-dragon-convergence.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/47-savanna-storm-dragon-convergence.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>48</code></td><td class="wrap-col"><strong>以太蒸汽轨道炮</strong> · Aether Steampunk Railcannon</td><td>跨文明星海</td><td>5</td><td>5.8s</td><td><code>sanctum, storm, beam, inferno, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/cosmic-hybrid/48-steampunk-aether-railcannon.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/48-steampunk-aether-railcannon.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>49</code></td><td class="wrap-col"><strong>炼金术贤者之石嬗变</strong> · Alchemical Prismatic Transmutation</td><td>跨文明星海</td><td>6</td><td>6.2s</td><td><code>sanctum, spiral, nova, glacier</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/cosmic-hybrid/49-alchemical-prismatic-transmutation.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/49-alchemical-prismatic-transmutation.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>50</code></td><td class="wrap-col"><strong>创世世界树超新星</strong> · Genesis World-Tree Supernova</td><td>跨文明星海</td><td>7</td><td>6.8s</td><td><code>tide, sanctum, spiral, eclipse, comet, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/cosmic-hybrid/50-genesis-world-tree-supernova.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/50-genesis-world-tree-supernova.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>51</code></td><td class="wrap-col"><strong>奇点坍缩·创世大爆炸</strong> · Singularity Implosion Genesis</td><td>视觉暴击</td><td>8</td><td>7.4s</td><td><code>spiral, eclipse, nova, storm, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/51-singularity-implosion-genesis.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/51-singularity-implosion-genesis.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>52</code></td><td class="wrap-col"><strong>万剑归宗·天穹剑牢</strong> · Thousand Swords Heavenly Cage</td><td>视觉暴击</td><td>12</td><td>7.2s</td><td><code>sanctum, slash, nova, storm, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/52-thousand-swords-heavenly-cage.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/52-thousand-swords-heavenly-cage.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>53</code></td><td class="wrap-col"><strong>利维坦深渊破海</strong> · Leviathan Abyssal Breach</td><td>视觉暴击</td><td>8</td><td>7.0s</td><td><code>tide, spiral, slash, comet, storm, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/53-leviathan-abyssal-maelstrom-breach.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/53-leviathan-abyssal-maelstrom-breach.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>54</code></td><td class="wrap-col"><strong>天基轨道歼星炮</strong> · Orbital Celestial Railgun</td><td>视觉暴击</td><td>8</td><td>7.0s</td><td><code>sanctum, comet, beam, inferno, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/54-celestial-railgun-orbital-annihilation.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/54-celestial-railgun-orbital-annihilation.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>55</code></td><td class="wrap-col"><strong>双星系碰撞华尔兹</strong> · Twin Galaxies Collision Waltz</td><td>视觉暴击</td><td>6</td><td>7.4s</td><td><code>spiral, eclipse, beam, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/55-twin-galaxies-collision-waltz.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/55-twin-galaxies-collision-waltz.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>56</code></td><td class="wrap-col"><strong>绯红次元断界斩</strong> · Crimson Dimension Sever</td><td>视觉暴击</td><td>8</td><td>6.6s</td><td><code>slash, storm, eclipse, nova, inferno, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/56-crimson-dimension-sever.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/56-crimson-dimension-sever.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>57</code></td><td class="wrap-col"><strong>不死鸟皇·日冕焚世</strong> · Phoenix Emperor Solar Corona</td><td>视觉暴击</td><td>9</td><td>6.8s</td><td><code>eclipse, slash, inferno, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/57-phoenix-emperor-solar-corona.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/57-phoenix-emperor-solar-corona.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>58</code></td><td class="wrap-col"><strong>超新星极光圣殿</strong> · Hypernova Aurora Cathedral</td><td>视觉暴击</td><td>7</td><td>7.0s</td><td><code>sanctum, comet, eclipse, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/58-hypernova-aurora-cathedral.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/58-hypernova-aurora-cathedral.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>59</code></td><td class="wrap-col"><strong>奥林匹斯天穹雷罚</strong> · Olympus Sky-Shatter</td><td>视觉暴击</td><td>9</td><td>6.8s</td><td><code>sanctum, storm, beam, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/59-zeus-olympus-sky-shatter.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/59-zeus-olympus-sky-shatter.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>60</code></td><td class="wrap-col"><strong>绝对零度·永恒冰宫</strong> · Absolute Zero Eternal Palace</td><td>视觉暴击</td><td>8</td><td>7.0s</td><td><code>spiral, eclipse, glacier, slash, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/60-absolute-zero-eternal-palace.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/60-absolute-zero-eternal-palace.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>61</code></td><td class="wrap-col"><strong>六道轮回·阿修罗法轮</strong> · Karmic Wheel of Samsara</td><td>视觉暴击</td><td>8</td><td>7.0s</td><td><code>sanctum, eclipse, slash, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/61-karmic-wheel-of-samsara.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/61-karmic-wheel-of-samsara.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>62</code></td><td class="wrap-col"><strong>尚戈日蚀灭世雷暴</strong> · Shango Solar-Eclipse Cataclysm</td><td>视觉暴击</td><td>8</td><td>6.8s</td><td><code>eclipse, slash, storm, inferno, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/62-shango-solar-eclipse-cataclysm.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/62-shango-solar-eclipse-cataclysm.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>63</code></td><td class="wrap-col"><strong>量子棱镜七彩折射爆</strong> · Quantum Prism Refraction Burst</td><td>视觉暴击</td><td>9</td><td>6.8s</td><td><code>glacier, beam, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/63-quantum-prism-refraction-burst.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/63-quantum-prism-refraction-burst.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>64</code></td><td class="wrap-col"><strong>真龙天帝·九霄降临</strong> · Dragon Emperor Nine-Realm Descent</td><td>视觉暴击</td><td>8</td><td>7.2s</td><td><code>tide, slash, spiral, storm, sanctum, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/64-dragon-emperor-nine-realm-descent.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/64-dragon-emperor-nine-realm-descent.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>65</code></td><td class="wrap-col"><strong>深渊虚空吞星巨口</strong> · Abyssal Void Devourer</td><td>视觉暴击</td><td>8</td><td>6.8s</td><td><code>eclipse, spiral, slash, beam, storm, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/65-abyssal-void-dragon-devour.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/65-abyssal-void-dragon-devour.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>66</code></td><td class="wrap-col"><strong>超级火山破灭天幕</strong> · Supervolcano Caldera Apocalypse</td><td>视觉暴击</td><td>8</td><td>7.4s</td><td><code>inferno, comet, storm, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/66-supervolcano-caldera-apocalypse.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/66-supervolcano-caldera-apocalypse.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>67</code></td><td class="wrap-col"><strong>时间领主·时球崩塌</strong> · Time Lord Chronosphere Collapse</td><td>视觉暴击</td><td>8</td><td>7.0s</td><td><code>sanctum, eclipse, glacier, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/67-time-lord-chronosphere-collapse.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/67-time-lord-chronosphere-collapse.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>68</code></td><td class="wrap-col"><strong>诸神黄昏·女武神枪雨</strong> · Ragnarok Valkyrie Spear Barrage</td><td>视觉暴击</td><td>9</td><td>7.0s</td><td><code>sanctum, comet, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/68-valkyrie-ragnarok-spear-barrage.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/68-valkyrie-ragnarok-spear-barrage.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>69</code></td><td class="wrap-col"><strong>星穹金莲·宇宙绽放</strong> · Astral Lotus Universe Bloom</td><td>视觉暴击</td><td>8</td><td>7.2s</td><td><code>sanctum, eclipse, spiral, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/69-astral-lotus-universe-bloom.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/69-astral-lotus-universe-bloom.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>70</code></td><td class="wrap-col"><strong>终焉三位一体·元素交响</strong> · Omega Trinity Elemental Finale</td><td>视觉暴击</td><td>14</td><td>8.0s</td><td><code>tide, glacier, inferno, storm, sanctum, spiral, slash, eclipse, nova, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/70-omega-trinity-elemental-finale.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/70-omega-trinity-elemental-finale.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>ORIG-01</code></td><td class="wrap-col"><strong>官方全景演示 (16s)</strong> · Original Full Showcase</td><td>原版核心</td><td>11</td><td>16.0s</td><td><code>slash, storm, tide, glacier, eclipse, inferno, sanctum, spiral, comet, nova</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/showcase.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/showcase.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>ORIG-02</code></td><td class="wrap-col"><strong>奥术射线</strong> · Original Arcane Beam</td><td>原版核心</td><td>3</td><td>3.5s</td><td><code>sanctum, beam, sparks</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/arcane-beam.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/arcane-beam.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>ORIG-03</code></td><td class="wrap-col"><strong>霜降冰潮</strong> · Original Frostfall</td><td>原版核心</td><td>3</td><td>4.2s</td><td><code>tide, storm, glacier</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/frostfall.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/frostfall.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>ORIG-04</code></td><td class="wrap-col"><strong>双月交斩</strong> · Original Twin Crescents</td><td>原版核心</td><td>3</td><td>3.0s</td><td><code>slash, nova</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/twin-crescents.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/twin-crescents.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>ORIG-05</code></td><td class="wrap-col"><strong>奇点日蚀 (单帧基准)</strong> · Original Eclipse Still</td><td>原版核心</td><td>1</td><td>3.3s</td><td><code>eclipse</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/eclipse.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/eclipse.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>ORIG-06</code></td><td class="wrap-col"><strong>极光透明序列</strong> · Original Aurora Sequence</td><td>原版核心</td><td>2</td><td>2.0s</td><td><code>spiral, sanctum</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/aurora-sequence.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/aurora-sequence.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            <tr><td><code>ORIG-07</code></td><td class="wrap-col"><strong>烈日图集 (Flipbook)</strong> · Original Sunburst Atlas</td><td>原版核心</td><td>2</td><td>2.0s</td><td><code>comet, inferno</code></td><td><a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/sunburst-atlas.json" target="_blank" rel="noopener">JSON</a> · <a href="previews/sunburst-atlas.mp4" target="_blank" rel="noopener">MP4</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
     </section>
 
     <!-- ===== DARK OBSIDIAN CLI & MCP ATELIER ===== -->
@@ -2361,7 +2868,7 @@
           <div class="step-card">
             <div class="step-idx">01</div>
             <h3 class="step-title">获取单文件引擎</h3>
-            <p class="step-text">从 GitHub Releases 下载预编译 <code>lumen.exe</code>，或使用 MinGW-w64 + Ninja 一键源码构建。</p>
+            <p class="step-text">从 <a class="inline-link" href="https://github.com/waterdolphinkiller/lumenforge/releases/tag/v1.0.0" target="_blank" rel="noopener">GitHub Releases v1.0.0</a> 下载预编译 <code>lumen.exe</code>（1.89 MB），或使用 MinGW-w64 + Ninja 一键源码构建。</p>
           </div>
           <div class="step-card">
             <div class="step-idx">02</div>
@@ -2376,7 +2883,7 @@
           <div class="step-card">
             <div class="step-idx">04</div>
             <h3 class="step-title">挂载 Stdio MCP</h3>
-            <p class="step-text">将 <code>lumen.exe mcp --out</code> 写入客户端配置，或直接向 Agent 提供 <code>SKILL.md</code>。</p>
+            <p class="step-text">将 <code>lumen.exe mcp --out</code> 写入客户端配置，或直接向 Agent 提供 <a class="inline-link" href="https://github.com/waterdolphinkiller/lumenforge/blob/main/skills/lumenforge-vfx/SKILL.md" target="_blank" rel="noopener"><code>SKILL.md</code></a>。</p>
           </div>
         </div>
 
@@ -2391,6 +2898,25 @@
             <button class="copy-code-btn" id="btn-copy-code" type="button">复制代码</button>
           </div>
           <pre class="code-pre" id="code-display"></pre>
+        </div>
+
+        <div class="engine-grid">
+          <div class="engine-card">
+            <h3>Three.js / WebGL Flipbook 接入</h3>
+            <p>导出 <code>format: "atlas"</code> + <code>background: "transparent"</code> 后，按 <code>manifest.json</code> 步进 UV：</p>
+            <p><code>offset.set(col / columns, 1 - (row + 1) / rows)</code><br /><code>repeat.set(1 / columns, 1 / rows)</code></p>
+          </div>
+          <div class="engine-card">
+            <h3>Phaser / PixiJS / Godot / Unity</h3>
+            <ul>
+              <li><strong>Phaser / PixiJS</strong>：按 <code>frameWidth</code> / <code>frameHeight</code> 行优先切分图集。</li>
+              <li><strong>Godot</strong>：设置 <code>Hframes = columns</code>、<code>Vframes = rows</code> 并按 <code>fps</code> 播放。</li>
+              <li><strong>Unity</strong>：<code>ParticleSystem</code> → Texture Sheet Animation → <code>Grid</code>。</li>
+            </ul>
+          </div>
+        </div>
+        <div class="scope-note">
+          <strong>工程边界（实事求是声明）：</strong>LumenForge 专注程序化 VFX 生成与导出，<strong>不包含</strong>骨骼绑定、通用 3D 流体求解、实时游戏循环、音频合成，也不直接导出 <code>.unitypackage</code> / <code>.uasset</code> 工程文件；原生可执行程序面向 Windows 10/11 x64（Direct3D 11 / WARP 软件回退），导出 MP4 需系统 <code>PATH</code> 存在支持 <code>libx264</code> 的 <code>ffmpeg</code>。完整规格见 <a class="inline-link" href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipe.schema.json" target="_blank" rel="noopener"><code>recipe.schema.json</code></a> 与 <a class="inline-link" href="llms-full.txt"><code>llms-full.txt</code></a>。
         </div>
       </section>
     </div>
@@ -2428,7 +2954,7 @@
             </tr>
             <tr>
               <td>AI Agent 控制力</td>
-              <td class="col-hl">原生 stdio MCP (3 工具) + JSON Schema + 70 款招式库</td>
+              <td class="col-hl">原生 stdio MCP (3 工具) + JSON Schema + 77 款配方（7 核心 + 70 扩展）</td>
               <td>仅自然语言提示词，无结构化校验</td>
               <td>需要复杂编辑器桥接与外部脚本</td>
             </tr>
@@ -2445,19 +2971,19 @@
       <div class="faq-grid">
         <article class="faq-card">
           <h3 class="faq-q" data-i18n="faq1_q">运行 LumenForge 需要安装 Unity、Unreal 或 Python 吗？</h3>
-          <p class="faq-a">不需要。发布包中的 <code>bin/lumen.exe</code> 为原生 C++20 静态链接可执行程序，HLSL 着色器已在编译期打包为嵌入式字节码；在无独立显卡环境下会自动回退到 Windows WARP 软件渲染。</p>
+          <p class="faq-a" data-i18n="faq1_a">不需要。发布包中的 <code>bin/lumen.exe</code> 为原生 C++20 静态链接可执行程序，HLSL 着色器已在编译期打包为嵌入式字节码；在无独立显卡环境下会自动回退到 Windows WARP 软件渲染。</p>
         </article>
         <article class="faq-card">
           <h3 class="faq-q" data-i18n="faq2_q">AI 编程助手如何调用并创作新招式？</h3>
-          <p class="faq-a">可通过标准输入输出启动 <code>lumen.exe mcp --out &lt;目录&gt;</code>，让 Claude Code、Codex 或 Cursor 直接调用 <code>vfx_catalog</code>、<code>vfx_validate</code> 与 <code>vfx_render</code>，并配合 <code>skills/lumenforge-vfx/SKILL.md</code> 按四拍节奏编排招式。</p>
+          <p class="faq-a" data-i18n="faq2_a">可通过标准输入输出启动 <code>lumen.exe mcp --out &lt;目录&gt;</code>，让 Claude Code、Codex 或 Cursor 直接调用 <code>vfx_catalog</code>、<code>vfx_validate</code> 与 <code>vfx_render</code>，并配合 <code>skills/lumenforge-vfx/SKILL.md</code> 按四拍节奏编排招式。</p>
         </article>
         <article class="faq-card">
           <h3 class="faq-q" data-i18n="faq3_q">能否直接导出可供游戏引擎使用的透明序列帧或图集？</h3>
-          <p class="faq-a">可以。将 <code>format</code> 设为 <code>atlas</code> 或 <code>sequence</code>、<code>background</code> 设为 <code>transparent</code>，即可导出直通 Alpha 透明 PNG 或带半像素 UV 内缩防串色的 Flipbook 精灵图集（单边最高 8192px）。</p>
+          <p class="faq-a" data-i18n="faq3_a">可以。将 <code>format</code> 设为 <code>atlas</code> 或 <code>sequence</code>、<code>background</code> 设为 <code>transparent</code>，即可导出直通 Alpha 透明 PNG 或带半像素 UV 内缩防串色的 Flipbook 精灵图集（单边最高 8192px）。</p>
         </article>
         <article class="faq-card">
           <h3 class="faq-q" data-i18n="faq4_q">导出 MP4 视频有什么前置条件？</h3>
-          <p class="faq-a">PNG 单帧、序列与图集均使用 Windows 系统内置 WIC，无需额外组件；仅导出无声 60fps MP4 时需要系统 PATH 中存在支持 <code>libx264</code> 的可信 <code>ffmpeg</code>，且画面宽高为偶数、背景非透明。</p>
+          <p class="faq-a" data-i18n="faq4_a">PNG 单帧、序列与图集均使用 Windows 系统内置 WIC，无需额外组件；仅导出无声 60fps MP4 时需要系统 PATH 中存在支持 <code>libx264</code> 的可信 <code>ffmpeg</code>，且画面宽高为偶数、背景非透明。</p>
         </article>
         <article class="faq-card">
           <h3 class="faq-q" data-i18n="faq5_q">用 Vibe Coding（Claude Code / Cursor / Bolt）做游戏，如何批量生成 AI 游戏技能招式？</h3>
@@ -2472,8 +2998,28 @@
   </main>
 
   <footer>
-    <div><strong>LumenForge v1.0.0</strong> · Windows x64 · C++20 · HLSL · Direct3D 11 · MIT License</div>
-    <div>12 GPU Primitives · 17 Styles + 3D Tilt · 70 Choreographed Moves + 7 Core Recipes · 100% Local Procedural VFX Foundry</div>
+    <div class="footer-meta">
+      <div><strong>LumenForge v1.0.0</strong> · Windows x64 · C++20 · HLSL · Direct3D 11 · MIT License · SHA-256: <code>579d4b94744fe5d7…</code></div>
+      <div>12 GPU Primitives · 17 Styles + 3D Tilt · 77 Built-In Recipes (7 Core + 70 Choreographed)</div>
+    </div>
+    <nav class="footer-links" aria-label="Project Resources">
+      <a href="https://github.com/waterdolphinkiller/lumenforge" target="_blank" rel="noopener">GitHub 源码</a>
+      <a href="https://github.com/waterdolphinkiller/lumenforge/releases/tag/v1.0.0" target="_blank" rel="noopener">Release v1.0.0</a>
+      <a href="https://github.com/waterdolphinkiller/lumenforge/releases/download/v1.0.0/SHA256SUMS.txt" target="_blank" rel="noopener">SHA256SUMS.txt</a>
+      <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/CATALOG.md" target="_blank" rel="noopener">CATALOG.md</a>
+      <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipe.schema.json" target="_blank" rel="noopener">recipe.schema.json</a>
+      <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/skills/lumenforge-vfx/SKILL.md" target="_blank" rel="noopener">SKILL.md</a>
+      <a href="en/" hreflang="en">English Guide (/en/)</a>
+      <a href="llms.txt">llms.txt</a>
+      <a href="llms-full.txt">llms-full.txt</a>
+      <a href="index.md">index.md</a>
+      <a href="video-sitemap.xml">video-sitemap.xml</a>
+      <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>
+      <a href="https://github.com/waterdolphinkiller/sprite-terrain" target="_blank" rel="noopener">sprite-terrain</a>
+      <a href="https://github.com/waterdolphinkiller/spritevault" target="_blank" rel="noopener">spritevault</a>
+      <a href="https://github.com/waterdolphinkiller/soundforge-sfx-engine" target="_blank" rel="noopener">soundforge-sfx-engine</a>
+      <a href="https://waterdolphinkiller.github.io/">waterdolphinkiller</a>
+    </nav>
   </footer>
 
   <div class="cinema-backdrop" id="cinema-modal" role="dialog" aria-modal="true" aria-labelledby="cinema-title">
@@ -3398,9 +3944,13 @@
           tl_replay: "↺ 重播",
           tl_tracks: "≡ 轨道",
           faq1_q: "运行 LumenForge 需要安装 Unity、Unreal 或 Python 吗？",
+          faq1_a: "不需要。发布包中的 bin/lumen.exe 为原生 C++20 静态链接可执行程序，HLSL 着色器已在编译期打包为嵌入式字节码；在无独立显卡环境下会自动回退到 Windows WARP 软件渲染。",
           faq2_q: "AI 编程助手如何调用并创作新招式？",
+          faq2_a: "可通过标准输入输出启动 lumen.exe mcp --out <目录>，让 Claude Code、Codex 或 Cursor 直接调用 vfx_catalog、vfx_validate 与 vfx_render，并配合 skills/lumenforge-vfx/SKILL.md 按四拍节奏编排招式。",
           faq3_q: "能否直接导出可供游戏引擎使用的透明序列帧或图集？",
+          faq3_a: "可以。将 format 设为 atlas 或 sequence、background 设为 transparent，即可导出直通 Alpha 透明 PNG 或带半像素 UV 内缩防串色的 Flipbook 精灵图集（单边最高 8192px）。",
           faq4_q: "导出 MP4 视频有什么前置条件？",
+          faq4_a: "PNG 单帧、序列与图集均使用 Windows 系统内置 WIC，无需额外组件；仅导出无声 60fps MP4 时需要系统 PATH 中存在支持 libx264 的可信 ffmpeg，且画面宽高为偶数、背景非透明。",
           faq5_q: "用 Vibe Coding（Claude Code / Cursor / Bolt）做游戏，如何批量生成 AI 游戏技能招式？",
           faq5_a: "直接把 lumen.exe mcp 接入 Claude Code、Cursor、Windsurf 或 Codex，或直接调用内置 77 款招式配方；一次输出带直通透明通道的 Flipbook 精灵图集与 manifest.json，无缝贴进 Three.js、Phaser、Godot 或 Unity 游戏引擎。",
           faq6_q: "做游戏技能特效为什么用本地 HLSL MCP，而不是云端 AI 视频模型？",
@@ -3433,9 +3983,13 @@
           tl_replay: "↺ Replay",
           tl_tracks: "≡ Tracks",
           faq1_q: "Does LumenForge require Unity, Unreal, or Python?",
+          faq1_a: "No. bin/lumen.exe (1.89 MB) is a statically linked C++20 Windows x64 binary with embedded DXBC shaders compiled from HLSL. If no hardware Direct3D 11 GPU is available, it automatically falls back to Windows WARP CPU rendering.",
           faq2_q: "How do AI coding agents (Claude Code, Cursor, Codex) invoke LumenForge?",
+          faq2_a: "Start lumen.exe mcp --out <dir> over stdio using mcp.example.json or codex.example.toml. Agents call vfx_catalog, vfx_validate, and vfx_render via JSON-RPC 2.0, optionally guided by skills/lumenforge-vfx/SKILL.md.",
           faq3_q: "Can it export transparent flipbook sprite sheets for game engines?",
+          faq3_a: "Yes. Set format to atlas or sequence and background to transparent to export 8-bit straight-alpha PNGs or Flipbook sprite sheets (up to 8192px per side, 32M pixels total) with half-pixel UV-safe layout and manifest.json.",
           faq4_q: "What is required to export silent 60fps MP4 videos?",
+          faq4_a: "PNG stills, sequences, and atlases use built-in Windows WIC with zero external tools. Silent H.264 MP4 export requires a trusted ffmpeg binary with libx264 on PATH, even dimensions, and an opaque background (arena or black).",
           faq5_q: "How do vibe coding game developers generate AI game skill VFX for Three.js, Phaser, Godot, or Unity?",
           faq5_a: "Connect lumen.exe mcp directly to Claude Code, Cursor, Windsurf, or Codex—or render any of the 77 built-in JSON recipes to output straight-alpha flipbook sprite sheets and manifest.json ready for Three.js, Phaser, PixiJS, Godot, and Unity.",
           faq6_q: "Why use a local deterministic HLSL MCP server instead of cloud AI video generators for game skills?",

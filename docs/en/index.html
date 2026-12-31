@@ -1,0 +1,2231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LumenForge — Headless D3D11 Procedural VFX &amp; MCP Server</title>
+  <meta name="description" content="Zero-dependency Windows x64 C++20/HLSL VFX engine &amp; stdio MCP server. Export straight-alpha flipbooks &amp; 60fps MP4 from 77 JSON recipes. MIT licensed." />
+  <meta name="author" content="waterdolphinkiller" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#07080C" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+  <link rel="manifest" href="../site.webmanifest" />
+  <link rel="canonical" href="https://waterdolphinkiller.github.io/lumenforge/en/" />
+  <link rel="alternate" hreflang="zh-CN" href="https://waterdolphinkiller.github.io/lumenforge/" />
+  <link rel="alternate" hreflang="en" href="https://waterdolphinkiller.github.io/lumenforge/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://waterdolphinkiller.github.io/lumenforge/" />
+  <link rel="describedby" type="text/plain" href="https://waterdolphinkiller.github.io/lumenforge/llms.txt" />
+  <link rel="alternate" type="text/plain" title="LLMs.txt — AI Crawler Index" href="https://waterdolphinkiller.github.io/lumenforge/llms.txt" />
+  <link rel="alternate" type="text/plain" title="LLMs Full Technical Spec" href="https://waterdolphinkiller.github.io/lumenforge/llms-full.txt" />
+  <link rel="alternate" type="text/markdown" title="LumenForge Markdown Companion" href="https://waterdolphinkiller.github.io/lumenforge/index.md" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="LumenForge" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="zh_CN" />
+  <meta property="og:title" content="LumenForge — Headless D3D11 Procedural VFX &amp; MCP Server" />
+  <meta property="og:description" content="Single 1.89 MB Windows x64 C++20/HLSL renderer &amp; stdio MCP server. 12 GPU primitives, 17 styles + 3D tilt, 77 built-in JSON recipes, straight-alpha flipbooks &amp; 60fps MP4." />
+  <meta property="og:url" content="https://waterdolphinkiller.github.io/lumenforge/en/" />
+  <meta property="og:image" content="https://waterdolphinkiller.github.io/lumenforge/og-cover.png" />
+  <meta property="og:image:secure_url" content="https://waterdolphinkiller.github.io/lumenforge/og-cover.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="LumenForge Direct3D 11 procedural VFX showcase — orbital railgun, rainbow prism refraction, 3-axis chronosphere, and astral lotus" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="LumenForge — Headless D3D11 Procedural VFX &amp; MCP Server" />
+  <meta name="twitter:description" content="Deterministic GPU VFX for AI agents &amp; indie game devs. 12 HLSL primitives, 17 styles, 77 built-in recipes, straight-alpha flipbooks, native stdio MCP." />
+  <meta name="twitter:image" content="https://waterdolphinkiller.github.io/lumenforge/og-cover.png" />
+  <meta name="twitter:image:alt" content="LumenForge Direct3D 11 procedural VFX showcase" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://waterdolphinkiller.github.io/#author",
+      "name": "waterdolphinkiller",
+      "jobTitle": "Independent Open-Source Developer",
+      "url": "https://github.com/waterdolphinkiller",
+      "sameAs": [
+        "https://github.com/waterdolphinkiller",
+        "https://waterdolphinkiller.github.io/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://waterdolphinkiller.github.io/lumenforge/#website",
+      "name": "LumenForge",
+      "description": "Zero-dependency Windows x64 Direct3D 11/HLSL procedural VFX engine & stdio MCP server with 12 GPU primitives, 17 styles, and 77 built-in JSON recipes.",
+      "url": "https://waterdolphinkiller.github.io/lumenforge/",
+      "inLanguage": [
+        "zh-CN",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://waterdolphinkiller.github.io/#author"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://waterdolphinkiller.github.io/lumenforge/en/#webpage",
+      "url": "https://waterdolphinkiller.github.io/lumenforge/en/",
+      "name": "LumenForge — Headless D3D11 Procedural VFX & MCP Server",
+      "description": "Zero-dependency Windows x64 C++20/HLSL VFX engine & stdio MCP server. Export straight-alpha flipbooks & 60fps MP4 from 77 JSON recipes. MIT licensed.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://waterdolphinkiller.github.io/lumenforge/#website"
+      },
+      "about": {
+        "@id": "https://waterdolphinkiller.github.io/lumenforge/#software"
+      },
+      "mainEntity": {
+        "@id": "https://waterdolphinkiller.github.io/lumenforge/#software"
+      },
+      "author": {
+        "@id": "https://waterdolphinkiller.github.io/#author"
+      },
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-31",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://waterdolphinkiller.github.io/lumenforge/og-cover.png",
+        "width": 1200,
+        "height": 630
+      },
+      "breadcrumb": {
+        "@id": "https://waterdolphinkiller.github.io/lumenforge/en/#breadcrumb"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "#tldr-brief"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://waterdolphinkiller.github.io/lumenforge/en/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Waterdolphin",
+          "item": "https://waterdolphinkiller.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "LumenForge",
+          "item": "https://waterdolphinkiller.github.io/lumenforge/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "English Guide & Catalog",
+          "item": "https://waterdolphinkiller.github.io/lumenforge/en/"
+        }
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://waterdolphinkiller.github.io/lumenforge/#source",
+      "name": "LumenForge Source Code",
+      "codeRepository": "https://github.com/waterdolphinkiller/lumenforge",
+      "programmingLanguage": [
+        "C++20",
+        "HLSL"
+      ],
+      "runtimePlatform": "Windows 10/11 x64 (Direct3D 11 / WARP)",
+      "license": "https://opensource.org/licenses/MIT",
+      "author": {
+        "@id": "https://waterdolphinkiller.github.io/#author"
+      },
+      "targetProduct": {
+        "@id": "https://waterdolphinkiller.github.io/lumenforge/#software"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://waterdolphinkiller.github.io/lumenforge/#software",
+      "name": "LumenForge",
+      "url": "https://waterdolphinkiller.github.io/lumenforge/",
+      "image": "https://waterdolphinkiller.github.io/lumenforge/og-cover.png",
+      "screenshot": "https://waterdolphinkiller.github.io/lumenforge/og-cover.png",
+      "softwareVersion": "1.0.0",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Windows 10, Windows 11 (x64)",
+      "license": "https://opensource.org/licenses/MIT",
+      "isAccessibleForFree": true,
+      "fileSize": "5.9MB",
+      "downloadUrl": "https://github.com/waterdolphinkiller/lumenforge/releases/download/v1.0.0/LumenForge-v1.0.0-win64.zip",
+      "releaseNotes": "https://github.com/waterdolphinkiller/lumenforge/releases/tag/v1.0.0",
+      "author": {
+        "@id": "https://waterdolphinkiller.github.io/#author"
+      },
+      "publisher": {
+        "@id": "https://waterdolphinkiller.github.io/#author"
+      },
+      "isPartOf": {
+        "@id": "https://waterdolphinkiller.github.io/lumenforge/#website"
+      },
+      "sameAs": [
+        "https://github.com/waterdolphinkiller/lumenforge",
+        "https://github.com/waterdolphinkiller/lumenforge/releases/tag/v1.0.0"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Zero-dependency Windows x64 headless procedural VFX renderer (1.89 MB lumen.exe) and stdio MCP server in C++20, HLSL, and Direct3D 11 with automatic WARP CPU fallback, 12 GPU primitives, 17 visual style variants, 3D pitch/roll orientation, and 77 built-in JSON recipes (7 core + 70 choreographed moves).",
+      "featureList": [
+        "12 built-in GPU procedural VFX primitives (slash, storm, tide, glacier, eclipse, inferno, nova, sanctum, comet, spiral, beam, sparks)",
+        "17 visual style variants plus 3D pitch (-90..90 deg) and roll (-180..180 deg) orientation",
+        "77 built-in recipes: 7 core reference recipes + 70 choreographed moves (including 20 1080p60 Visual Crit ultimates)",
+        "Native stdio JSON-RPC 2.0 MCP server (vfx_catalog, vfx_validate, vfx_render)",
+        "Deterministic seed repeatability and straight-alpha PNG, sequence, flipbook atlas (up to 8192px), and MP4 export",
+        "Zero runtime dependencies: single 1.89 MB lumen.exe with Direct3D 11 and automatic Windows WARP CPU fallback"
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://waterdolphinkiller.github.io/lumenforge/en/#article",
+      "headline": "LumenForge v1.0.0: Deterministic Headless Direct3D 11 VFX & MCP Guide",
+      "description": "Complete English technical reference for LumenForge: 12 HLSL primitives, 17 styles, engine integration for Three.js/Phaser/Godot/Unity, stdio MCP setup, and all 77 built-in recipes.",
+      "url": "https://waterdolphinkiller.github.io/lumenforge/en/",
+      "mainEntityOfPage": {
+        "@id": "https://waterdolphinkiller.github.io/lumenforge/en/#webpage"
+      },
+      "image": "https://waterdolphinkiller.github.io/lumenforge/og-cover.png",
+      "inLanguage": "en",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-31",
+      "author": {
+        "@id": "https://waterdolphinkiller.github.io/#author"
+      },
+      "publisher": {
+        "@id": "https://waterdolphinkiller.github.io/#author"
+      },
+      "about": {
+        "@id": "https://waterdolphinkiller.github.io/lumenforge/#software"
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://waterdolphinkiller.github.io/lumenforge/#hero-video",
+      "name": "LumenForge Official Full Showcase (1080p30 H.264, 16s)",
+      "description": "Direct3D 11 procedural VFX showcase cycling 11 layers across 10 core primitives from recipes/showcase.json.",
+      "thumbnailUrl": "https://waterdolphinkiller.github.io/lumenforge/thumbs/showcase.webp",
+      "contentUrl": "https://waterdolphinkiller.github.io/lumenforge/previews/showcase.mp4",
+      "uploadDate": "2026-12-28",
+      "duration": "PT16S",
+      "encodingFormat": "video/mp4",
+      "width": 1920,
+      "height": 1080,
+      "isPartOf": {
+        "@id": "https://waterdolphinkiller.github.io/lumenforge/en/#webpage"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://waterdolphinkiller.github.io/lumenforge/en/#catalog",
+      "name": "LumenForge 77 Built-In VFX Recipes (7 Core + 70 Choreographed Moves)",
+      "numberOfItems": 8,
+      "isPartOf": {
+        "@id": "https://waterdolphinkiller.github.io/lumenforge/en/#webpage"
+      },
+      "about": {
+        "@id": "https://waterdolphinkiller.github.io/lumenforge/#software"
+      },
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Original Core Reference Recipes (7)"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Visual Crit Ultimates (1080p60 · 64-step) (20)"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Eastern Xianxia & Mythos (9)"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Western Arcane & High Fantasy (9)"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "South Asian Vedic & Mythic (8)"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "African Mythos & Savanna (8)"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Pure Nature & Cataclysm (8)"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Cross-Cultural & Cosmic Hybrids (8)"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://waterdolphinkiller.github.io/lumenforge/en/#faq",
+      "name": "LumenForge Frequently Asked Questions",
+      "url": "https://waterdolphinkiller.github.io/lumenforge/en/#faq",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://waterdolphinkiller.github.io/lumenforge/en/#webpage"
+      },
+      "about": {
+        "@id": "https://waterdolphinkiller.github.io/lumenforge/#software"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does LumenForge require Unity, Unreal, Python, or a dedicated GPU?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. bin/lumen.exe (1.89 MB) is a statically linked C++20 Windows x64 binary with embedded DXBC shaders compiled from HLSL. If no hardware Direct3D 11 GPU is available, it automatically falls back to Windows WARP CPU rendering."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do AI coding agents (Claude Code, Cursor, Windsurf, Codex) invoke LumenForge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start lumen.exe mcp --out <dir> over stdio using mcp.example.json or codex.example.toml. Agents call vfx_catalog, vfx_validate, and vfx_render via JSON-RPC 2.0, optionally guided by skills/lumenforge-vfx/SKILL.md."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it export transparent flipbook sprite sheets for game engines?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Set format to atlas or sequence and background to transparent to export 8-bit straight-alpha PNGs or Flipbook sprite sheets (up to 8192px per side, 32M pixels total) with half-pixel UV-safe layout and manifest.json."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is required to export silent 60fps MP4 videos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PNG stills, sequences, and atlases use built-in Windows WIC with zero external tools. Silent H.264 MP4 export requires a trusted ffmpeg binary with libx264 on PATH, even dimensions, and an opaque background (arena or black)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do vibe coding developers batch-generate AI game skill VFX for Three.js, Phaser, Godot, or Unity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Connect lumen.exe mcp to Claude Code, Cursor, Windsurf, or Codex—or render any of the 77 built-in JSON recipes (7 core + 70 choreographed moves) to emit straight-alpha flipbooks and manifest.json ready for Three.js, Phaser, PixiJS, Godot, and Unity."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why use a local deterministic HLSL MCP server instead of cloud AI video generators for game skills?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cloud AI video generators rarely produce clean straight-alpha edges or seed-locked determinism. LumenForge renders 100% locally offline with zero API fees, exact seed repeatability, half-pixel UV anti-bleed, and JSON Schema validation."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <style>
+    :root {
+      --obsidian: #0A0B0F;
+      --obsidian-elev: #12141B;
+      --ivory: #F6F3EC;
+      --ivory-soft: #EFEAE0;
+      --ivory-card: #FCFBF8;
+      --ink: #141519;
+      --ink-muted: #52555E;
+      --ink-line: rgba(20, 21, 25, 0.12);
+      --gold: #C68B2C;
+      --gold-bright: #E8B85A;
+      --font-serif: "Instrument Serif", Georgia, serif;
+      --font-sans: "Inter", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: "JetBrains Mono", Consolas, monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+    body {
+      margin: 0;
+      background: var(--ivory);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+    }
+    a { color: #8A5A12; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: #5C3A06; }
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.86em;
+      background: rgba(20, 21, 25, 0.06);
+      padding: 1px 5px;
+      border-radius: 5px;
+    }
+    pre {
+      margin: 14px 0 0;
+      padding: 18px 20px;
+      border-radius: 12px;
+      background: #0D0F15;
+      color: #EFEAE0;
+      overflow-x: auto;
+      font-family: var(--font-mono);
+      font-size: 0.83rem;
+      line-height: 1.6;
+      border: 1px solid rgba(232, 184, 90, 0.22);
+    }
+    pre code { background: none; padding: 0; color: inherit; font-size: inherit; }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(10, 11, 15, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(246, 243, 236, 0.1);
+      padding: 14px clamp(16px, 4vw, 48px);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      color: var(--ivory);
+      text-decoration: none;
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+    }
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--gold-bright);
+      box-shadow: 0 0 12px rgba(232, 184, 90, 0.75);
+    }
+    nav { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 0.86rem; }
+    nav a { color: rgba(246, 243, 236, 0.82); text-decoration: none; }
+    nav a:hover { color: var(--gold-bright); }
+    .nav-pill {
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--gold-bright);
+      color: #0A0B0F !important;
+      font-weight: 600;
+    }
+    .hero {
+      background: radial-gradient(circle at 75% 20%, rgba(232, 184, 90, 0.14), transparent 52%), var(--obsidian);
+      color: var(--ivory);
+      padding: clamp(44px, 7vw, 88px) clamp(16px, 4vw, 48px) 56px;
+    }
+    .hero-inner, .section, footer { max-width: 1240px; margin: 0 auto; }
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+    }
+    h1 {
+      margin: 12px 0 16px;
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: clamp(2.5rem, 6vw, 4.4rem);
+      line-height: 1.06;
+      letter-spacing: -0.015em;
+    }
+    h1 em { color: var(--gold-bright); font-style: italic; }
+    .hero p.lead { max-width: 780px; color: rgba(246, 243, 236, 0.82); font-size: 1.05rem; margin: 0 0 24px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 11px 22px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .btn-primary { background: var(--gold-bright); color: #0A0B0F; }
+    .btn-primary:hover { background: #F5CE7A; color: #0A0B0F; }
+    .btn-ghost { border: 1px solid rgba(246, 243, 236, 0.28); color: var(--ivory); }
+    .btn-ghost:hover { border-color: var(--gold-bright); color: var(--gold-bright); }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: 28px;
+      align-items: center;
+    }
+    .hero-media img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 14px;
+      border: 1px solid rgba(232, 184, 90, 0.26);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.48);
+    }
+    .hero-media figcaption {
+      margin-top: 8px;
+      font-size: 0.78rem;
+      color: rgba(246, 243, 236, 0.62);
+      font-family: var(--font-mono);
+    }
+    .hero-media figcaption a { color: var(--gold-bright); }
+    .facts-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-top: 24px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(246, 243, 236, 0.12);
+    }
+    .fact { font-size: 0.82rem; color: rgba(246, 243, 236, 0.72); }
+    .fact strong { display: block; color: var(--gold-bright); font-family: var(--font-mono); font-size: 0.92rem; }
+    .section { padding: clamp(40px, 5vw, 68px) clamp(16px, 4vw, 48px); border-bottom: 1px solid var(--ink-line); }
+    .kicker { font-family: var(--font-mono); font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); }
+    h2 { margin: 6px 0 12px; font-family: var(--font-serif); font-weight: 400; font-size: clamp(1.9rem, 3.6vw, 2.7rem); line-height: 1.15; }
+    h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    .section-lead { max-width: 780px; color: var(--ink-muted); margin: 0 0 22px; }
+    .muted { color: var(--ink-muted); font-weight: 400; }
+    .tldr {
+      background: var(--ivory-card);
+      border: 1px solid var(--ink-line);
+      border-left: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 18px 22px;
+    }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--ink-line); border-radius: 12px; background: var(--ivory-card); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.87rem; min-width: 680px; }
+    th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--ink-line); vertical-align: top; }
+    th { background: var(--ivory-soft); font-weight: 600; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink-muted); }
+    tr:last-child td { border-bottom: none; }
+    .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 4px; vertical-align: middle; border: 1px solid rgba(0,0,0,0.18); }
+    .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+    .panel { background: var(--ivory-card); border: 1px solid var(--ink-line); border-radius: 12px; padding: 20px 22px; }
+    .cat-block { margin-top: 34px; }
+    .cat-block > h3 { font-family: var(--font-serif); font-size: 1.55rem; font-weight: 400; margin-bottom: 14px; }
+    .moves-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(265px, 1fr)); gap: 16px; }
+    .move-card {
+      background: var(--ivory-card);
+      border: 1px solid var(--ink-line);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .thumb-link { position: relative; display: block; background: #0A0B0F; aspect-ratio: 16 / 9; }
+    .thumb-link img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .dur-badge {
+      position: absolute;
+      right: 8px;
+      bottom: 8px;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: rgba(7, 8, 12, 0.82);
+      color: #F6F3EC;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+    }
+    .move-body { padding: 12px 14px 14px; display: flex; flex-direction: column; flex: 1; }
+    .move-meta { font-family: var(--font-mono); font-size: 0.7rem; color: var(--ink-muted); margin-bottom: 4px; }
+    .move-body h3 { font-size: 0.98rem; margin: 0 0 2px; }
+    .move-cn { margin: 0 0 6px; font-size: 0.8rem; color: var(--gold); font-weight: 500; }
+    .move-desc { margin: 0 0 10px; font-size: 0.8rem; color: var(--ink-muted); flex: 1; }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 10px; }
+    .tag {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      padding: 2px 6px;
+      border-radius: 5px;
+      background: var(--ivory-soft);
+      color: var(--ink);
+    }
+    .link-row { display: flex; gap: 14px; font-size: 0.8rem; font-weight: 600; }
+    .faq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+    .faq-card { background: var(--ivory-card); border: 1px solid var(--ink-line); border-radius: 12px; padding: 18px 20px; }
+    .faq-card h3 { font-size: 0.98rem; margin: 0 0 8px; }
+    .faq-card p { margin: 0; font-size: 0.87rem; color: var(--ink-muted); }
+    footer {
+      padding: 34px clamp(16px, 4vw, 48px) 48px;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 10px 18px; }
+    @media (max-width: 860px) {
+      .hero-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="../"><span class="brand-dot" aria-hidden="true"></span><span>LumenForge</span></a>
+    <nav aria-label="Primary Navigation">
+      <a href="#primitives">12 Primitives</a>
+      <a href="#setup">CLI &amp; MCP</a>
+      <a href="#catalog">77 Recipes</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://github.com/waterdolphinkiller/lumenforge" target="_blank" rel="noopener">GitHub</a>
+      <a class="nav-pill" href="../" hreflang="zh-CN">Live Stage (中文)</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-grid">
+          <div>
+            <span class="eyebrow">WINDOWS X64 · C++20 · HLSL · DIRECT3D 11 · STDIO MCP · MIT</span>
+            <h1>Procedural <em>Light</em>,<br />Forged for Agents.</h1>
+            <p class="lead" id="tldr-brief">
+              <strong>LumenForge v1.0.0</strong> is a zero-dependency Windows x64 procedural VFX renderer (<code>bin/lumen.exe</code>, 1.89 MB) and native <strong>stdio MCP server</strong>. Pass declarative JSON recipes to deterministically export straight-alpha flipbook sprite sheets, PNG sequences, still frames, and silent 60fps MP4 clips for <strong>Three.js, Phaser, PixiJS, Godot, Unity, and Unreal</strong>—with automatic Windows WARP CPU fallback and zero cloud fees.
+            </p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="https://github.com/waterdolphinkiller/lumenforge/releases/download/v1.0.0/LumenForge-v1.0.0-win64.zip" target="_blank" rel="noopener">Download v1.0.0 (5.91 MB)</a>
+              <a class="btn btn-ghost" href="../">Open Interactive Stage →</a>
+              <a class="btn btn-ghost" href="https://github.com/waterdolphinkiller/lumenforge" target="_blank" rel="noopener">GitHub Source</a>
+            </div>
+          </div>
+          <figure class="hero-media">
+            <img src="../og-cover.png" alt="LumenForge Direct3D 11 procedural VFX showcase — orbital railgun, prism refraction, chronosphere, and astral lotus" width="1200" height="630" />
+            <figcaption>Real D3D11 renders · <a href="../previews/showcase.mp4" target="_blank" rel="noopener">Watch 1080p30 showcase.mp4 (16s)</a> · <a href="https://github.com/waterdolphinkiller/lumenforge/releases/download/v1.0.0/SHA256SUMS.txt" target="_blank" rel="noopener">SHA256SUMS.txt</a></figcaption>
+          </figure>
+        </div>
+        <div class="facts-strip">
+          <div class="fact"><strong>1.89 MB / 5.91 MB</strong><code>lumen.exe</code> / Release ZIP (SHA-256 verified)</div>
+          <div class="fact"><strong>12 Primitives · 17 Styles</strong>True 3D <code>pitch</code> &amp; <code>roll</code> orientation</div>
+          <div class="fact"><strong>77 Built-In Recipes</strong>7 core reference + 70 choreographed moves</div>
+          <div class="fact"><strong>0 Runtime Dependencies</strong>Embedded DXBC + auto WARP CPU fallback</div>
+          <div class="fact"><strong>MIT Open Source</strong>Offline local execution · no API keys</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="primitives">
+      <span class="kicker">01 · Core GPU Primitives &amp; Styles</span>
+      <h2>12 Built-In HLSL Procedural Primitives</h2>
+      <p class="section-lead">
+        All 77 built-in recipes compose up to 16 layers of these 12 primitives with cubic keyframes (up to 64 keys per layer), 3D <code>pitch</code> (<code>-90..90°</code>), <code>roll</code> (<code>-180..180°</code>), <code>angle</code>, <code>twist</code>, <code>density</code>, and deterministic <code>seed</code> control.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Primitive</th>
+              <th>Supported <code>style</code> Variants</th>
+              <th>Default Color / Edge</th>
+              <th>Peak</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody>
+          <tr>
+            <td><code>slash</code> <span class="muted">(弧光斩击)</span></td>
+            <td><code>default</code> · <code>blade</code></td>
+            <td><span class="swatch" style="background:#ff4e0e"></span><code>#ff4e0e</code> / <span class="swatch" style="background:#ffcf65"></span><code>#ffcf65</code></td>
+            <td><code>0.39</code></td>
+            <td>Sweeping 3D Bezier plasma crescent &amp; embers</td>
+          </tr>
+          <tr>
+            <td><code>storm</code> <span class="muted">(分支天雷)</span></td>
+            <td><code>default</code> · <code>cage</code> · <code>rift</code></td>
+            <td><span class="swatch" style="background:#228cff"></span><code>#228cff</code> / <span class="swatch" style="background:#95faff"></span><code>#95faff</code></td>
+            <td><code>0.36</code></td>
+            <td>Branching electric discharge with ground arcs</td>
+          </tr>
+          <tr>
+            <td><code>tide</code> <span class="muted">(卷涌怒涛)</span></td>
+            <td><code>default</code></td>
+            <td><span class="swatch" style="background:#008b98"></span><code>#008b98</code> / <span class="swatch" style="background:#8dfff2"></span><code>#8dfff2</code></td>
+            <td><code>0.43</code></td>
+            <td>Twin curling waves, foam &amp; ballistic spray</td>
+          </tr>
+          <tr>
+            <td><code>glacier</code> <span class="muted">(棱面冰晶)</span></td>
+            <td><code>default</code></td>
+            <td><span class="swatch" style="background:#208fc6"></span><code>#208fc6</code> / <span class="swatch" style="background:#bbffff"></span><code>#bbffff</code></td>
+            <td><code>0.52</code></td>
+            <td>Staggered faceted crystals &amp; frost splinters</td>
+          </tr>
+          <tr>
+            <td><code>eclipse</code> <span class="muted">(黑洞吸积)</span></td>
+            <td><code>default</code> · <code>sun</code> · <code>ring</code></td>
+            <td><span class="swatch" style="background:#6c36ff"></span><code>#6c36ff</code> / <span class="swatch" style="background:#ff9954"></span><code>#ff9954</code></td>
+            <td><code>0.53</code></td>
+            <td>Lensed rotating accretion disk &amp; inward stars</td>
+          </tr>
+          <tr>
+            <td><code>inferno</code> <span class="muted">(体积烈焰)</span></td>
+            <td><code>default</code></td>
+            <td><span class="swatch" style="background:#ff4208"></span><code>#ff4208</code> / <span class="swatch" style="background:#ffb32c"></span><code>#ffb32c</code></td>
+            <td><code>0.32</code></td>
+            <td>Ray-marched expanding flame, soot &amp; embers</td>
+          </tr>
+          <tr>
+            <td><code>nova</code> <span class="muted">(辐射震波)</span></td>
+            <td><code>default</code> · <code>sphere</code> · <code>slice</code></td>
+            <td><span class="swatch" style="background:#ff3916"></span><code>#ff3916</code> / <span class="swatch" style="background:#ffda85"></span><code>#ffda85</code></td>
+            <td><code>0.30</code></td>
+            <td>Radial shock rings &amp; radiant energy spokes</td>
+          </tr>
+          <tr>
+            <td><code>sanctum</code> <span class="muted">(极光法阵)</span></td>
+            <td><code>default</code> · <code>lotus</code> · <code>portal</code> · <code>pillars</code></td>
+            <td><span class="swatch" style="background:#00ad75"></span><code>#00ad75</code> / <span class="swatch" style="background:#adffb8"></span><code>#adffb8</code></td>
+            <td><code>0.54</code></td>
+            <td>Rising aurora, rotating sigils &amp; light motes</td>
+          </tr>
+          <tr>
+            <td><code>comet</code> <span class="muted">(弹道彗星)</span></td>
+            <td><code>default</code> · <code>drop</code> · <code>skimmer</code></td>
+            <td><span class="swatch" style="background:#fa3510"></span><code>#fa3510</code> / <span class="swatch" style="background:#ffbe45"></span><code>#ffbe45</code></td>
+            <td><code>0.43</code></td>
+            <td>Ballistic descent, streaming tail &amp; impact</td>
+          </tr>
+          <tr>
+            <td><code>spiral</code> <span class="muted">(螺旋风带)</span></td>
+            <td><code>default</code> · <code>vortex</code> · <code>galaxy</code> · <code>dragon</code></td>
+            <td><span class="swatch" style="background:#633dff"></span><code>#633dff</code> / <span class="swatch" style="background:#df91ff"></span><code>#df91ff</code></td>
+            <td><code>0.42</code></td>
+            <td>Helical wind ribbons &amp; spiralling dust vortex</td>
+          </tr>
+          <tr>
+            <td><code>beam</code> <span class="muted">(聚能光束)</span></td>
+            <td><code>default</code> · <code>railgun</code> · <code>lance</code></td>
+            <td><span class="swatch" style="background:#d51a8d"></span><code>#d51a8d</code> / <span class="swatch" style="background:#ffaddd"></span><code>#ffaddd</code></td>
+            <td><code>0.44</code></td>
+            <td>Gathering energy &amp; horizontal arcane beam</td>
+          </tr>
+          <tr>
+            <td><code>sparks</code> <span class="muted">(定向星火)</span></td>
+            <td><code>default</code></td>
+            <td><span class="swatch" style="background:#fe6516"></span><code>#fe6516</code> / <span class="swatch" style="background:#ffe68e"></span><code>#ffe68e</code></td>
+            <td><code>0.35</code></td>
+            <td>Directional particles with drag &amp; gravity</td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="setup">
+      <span class="kicker">02 · CLI, Stdio MCP &amp; Game Engine Integration</span>
+      <h2>Connect Local CLI, AI Agents &amp; Engines</h2>
+      <p class="section-lead">
+        Pure UTF-8 JSON on stdout (exit <code>0</code> success, <code>2</code> error), isolated per-task <code>lf-*</code> folders, no HTTP listener, no remote telemetry.
+      </p>
+      <div class="two-col">
+        <div class="panel">
+          <h3>PowerShell Quick Start</h3>
+          <pre><code>.\bin\lumen.exe list
+.\bin\lumen.exe schema
+.\bin\lumen.exe validate .\recipes\catalog\visual-crit\54-celestial-railgun-orbital-annihilation.json
+.\bin\lumen.exe render .\recipes\sunburst-atlas.json --out .\renders
+.\bin\lumen.exe mcp --out .\renders</code></pre>
+        </div>
+        <div class="panel">
+          <h3>Stdio MCP Config (<code>mcp.example.json</code>)</h3>
+          <pre><code>{
+  "mcpServers": {
+    "lumenforge": {
+      "command": "C:/path/to/LumenForge/bin/lumen.exe",
+      "args": ["mcp", "--out", "C:/path/to/LumenForge-renders"]
+    }
+  }
+}</code></pre>
+          <p class="muted" style="font-size:0.84rem;margin:10px 0 0;">Tools: <code>vfx_catalog</code>, <code>vfx_validate</code>, <code>vfx_render</code>. Authoring guide: <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/skills/lumenforge-vfx/SKILL.md" target="_blank" rel="noopener">SKILL.md</a>.</p>
+        </div>
+        <div class="panel">
+          <h3>Three.js Flipbook UV Snippet</h3>
+          <pre><code>const col = frameIndex % manifest.columns;
+const row = Math.floor(frameIndex / manifest.columns);
+texture.repeat.set(1 / manifest.columns, 1 / manifest.rows);
+texture.offset.set(col / manifest.columns, 1 - (row + 1) / manifest.rows);</code></pre>
+        </div>
+        <div class="panel">
+          <h3>Phaser / PixiJS / Godot / Unity</h3>
+          <p style="font-size:0.88rem;margin:6px 0 0;">
+            Export <code>format: "atlas"</code> with <code>background: "transparent"</code> for straight-alpha <code>atlas.png</code> (up to 8192px/side, 32M pixels total, half-pixel UV inset) and <code>manifest.json</code>:
+          </p>
+          <ul style="font-size:0.86rem;margin:8px 0 0;padding-left:18px;color:var(--ink-muted);">
+            <li><strong>Phaser / PixiJS</strong>: Load as spritesheet (<code>frameWidth = width</code>, <code>frameHeight = height</code>, row-major top-left).</li>
+            <li><strong>Godot</strong>: Set <code>Hframes = columns</code>, <code>Vframes = rows</code>, advance <code>Frame</code> at <code>manifest.fps</code>.</li>
+            <li><strong>Unity</strong>: <code>ParticleSystem</code> → Texture Sheet Animation → <code>Grid</code> (<code>X = columns</code>, <code>Y = rows</code>).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tldr" style="margin-top:22px;">
+        <strong>Verification &amp; Explicit Boundaries:</strong> Windows CI runs <code>python tests/smoke.py</code> covering CLI commands, invalid-input/style rejection, all 12 primitives, 16+ style/3D-orientation renders, all 77 recipes (20 Hz zero-dead-air and zero-keyframe-snapback gates), straight-alpha output, seed determinism, direct seeking, atlas crop parity, WARP fallback, and stdio MCP JSON-RPC sessions. <strong>Out of scope:</strong> skeletal rigging, general 3D fluid simulation, real-time game loop, audio synthesis, or <code>.unitypackage</code>/<code>.uasset</code> project export.
+      </div>
+    </section>
+
+    <section class="section" id="catalog">
+      <span class="kicker">03 · Complete 77-Recipe Index</span>
+      <h2>7 Core Reference Recipes + 70 Choreographed Moves</h2>
+      <p class="section-lead">
+        All 77 real Direct3D 11 preview videos (H.264 MP4, 101.95 MB total; flagship <code>showcase.mp4</code> is 1920×1080@30fps) and 512×288 WebP thumbnails (1.07 MB total) are directly linked alongside their GitHub JSON recipes. Move descriptions below retain their original Chinese choreography notes from <code>recipes/CATALOG.md</code>.
+      </p>
+      <section class="cat-block" id="cat-original-core">
+        <h3>Original Core Reference Recipes <span class="muted">· 原版自带核心配方 (7)</span></h3>
+        <div class="moves-grid">
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/showcase.mp4" target="_blank" rel="noopener" aria-label="Watch Original Full Showcase MP4 preview">
+              <img src="../thumbs/showcase.webp" alt="Original Full Showcase (官方全景演示 (16s)) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">16.0s · 1920×1080</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#ORIG-01 · 11 layers · recipe 1920×1080@60fps</div>
+              <h3>Original Full Showcase</h3>
+              <p class="move-cn">官方全景演示 (16s)</p>
+              <p class="move-desc">原版自带 16 秒 1080p60 全景连播，依次串联 11 种底层原语的官方基准配方。</p>
+              <div class="tag-row"><span class="tag">slash</span> <span class="tag">storm</span> <span class="tag">tide</span> <span class="tag">glacier</span> <span class="tag">eclipse</span> <span class="tag">inferno</span> <span class="tag">sanctum</span> <span class="tag">spiral</span> <span class="tag">comet</span> <span class="tag">nova</span></div>
+              <div class="link-row">
+                <a href="../previews/showcase.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/showcase.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/arcane-beam.mp4" target="_blank" rel="noopener" aria-label="Watch Original Arcane Beam MP4 preview">
+              <img src="../thumbs/arcane-beam.webp" alt="Original Arcane Beam (奥术射线) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">3.5s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#ORIG-02 · 3 layers · recipe 1280×720@60fps</div>
+              <h3>Original Arcane Beam</h3>
+              <p class="move-cn">奥术射线</p>
+              <p class="move-desc">原版自带：秘法圣阵聚能后释放贯屏奥术光束，末端溅射星火余韵。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">beam</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/arcane-beam.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/arcane-beam.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/frostfall.mp4" target="_blank" rel="noopener" aria-label="Watch Original Frostfall MP4 preview">
+              <img src="../thumbs/frostfall.webp" alt="Original Frostfall (霜降冰潮) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">4.2s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#ORIG-03 · 3 layers · recipe 1280×720@60fps</div>
+              <h3>Original Frostfall</h3>
+              <p class="move-cn">霜降冰潮</p>
+              <p class="move-desc">原版自带：极寒海潮席卷地面，伴随冰蓝落雷与拔地而起的冰川晶柱。</p>
+              <div class="tag-row"><span class="tag">tide</span> <span class="tag">storm</span> <span class="tag">glacier</span></div>
+              <div class="link-row">
+                <a href="../previews/frostfall.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/frostfall.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/twin-crescents.mp4" target="_blank" rel="noopener" aria-label="Watch Original Twin Crescents MP4 preview">
+              <img src="../thumbs/twin-crescents.webp" alt="Original Twin Crescents (双月交斩) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">3.0s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#ORIG-04 · 3 layers · recipe 1280×720@60fps</div>
+              <h3>Original Twin Crescents</h3>
+              <p class="move-cn">双月交斩</p>
+              <p class="move-desc">原版自带：苍蓝与绯红双弧斩交叉掠过，中心引爆紫晶新星冲击波。</p>
+              <div class="tag-row"><span class="tag">slash</span> <span class="tag">nova</span></div>
+              <div class="link-row">
+                <a href="../previews/twin-crescents.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/twin-crescents.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/eclipse.mp4" target="_blank" rel="noopener" aria-label="Watch Original Eclipse Still MP4 preview">
+              <img src="../thumbs/eclipse.webp" alt="Original Eclipse Still (奇点日蚀 (单帧基准)) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">3.3s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#ORIG-05 · 1 layers · recipe 1920×1080@60fps</div>
+              <h3>Original Eclipse Still</h3>
+              <p class="move-cn">奇点日蚀 (单帧基准)</p>
+              <p class="move-desc">原版自带 1920×1080 高清静帧基准配方，展示纯正暗核日蚀环光晕。</p>
+              <div class="tag-row"><span class="tag">eclipse</span></div>
+              <div class="link-row">
+                <a href="../previews/eclipse.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/eclipse.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/aurora-sequence.mp4" target="_blank" rel="noopener" aria-label="Watch Original Aurora Sequence MP4 preview">
+              <img src="../thumbs/aurora-sequence.webp" alt="Original Aurora Sequence (极光透明序列) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">2.0s · 720×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#ORIG-06 · 2 layers · recipe 512×512@30fps</div>
+              <h3>Original Aurora Sequence</h3>
+              <p class="move-cn">极光透明序列</p>
+              <p class="move-desc">原版自带 512×512 透明通道 PNG 序列，螺旋流光与圣阵叠加适配游戏导入。</p>
+              <div class="tag-row"><span class="tag">spiral</span> <span class="tag">sanctum</span></div>
+              <div class="link-row">
+                <a href="../previews/aurora-sequence.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/aurora-sequence.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/sunburst-atlas.mp4" target="_blank" rel="noopener" aria-label="Watch Original Sunburst Atlas MP4 preview">
+              <img src="../thumbs/sunburst-atlas.webp" alt="Original Sunburst Atlas (烈日图集 (Flipbook)) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">2.0s · 720×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#ORIG-07 · 2 layers · recipe 256×256@24fps</div>
+              <h3>Original Sunburst Atlas</h3>
+              <p class="move-cn">烈日图集 (Flipbook)</p>
+              <p class="move-desc">原版自带 256×256 透明序列图集配方，彗星坠落衔接烈焰爆发。</p>
+              <div class="tag-row"><span class="tag">comet</span> <span class="tag">inferno</span></div>
+              <div class="link-row">
+                <a href="../previews/sunburst-atlas.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/sunburst-atlas.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="cat-block" id="cat-visual-crit">
+        <h3>Visual Crit Ultimates (1080p60 · 64-step) <span class="muted">· 顶级视觉暴击终极招式 (20)</span></h3>
+        <div class="moves-grid">
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/51-singularity-implosion-genesis.mp4" target="_blank" rel="noopener" aria-label="Watch Singularity Implosion Genesis MP4 preview">
+              <img src="../thumbs/51-singularity-implosion-genesis.webp" alt="Singularity Implosion Genesis (奇点坍缩·创世大爆炸) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">7.4s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#51 · 8 layers · recipe 1920×1080@60fps</div>
+              <h3>Singularity Implosion Genesis</h3>
+              <p class="move-cn">奇点坍缩·创世大爆炸</p>
+              <p class="move-desc">星云剧烈向奇点坍缩并出现 0.15 秒屏息停顿，随后以金青双色超新星连环引爆整个宇宙视野。</p>
+              <div class="tag-row"><span class="tag">spiral</span> <span class="tag">eclipse</span> <span class="tag">nova</span> <span class="tag">storm</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/51-singularity-implosion-genesis.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/51-singularity-implosion-genesis.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/52-thousand-swords-heavenly-cage.mp4" target="_blank" rel="noopener" aria-label="Watch Thousand Swords Heavenly Cage MP4 preview">
+              <img src="../thumbs/52-thousand-swords-heavenly-cage.webp" alt="Thousand Swords Heavenly Cage (万剑归宗·天穹剑牢) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">7.2s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#52 · 12 layers · recipe 1920×1080@60fps</div>
+              <h3>Thousand Swords Heavenly Cage</h3>
+              <p class="move-cn">万剑归宗·天穹剑牢</p>
+              <p class="move-desc">八道重叠的立体贝塞尔 blade 剑光四波齐发织就球形天穹剑牢，引爆等离子震波与六芒雷牢。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">slash</span> <span class="tag">nova</span> <span class="tag">storm</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/52-thousand-swords-heavenly-cage.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/52-thousand-swords-heavenly-cage.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/53-leviathan-abyssal-maelstrom-breach.mp4" target="_blank" rel="noopener" aria-label="Watch Leviathan Abyssal Breach MP4 preview">
+              <img src="../thumbs/53-leviathan-abyssal-maelstrom-breach.webp" alt="Leviathan Abyssal Breach (利维坦深渊破海) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">7.0s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#53 · 8 layers · recipe 1920×1080@60fps</div>
+              <h3>Leviathan Abyssal Breach</h3>
+              <p class="move-cn">利维坦深渊破海</p>
+              <p class="move-desc">三重对向深海狂涛托起通天水龙卷，海皇彗星斜劈破海，引发双雷贯空与漫天碧浪。</p>
+              <div class="tag-row"><span class="tag">tide</span> <span class="tag">spiral</span> <span class="tag">slash</span> <span class="tag">comet</span> <span class="tag">storm</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/53-leviathan-abyssal-maelstrom-breach.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/53-leviathan-abyssal-maelstrom-breach.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/54-celestial-railgun-orbital-annihilation.mp4" target="_blank" rel="noopener" aria-label="Watch Orbital Celestial Railgun MP4 preview">
+              <img src="../thumbs/54-celestial-railgun-orbital-annihilation.webp" alt="Orbital Celestial Railgun (天基轨道歼星炮) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">7.0s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#54 · 8 layers · recipe 1920×1080@60fps</div>
+              <h3>Orbital Celestial Railgun</h3>
+              <p class="move-cn">天基轨道歼星炮</p>
+              <p class="move-desc">三层悬空校准星环（y=0.2/2.25/4.25）逐级锁定，垂直流星贯地后轰出垂直磁约束轨道炮（roll: -90）。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">comet</span> <span class="tag">beam</span> <span class="tag">inferno</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/54-celestial-railgun-orbital-annihilation.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/54-celestial-railgun-orbital-annihilation.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/55-twin-galaxies-collision-waltz.mp4" target="_blank" rel="noopener" aria-label="Watch Twin Galaxies Collision Waltz MP4 preview">
+              <img src="../thumbs/55-twin-galaxies-collision-waltz.webp" alt="Twin Galaxies Collision Waltz (双星系碰撞华尔兹) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">7.4s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#55 · 6 layers · recipe 1920×1080@60fps</div>
+              <h3>Twin Galaxies Collision Waltz</h3>
+              <p class="move-cn">双星系碰撞华尔兹</p>
+              <p class="move-desc">蓝宝石与玫瑰金双三旋臂星系（galaxy）三维绕转对撞，激发垂直类星体光束与等离子超新星。</p>
+              <div class="tag-row"><span class="tag">spiral</span> <span class="tag">eclipse</span> <span class="tag">beam</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/55-twin-galaxies-collision-waltz.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/55-twin-galaxies-collision-waltz.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/56-crimson-dimension-sever.mp4" target="_blank" rel="noopener" aria-label="Watch Crimson Dimension Sever MP4 preview">
+              <img src="../thumbs/56-crimson-dimension-sever.webp" alt="Crimson Dimension Sever (绯红次元断界斩) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.6s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#56 · 8 layers · recipe 1920×1080@60fps</div>
+              <h3>Crimson Dimension Sever</h3>
+              <p class="move-cn">绯红次元断界斩</p>
+              <p class="move-desc">零空帧开场，三道绯红 blade 巨斩撕出 Z 字路径，浮空次元裂隙（rift）放电后引爆深渊蚀日与十字耀斑。</p>
+              <div class="tag-row"><span class="tag">slash</span> <span class="tag">storm</span> <span class="tag">eclipse</span> <span class="tag">nova</span> <span class="tag">inferno</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/56-crimson-dimension-sever.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/56-crimson-dimension-sever.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/57-phoenix-emperor-solar-corona.mp4" target="_blank" rel="noopener" aria-label="Watch Phoenix Emperor Solar Corona MP4 preview">
+              <img src="../thumbs/57-phoenix-emperor-solar-corona.webp" alt="Phoenix Emperor Solar Corona (不死鸟皇·日冕焚世) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#57 · 9 layers · recipe 1920×1080@60fps</div>
+              <h3>Phoenix Emperor Solar Corona</h3>
+              <p class="move-cn">不死鸟皇·日冕焚世</p>
+              <p class="move-desc">四重对称炽金火翼弧斩环绕日冕蚀心展开，双层体积烈焰冲霄并绽放太阳耀斑。</p>
+              <div class="tag-row"><span class="tag">eclipse</span> <span class="tag">slash</span> <span class="tag">inferno</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/57-phoenix-emperor-solar-corona.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/57-phoenix-emperor-solar-corona.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/58-hypernova-aurora-cathedral.mp4" target="_blank" rel="noopener" aria-label="Watch Hypernova Aurora Cathedral MP4 preview">
+              <img src="../thumbs/58-hypernova-aurora-cathedral.webp" alt="Hypernova Aurora Cathedral (超新星极光圣殿) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">7.0s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#58 · 7 layers · recipe 1920×1080@60fps</div>
+              <h3>Hypernova Aurora Cathedral</h3>
+              <p class="move-cn">超新星极光圣殿</p>
+              <p class="move-desc">翡翠、紫罗兰、极光青与鎏金四柱光殿拔地冲霄，彗星王冠降临点亮满殿钻石星尘。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">comet</span> <span class="tag">eclipse</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/58-hypernova-aurora-cathedral.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/58-hypernova-aurora-cathedral.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/59-zeus-olympus-sky-shatter.mp4" target="_blank" rel="noopener" aria-label="Watch Olympus Sky-Shatter MP4 preview">
+              <img src="../thumbs/59-zeus-olympus-sky-shatter.webp" alt="Olympus Sky-Shatter (奥林匹斯天穹雷罚) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#59 · 9 layers · recipe 1920×1080@60fps</div>
+              <h3>Olympus Sky-Shatter</h3>
+              <p class="move-cn">奥林匹斯天穹雷罚</p>
+              <p class="move-desc">四角天雷接力轰击后展开六方位雷牢（cage），中心垂直黄金神雷轨道炮贯穿苍穹与大地。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">storm</span> <span class="tag">beam</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/59-zeus-olympus-sky-shatter.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/59-zeus-olympus-sky-shatter.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/60-absolute-zero-eternal-palace.mp4" target="_blank" rel="noopener" aria-label="Watch Absolute Zero Eternal Palace MP4 preview">
+              <img src="../thumbs/60-absolute-zero-eternal-palace.webp" alt="Absolute Zero Eternal Palace (绝对零度·永恒冰宫) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">7.0s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#60 · 8 layers · recipe 1920×1080@60fps</div>
+              <h3>Absolute Zero Eternal Palace</h3>
+              <p class="move-cn">绝对零度·永恒冰宫</p>
+              <p class="move-desc">极寒暴风雪冻结时空，四重巨型冰晶宫殿由内向外逐圈拔地，银月下伴随清脆冰裂星尘。</p>
+              <div class="tag-row"><span class="tag">spiral</span> <span class="tag">eclipse</span> <span class="tag">glacier</span> <span class="tag">slash</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/60-absolute-zero-eternal-palace.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/60-absolute-zero-eternal-palace.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/61-karmic-wheel-of-samsara.mp4" target="_blank" rel="noopener" aria-label="Watch Karmic Wheel of Samsara MP4 preview">
+              <img src="../thumbs/61-karmic-wheel-of-samsara.webp" alt="Karmic Wheel of Samsara (六道轮回·阿修罗法轮) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">7.0s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#61 · 8 layers · recipe 1920×1080@60fps</div>
+              <h3>Karmic Wheel of Samsara</h3>
+              <p class="move-cn">六道轮回·阿修罗法轮</p>
+              <p class="move-desc">巨型藏红猩红法轮在虚空疾转，六道烈焰与虚空弧斩如莲瓣绽开，曼荼罗圣阵轰鸣共震。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">eclipse</span> <span class="tag">slash</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/61-karmic-wheel-of-samsara.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/61-karmic-wheel-of-samsara.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/62-shango-solar-eclipse-cataclysm.mp4" target="_blank" rel="noopener" aria-label="Watch Shango Solar-Eclipse Cataclysm MP4 preview">
+              <img src="../thumbs/62-shango-solar-eclipse-cataclysm.webp" alt="Shango Solar-Eclipse Cataclysm (尚戈日蚀灭世雷暴) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#62 · 8 layers · recipe 1920×1080@60fps</div>
+              <h3>Shango Solar-Eclipse Cataclysm</h3>
+              <p class="move-cn">尚戈日蚀灭世雷暴</p>
+              <p class="move-desc">炽红日蚀悬顶，双刃雷斧交错劈开天空，四角赤雷柱轰碎大地喷出熔岩火浪。</p>
+              <div class="tag-row"><span class="tag">eclipse</span> <span class="tag">slash</span> <span class="tag">storm</span> <span class="tag">inferno</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/62-shango-solar-eclipse-cataclysm.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/62-shango-solar-eclipse-cataclysm.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/63-quantum-prism-refraction-burst.mp4" target="_blank" rel="noopener" aria-label="Watch Quantum Prism Refraction Burst MP4 preview">
+              <img src="../thumbs/63-quantum-prism-refraction-burst.webp" alt="Quantum Prism Refraction Burst (量子棱镜七彩折射爆) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#63 · 9 layers · recipe 1920×1080@60fps</div>
+              <h3>Quantum Prism Refraction Burst</h3>
+              <p class="move-cn">量子棱镜七彩折射爆</p>
+              <p class="move-desc">纯白激光击中中央棱镜冰晶，真实折射出红、金、翠、青、紫五道扇形光谱激光（lance）与十字耀斑。</p>
+              <div class="tag-row"><span class="tag">glacier</span> <span class="tag">beam</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/63-quantum-prism-refraction-burst.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/63-quantum-prism-refraction-burst.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/64-dragon-emperor-nine-realm-descent.mp4" target="_blank" rel="noopener" aria-label="Watch Dragon Emperor Nine-Realm Descent MP4 preview">
+              <img src="../thumbs/64-dragon-emperor-nine-realm-descent.webp" alt="Dragon Emperor Nine-Realm Descent (真龙天帝·九霄降临) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">7.2s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#64 · 8 layers · recipe 1920×1080@60fps</div>
+              <h3>Dragon Emperor Nine-Realm Descent</h3>
+              <p class="move-cn">真龙天帝·九霄降临</p>
+              <p class="move-desc">金色真龙沿 S 型三维弧线穿云破海，盘绕成帝王金螺旋天柱并降下苍穹雷暴与帝威光爆。</p>
+              <div class="tag-row"><span class="tag">tide</span> <span class="tag">slash</span> <span class="tag">spiral</span> <span class="tag">storm</span> <span class="tag">sanctum</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/64-dragon-emperor-nine-realm-descent.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/64-dragon-emperor-nine-realm-descent.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/65-abyssal-void-dragon-devour.mp4" target="_blank" rel="noopener" aria-label="Watch Abyssal Void Devourer MP4 preview">
+              <img src="../thumbs/65-abyssal-void-dragon-devour.webp" alt="Abyssal Void Devourer (深渊虚空吞星巨口) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#65 · 8 layers · recipe 1920×1080@60fps</div>
+              <h3>Abyssal Void Devourer</h3>
+              <p class="move-cn">深渊虚空吞星巨口</p>
+              <p class="move-desc">深紫虚空黑洞巨口张开上下獠牙弧斩猛然噬合，引力螺旋倒吸星光后喷发霍金紫白反冲光束。</p>
+              <div class="tag-row"><span class="tag">eclipse</span> <span class="tag">spiral</span> <span class="tag">slash</span> <span class="tag">beam</span> <span class="tag">storm</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/65-abyssal-void-dragon-devour.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/65-abyssal-void-dragon-devour.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/66-supervolcano-caldera-apocalypse.mp4" target="_blank" rel="noopener" aria-label="Watch Supervolcano Caldera Apocalypse MP4 preview">
+              <img src="../thumbs/66-supervolcano-caldera-apocalypse.webp" alt="Supervolcano Caldera Apocalypse (超级火山破灭天幕) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">7.4s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#66 · 8 layers · recipe 1920×1080@60fps</div>
+              <h3>Supervolcano Caldera Apocalypse</h3>
+              <p class="move-cn">超级火山破灭天幕</p>
+              <p class="move-desc">三阶体积熔岩喷发叠加四方抛射岩浆彗星雨，火山雷暴交织于滚滚碎屑穹顶并震颤镜头。</p>
+              <div class="tag-row"><span class="tag">inferno</span> <span class="tag">comet</span> <span class="tag">storm</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/66-supervolcano-caldera-apocalypse.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/66-supervolcano-caldera-apocalypse.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/67-time-lord-chronosphere-collapse.mp4" target="_blank" rel="noopener" aria-label="Watch Time Lord Chronosphere Collapse MP4 preview">
+              <img src="../thumbs/67-time-lord-chronosphere-collapse.webp" alt="Time Lord Chronosphere Collapse (时间领主·时球崩塌) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">7.0s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#67 · 8 layers · recipe 1920×1080@60fps</div>
+              <h3>Time Lord Chronosphere Collapse</h3>
+              <p class="move-cn">时间领主·时球崩塌</p>
+              <p class="move-desc">三轴正交镂空星轨陀螺（ring）环绕竖立时钟星阵疾转后刹那静止，崩解为双侧晶簇与十字耀斑。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">eclipse</span> <span class="tag">glacier</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/67-time-lord-chronosphere-collapse.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/67-time-lord-chronosphere-collapse.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/68-valkyrie-ragnarok-spear-barrage.mp4" target="_blank" rel="noopener" aria-label="Watch Ragnarok Valkyrie Spear Barrage MP4 preview">
+              <img src="../thumbs/68-valkyrie-ragnarok-spear-barrage.webp" alt="Ragnarok Valkyrie Spear Barrage (诸神黄昏·女武神枪雨) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">7.0s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#68 · 9 layers · recipe 1920×1080@60fps</div>
+              <h3>Ragnarok Valkyrie Spear Barrage</h3>
+              <p class="move-cn">诸神黄昏·女武神枪雨</p>
+              <p class="move-desc">天穹虹彩圣门洞开，五柄七彩鎏金神枪如流星雨错落贯地，连环爆裂双重圣光冲击波。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">comet</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/68-valkyrie-ragnarok-spear-barrage.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/68-valkyrie-ragnarok-spear-barrage.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/69-astral-lotus-universe-bloom.mp4" target="_blank" rel="noopener" aria-label="Watch Astral Lotus Universe Bloom MP4 preview">
+              <img src="../thumbs/69-astral-lotus-universe-bloom.webp" alt="Astral Lotus Universe Bloom (星穹金莲·宇宙绽放) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">7.2s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#69 · 8 layers · recipe 1920×1080@60fps</div>
+              <h3>Astral Lotus Universe Bloom</h3>
+              <p class="move-cn">星穹金莲·宇宙绽放</p>
+              <p class="move-desc">浩瀚漆黑星宇中，四层渐彩莲华圣阵环绕星核依次绽放，托起星云螺旋与宏伟静谧的创世光晕。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">eclipse</span> <span class="tag">spiral</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/69-astral-lotus-universe-bloom.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/69-astral-lotus-universe-bloom.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/70-omega-trinity-elemental-finale.mp4" target="_blank" rel="noopener" aria-label="Watch Omega Trinity Elemental Finale MP4 preview">
+              <img src="../thumbs/70-omega-trinity-elemental-finale.webp" alt="Omega Trinity Elemental Finale (终焉三位一体·元素交响) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">8.0s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#70 · 14 layers · recipe 1920×1080@60fps</div>
+              <h3>Omega Trinity Elemental Finale</h3>
+              <p class="move-cn">终焉三位一体·元素交响</p>
+              <p class="move-desc">14 图层终极压轴（全程零空帧）：四象向心合流 → 圣阵、游龙与双刃弧斩 → 镂空星环、恒星核心与三重超新星。</p>
+              <div class="tag-row"><span class="tag">tide</span> <span class="tag">glacier</span> <span class="tag">inferno</span> <span class="tag">storm</span> <span class="tag">sanctum</span> <span class="tag">spiral</span> <span class="tag">slash</span> <span class="tag">eclipse</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/70-omega-trinity-elemental-finale.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/visual-crit/70-omega-trinity-elemental-finale.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="cat-block" id="cat-eastern">
+        <h3>Eastern Xianxia &amp; Mythos <span class="muted">· 东方仙侠与神话 (9)</span></h3>
+        <div class="moves-grid">
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/01-azure-dragon-ascent.mp4" target="_blank" rel="noopener" aria-label="Watch Azure Dragon Ascent MP4 preview">
+              <img src="../thumbs/01-azure-dragon-ascent.webp" alt="Azure Dragon Ascent (青龙出海) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#01 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Azure Dragon Ascent</h3>
+              <p class="move-cn">青龙出海</p>
+              <p class="move-desc">苍翠海潮盘旋托起青龙螺旋升空，双爪裂空引动天雷与水雾余韵。</p>
+              <div class="tag-row"><span class="tag">tide</span> <span class="tag">spiral</span> <span class="tag">slash</span> <span class="tag">storm</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/01-azure-dragon-ascent.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/eastern/01-azure-dragon-ascent.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/02-vermilion-bird-rebirth.mp4" target="_blank" rel="noopener" aria-label="Watch Vermilion Bird Rebirth MP4 preview">
+              <img src="../thumbs/02-vermilion-bird-rebirth.webp" alt="Vermilion Bird Rebirth (朱雀焚天) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.6s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#02 · 6 layers · recipe 1280×720@60fps</div>
+              <h3>Vermilion Bird Rebirth</h3>
+              <p class="move-cn">朱雀焚天</p>
+              <p class="move-desc">赤金双翼弧斩展翅蓄势，烈焰羽翼卷起涅槃爆裂与漫天余烬。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">slash</span> <span class="tag">eclipse</span> <span class="tag">inferno</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/02-vermilion-bird-rebirth.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/eastern/02-vermilion-bird-rebirth.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/03-nine-heavens-sword-array.mp4" target="_blank" rel="noopener" aria-label="Watch Nine-Heavens Sword Array MP4 preview">
+              <img src="../thumbs/03-nine-heavens-sword-array.webp" alt="Nine-Heavens Sword Array (九天剑阵) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.2s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#03 · 8 layers · recipe 1280×720@60fps</div>
+              <h3>Nine-Heavens Sword Array</h3>
+              <p class="move-cn">九天剑阵</p>
+              <p class="move-desc">精密八芒星阵展开，五道不同方位的锋锐 blade 剑光交叉贯穿中心，引爆等离子球壳震波与星雨。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">slash</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/03-nine-heavens-sword-array.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/eastern/03-nine-heavens-sword-array.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/04-taiji-yin-yang-reversal.mp4" target="_blank" rel="noopener" aria-label="Watch Taiji Yin-Yang Reversal MP4 preview">
+              <img src="../thumbs/04-taiji-yin-yang-reversal.webp" alt="Taiji Yin-Yang Reversal (太极两仪逆转) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.0s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#04 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Taiji Yin-Yang Reversal</h3>
+              <p class="move-cn">太极两仪逆转</p>
+              <p class="move-desc">蓝金双旋臂星系逆向盘旋，正对镜头的镂空太极星环经关键帧逆转停顿后爆裂十字耀斑。</p>
+              <div class="tag-row"><span class="tag">spiral</span> <span class="tag">eclipse</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/04-taiji-yin-yang-reversal.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/eastern/04-taiji-yin-yang-reversal.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/05-kunpeng-abyssal-leap.mp4" target="_blank" rel="noopener" aria-label="Watch Kunpeng Abyssal Leap MP4 preview">
+              <img src="../thumbs/05-kunpeng-abyssal-leap.webp" alt="Kunpeng Abyssal Leap (鲲鹏破渊) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.2s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#05 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Kunpeng Abyssal Leap</h3>
+              <p class="move-cn">鲲鹏破渊</p>
+              <p class="move-desc">北冥怒涛卷起水柱冲天，化鹏展翼挥出巨弧并撕裂云层引发高空雷暴。</p>
+              <div class="tag-row"><span class="tag">tide</span> <span class="tag">spiral</span> <span class="tag">slash</span> <span class="tag">comet</span> <span class="tag">storm</span></div>
+              <div class="link-row">
+                <a href="../previews/05-kunpeng-abyssal-leap.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/eastern/05-kunpeng-abyssal-leap.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/06-lotus-dharma-bloom.mp4" target="_blank" rel="noopener" aria-label="Watch Golden Lotus Dharma Bloom MP4 preview">
+              <img src="../thumbs/06-lotus-dharma-bloom.webp" alt="Golden Lotus Dharma Bloom (金莲法界) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.6s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#06 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Golden Lotus Dharma Bloom</h3>
+              <p class="move-cn">金莲法界</p>
+              <p class="move-desc">双层立体绽放金莲（lotus）配外环星阵（portal），佛光波纹向外扩散并升起檀香金尘。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/06-lotus-dharma-bloom.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/eastern/06-lotus-dharma-bloom.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/07-thunder-palms-of-wudang.mp4" target="_blank" rel="noopener" aria-label="Watch Eight-Trigram Thunder Palms MP4 preview">
+              <img src="../thumbs/07-thunder-palms-of-wudang.webp" alt="Eight-Trigram Thunder Palms (奔雷八卦掌) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.6s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#07 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Eight-Trigram Thunder Palms</h3>
+              <p class="move-cn">奔雷八卦掌</p>
+              <p class="move-desc">八卦法阵镇地，四象雷霆轮番轰击，最终双掌合推贯穿雷光光束。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">storm</span> <span class="tag">beam</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/07-thunder-palms-of-wudang.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/eastern/07-thunder-palms-of-wudang.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/08-frost-moon-guqin-wave.mp4" target="_blank" rel="noopener" aria-label="Watch Frost-Moon Guqin Wave MP4 preview">
+              <img src="../thumbs/08-frost-moon-guqin-wave.webp" alt="Frost-Moon Guqin Wave (寒月广陵散) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.0s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#08 · 6 layers · recipe 1280×720@60fps</div>
+              <h3>Frost-Moon Guqin Wave</h3>
+              <p class="move-cn">寒月广陵散</p>
+              <p class="move-desc">银月蚀环悬空，三道弦音弧斩拨动寒气，地面依次凝结锋利冰晶并飘散霜屑。</p>
+              <div class="tag-row"><span class="tag">eclipse</span> <span class="tag">slash</span> <span class="tag">glacier</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/08-frost-moon-guqin-wave.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/eastern/08-frost-moon-guqin-wave.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/09-monkey-king-golden-cudgel.mp4" target="_blank" rel="noopener" aria-label="Watch Ruyi Jingu Bang Sky-Splitter MP4 preview">
+              <img src="../thumbs/09-monkey-king-golden-cudgel.webp" alt="Ruyi Jingu Bang Sky-Splitter (定海神针破苍穹) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.6s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#09 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Ruyi Jingu Bang Sky-Splitter</h3>
+              <p class="move-cn">定海神针破苍穹</p>
+              <p class="move-desc">高空金色星阵蓄能后，擎天巨柱化作 drop 流星近乎垂直轰落，炸开赤金烈焰与金雨。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">comet</span> <span class="tag">inferno</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/09-monkey-king-golden-cudgel.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/eastern/09-monkey-king-golden-cudgel.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="cat-block" id="cat-western">
+        <h3>Western Arcane &amp; High Fantasy <span class="muted">· 西方魔幻与史诗 (9)</span></h3>
+        <div class="moves-grid">
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/10-excalibur-radiant-cleave.mp4" target="_blank" rel="noopener" aria-label="Watch Excalibur Radiant Cleave MP4 preview">
+              <img src="../thumbs/10-excalibur-radiant-cleave.webp" alt="Excalibur Radiant Cleave (圣剑断光斩) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#10 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Excalibur Radiant Cleave</h3>
+              <p class="move-cn">圣剑断光斩</p>
+              <p class="move-desc">圣堂金阵祷告聚能，巨型竖劈圣剑弧斩落下后迸发横贯天际的圣光洪流。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">slash</span> <span class="tag">beam</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/10-excalibur-radiant-cleave.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/western/10-excalibur-radiant-cleave.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/11-valkyrie-bifrost-descent.mp4" target="_blank" rel="noopener" aria-label="Watch Valkyrie Bifrost Descent MP4 preview">
+              <img src="../thumbs/11-valkyrie-bifrost-descent.webp" alt="Valkyrie Bifrost Descent (女武神彩虹桥降临) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#11 · 7 layers · recipe 1280×720@60fps</div>
+              <h3>Valkyrie Bifrost Descent</h3>
+              <p class="move-cn">女武神彩虹桥降临</p>
+              <p class="move-desc">青、洋红与鎏金三色螺旋彩虹桥从天垂落，神枪流星贯地并展开神圣符文阵。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">spiral</span> <span class="tag">comet</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/11-valkyrie-bifrost-descent.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/western/11-valkyrie-bifrost-descent.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/12-archmage-meteor-cataclysm.mp4" target="_blank" rel="noopener" aria-label="Watch Archmage Meteor Cataclysm MP4 preview">
+              <img src="../thumbs/12-archmage-meteor-cataclysm.webp" alt="Archmage Meteor Cataclysm (大魔导师陨星灾变) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.4s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#12 · 7 layers · recipe 1280×720@60fps</div>
+              <h3>Archmage Meteor Cataclysm</h3>
+              <p class="move-cn">大魔导师陨星灾变</p>
+              <p class="move-desc">高空巨型法阵召唤三颗连环陨石轰击，熔岩火球接力炸裂并席卷炽热尘暴。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">comet</span> <span class="tag">inferno</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/12-archmage-meteor-cataclysm.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/western/12-archmage-meteor-cataclysm.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/13-void-lich-soul-harvest.mp4" target="_blank" rel="noopener" aria-label="Watch Void Lich Soul Harvest MP4 preview">
+              <img src="../thumbs/13-void-lich-soul-harvest.webp" alt="Void Lich Soul Harvest (虚空巫妖灵魂收割) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#13 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Void Lich Soul Harvest</h3>
+              <p class="move-cn">虚空巫妖灵魂收割</p>
+              <p class="move-desc">幽绿冥紫蚀环张开亡灵领域，死神镰刀横扫后由逆向螺旋抽离漫天幽魂。</p>
+              <div class="tag-row"><span class="tag">eclipse</span> <span class="tag">slash</span> <span class="tag">spiral</span> <span class="tag">storm</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/13-void-lich-soul-harvest.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/western/13-void-lich-soul-harvest.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/14-dragonbreath-obsidian-forge.mp4" target="_blank" rel="noopener" aria-label="Watch Obsidian Dragonbreath MP4 preview">
+              <img src="../thumbs/14-dragonbreath-obsidian-forge.webp" alt="Obsidian Dragonbreath (黑曜古龙吐息) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#14 · 4 layers · recipe 1280×720@60fps</div>
+              <h3>Obsidian Dragonbreath</h3>
+              <p class="move-cn">黑曜古龙吐息</p>
+              <p class="move-desc">暗红熔岩吐息光束横扫焦土，卷起翻腾烈焰巨墙与灼热金属火花。</p>
+              <div class="tag-row"><span class="tag">inferno</span> <span class="tag">beam</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/14-dragonbreath-obsidian-forge.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/western/14-dragonbreath-obsidian-forge.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/15-chronomancer-time-fracture.mp4" target="_blank" rel="noopener" aria-label="Watch Chronomancer Time Fracture MP4 preview">
+              <img src="../thumbs/15-chronomancer-time-fracture.webp" alt="Chronomancer Time Fracture (时空法师裂隙静止) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.0s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#15 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Chronomancer Time Fracture</h3>
+              <p class="move-cn">时空法师裂隙静止</p>
+              <p class="move-desc">鎏金与钴蓝时钟法阵锁定空间，时空蚀环脉冲停滞后崩碎为双侧结晶裂片。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">eclipse</span> <span class="tag">glacier</span> <span class="tag">nova</span></div>
+              <div class="link-row">
+                <a href="../previews/15-chronomancer-time-fracture.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/western/15-chronomancer-time-fracture.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/16-paladin-aegis-bastion.mp4" target="_blank" rel="noopener" aria-label="Watch Paladin Aegis Bastion MP4 preview">
+              <img src="../thumbs/16-paladin-aegis-bastion.webp" alt="Paladin Aegis Bastion (圣骑士神盾结界) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.6s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#16 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Paladin Aegis Bastion</h3>
+              <p class="move-cn">圣骑士神盾结界</p>
+              <p class="move-desc">双层竖立金色八芒圣盾（pitch: 90）硬抗暗紫来袭激光后，在盾面爆出十字耀斑与反震金星。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">beam</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/16-paladin-aegis-bastion.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/western/16-paladin-aegis-bastion.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/17-eldritch-blood-moon-rift.mp4" target="_blank" rel="noopener" aria-label="Watch Eldritch Blood-Moon Rift MP4 preview">
+              <img src="../thumbs/17-eldritch-blood-moon-rift.webp" alt="Eldritch Blood-Moon Rift (克苏鲁血月裂隙) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.0s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#17 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Eldritch Blood-Moon Rift</h3>
+              <p class="move-cn">克苏鲁血月裂隙</p>
+              <p class="move-desc">倾斜 28° 的猩红血月蚀环撕开深渊，扭曲紫黑触须螺旋伴随血雷与裂空斩痕。</p>
+              <div class="tag-row"><span class="tag">eclipse</span> <span class="tag">spiral</span> <span class="tag">storm</span> <span class="tag">slash</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/17-eldritch-blood-moon-rift.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/western/17-eldritch-blood-moon-rift.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/18-runesmith-anvil-quaker.mp4" target="_blank" rel="noopener" aria-label="Watch Runesmith Anvil Quaker MP4 preview">
+              <img src="../thumbs/18-runesmith-anvil-quaker.webp" alt="Runesmith Anvil Quaker (符文铁匠裂地重锤) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.4s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#18 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Runesmith Anvil Quaker</h3>
+              <p class="move-cn">符文铁匠裂地重锤</p>
+              <p class="move-desc">炽热矮人符文砧台蓄能，重锤如陨星轰击大地，溅起熔岩裂焰与万千铁砧火花。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">comet</span> <span class="tag">inferno</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/18-runesmith-anvil-quaker.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/western/18-runesmith-anvil-quaker.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="cat-block" id="cat-south-asian">
+        <h3>South Asian Vedic &amp; Mythic <span class="muted">· 南亚吠陀与神话 (8)</span></h3>
+        <div class="moves-grid">
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/19-sudarshana-chakra-tempest.mp4" target="_blank" rel="noopener" aria-label="Watch Sudarshana Chakra Tempest MP4 preview">
+              <img src="../thumbs/19-sudarshana-chakra-tempest.webp" alt="Sudarshana Chakra Tempest (妙见神轮风暴) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#19 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Sudarshana Chakra Tempest</h3>
+              <p class="move-cn">妙见神轮风暴</p>
+              <p class="move-desc">炽烈藏红与鎏金神轮高速旋转，牵引太阳螺旋与环切光刃，绽放千芒耀斑。</p>
+              <div class="tag-row"><span class="tag">eclipse</span> <span class="tag">spiral</span> <span class="tag">slash</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/19-sudarshana-chakra-tempest.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/south-asian/19-sudarshana-chakra-tempest.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/20-shiva-tandava-cosmic-drum.mp4" target="_blank" rel="noopener" aria-label="Watch Shiva Tandava Cosmic Dance MP4 preview">
+              <img src="../thumbs/20-shiva-tandava-cosmic-drum.webp" alt="Shiva Tandava Cosmic Dance (湿婆坦达瓦宇宙之舞) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.2s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#20 · 6 layers · recipe 1280×720@60fps</div>
+              <h3>Shiva Tandava Cosmic Dance</h3>
+              <p class="move-cn">湿婆坦达瓦宇宙之舞</p>
+              <p class="move-desc">紫靛圣火光环随手鼓节拍三次脉冲震荡，最终唤醒第三只眼的烈焰与雷霆。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">nova</span> <span class="tag">eclipse</span> <span class="tag">inferno</span> <span class="tag">storm</span></div>
+              <div class="link-row">
+                <a href="../previews/20-shiva-tandava-cosmic-drum.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/south-asian/20-shiva-tandava-cosmic-drum.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/21-indra-vajra-monsoon.mp4" target="_blank" rel="noopener" aria-label="Watch Indra&#x27;s Vajra Monsoon MP4 preview">
+              <img src="../thumbs/21-indra-vajra-monsoon.webp" alt="Indra&#x27;s Vajra Monsoon (因陀罗金刚杵雷暴) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#21 · 6 layers · recipe 1280×720@60fps</div>
+              <h3>Indra&#x27;s Vajra Monsoon</h3>
+              <p class="move-cn">因陀罗金刚杵雷暴</p>
+              <p class="move-desc">季风怒涛与玄靛风暴云集，金白金刚杵天雷齐发并刺出贯空雷枪。</p>
+              <div class="tag-row"><span class="tag">tide</span> <span class="tag">spiral</span> <span class="tag">storm</span> <span class="tag">beam</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/21-indra-vajra-monsoon.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/south-asian/21-indra-vajra-monsoon.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/22-brahmastra-solar-convergence.mp4" target="_blank" rel="noopener" aria-label="Watch Brahmastra Solar Convergence MP4 preview">
+              <img src="../thumbs/22-brahmastra-solar-convergence.webp" alt="Brahmastra Solar Convergence (梵天法宝耀日聚变) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.2s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#22 · 6 layers · recipe 1280×720@60fps</div>
+              <h3>Brahmastra Solar Convergence</h3>
+              <p class="move-cn">梵天法宝耀日聚变</p>
+              <p class="move-desc">同心曼荼罗圣阵引导双束天光交汇，坍缩为微型恒星核心后爆发出覆天耀光。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">beam</span> <span class="tag">eclipse</span> <span class="tag">inferno</span> <span class="tag">nova</span></div>
+              <div class="link-row">
+                <a href="../previews/22-brahmastra-solar-convergence.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/south-asian/22-brahmastra-solar-convergence.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/23-naga-serpent-coil-deluge.mp4" target="_blank" rel="noopener" aria-label="Watch Naga Serpent Coil Deluge MP4 preview">
+              <img src="../thumbs/23-naga-serpent-coil-deluge.webp" alt="Naga Serpent Coil Deluge (那伽神蛇缠渊怒涛) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#23 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Naga Serpent Coil Deluge</h3>
+              <p class="move-cn">那伽神蛇缠渊怒涛</p>
+              <p class="move-desc">翡翠碧涛化作双蛇盘踞，高扭转毒翠螺旋直冲云霄并激射蛇牙雷电与幽雾。</p>
+              <div class="tag-row"><span class="tag">tide</span> <span class="tag">spiral</span> <span class="tag">storm</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/23-naga-serpent-coil-deluge.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/south-asian/23-naga-serpent-coil-deluge.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/24-agni-sacred-pyre-pillar.mp4" target="_blank" rel="noopener" aria-label="Watch Agni Sacred Pyre Pillar MP4 preview">
+              <img src="../thumbs/24-agni-sacred-pyre-pillar.webp" alt="Agni Sacred Pyre Pillar (阿耆尼圣火通天柱) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#24 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Agni Sacred Pyre Pillar</h3>
+              <p class="move-cn">阿耆尼圣火通天柱</p>
+              <p class="move-desc">圣火祭坛燃起通天烈焰火柱，双道火焰螺旋盘绕而上并绽放圣焰光环。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">inferno</span> <span class="tag">spiral</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/24-agni-sacred-pyre-pillar.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/south-asian/24-agni-sacred-pyre-pillar.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/25-kali-crimson-eclipse-dance.mp4" target="_blank" rel="noopener" aria-label="Watch Kali Crimson Eclipse Dance MP4 preview">
+              <img src="../thumbs/25-kali-crimson-eclipse-dance.webp" alt="Kali Crimson Eclipse Dance (迦梨猩红蚀月舞) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#25 · 6 layers · recipe 1280×720@60fps</div>
+              <h3>Kali Crimson Eclipse Dance</h3>
+              <p class="move-cn">迦梨猩红蚀月舞</p>
+              <p class="move-desc">黑曜洋红蚀月当空，三道迅疾交错的立体弧斩如狂舞掠过，伴随猩红雷网。</p>
+              <div class="tag-row"><span class="tag">eclipse</span> <span class="tag">slash</span> <span class="tag">storm</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/25-kali-crimson-eclipse-dance.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/south-asian/25-kali-crimson-eclipse-dance.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/26-surya-chariot-dawnbreak.mp4" target="_blank" rel="noopener" aria-label="Watch Surya Chariot Dawnbreak MP4 preview">
+              <img src="../thumbs/26-surya-chariot-dawnbreak.webp" alt="Surya Chariot Dawnbreak (苏利耶太阳战车破晓) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#26 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Surya Chariot Dawnbreak</h3>
+              <p class="move-cn">苏利耶太阳战车破晓</p>
+              <p class="move-desc">太阳战车如彗星横贯天际，拖曳璀璨金光射线并在地平线引爆黎明旭日。</p>
+              <div class="tag-row"><span class="tag">comet</span> <span class="tag">beam</span> <span class="tag">eclipse</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/26-surya-chariot-dawnbreak.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/south-asian/26-surya-chariot-dawnbreak.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="cat-block" id="cat-african">
+        <h3>African Mythos &amp; Savanna <span class="muted">· 非洲神话与原野秘法 (8)</span></h3>
+        <div class="moves-grid">
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/27-shango-double-axe-thunder.mp4" target="_blank" rel="noopener" aria-label="Watch Shango Double-Axe Thunder MP4 preview">
+              <img src="../thumbs/27-shango-double-axe-thunder.webp" alt="Shango Double-Axe Thunder (尚戈双刃雷斧) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#27 · 6 layers · recipe 1280×720@60fps</div>
+              <h3>Shango Double-Axe Thunder</h3>
+              <p class="move-cn">尚戈双刃雷斧</p>
+              <p class="move-desc">赤白战鼓圣阵敲响，双刃雷斧交错劈斩引发苍穹赤雷与焦土烈焰。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">slash</span> <span class="tag">storm</span> <span class="tag">inferno</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/27-shango-double-axe-thunder.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/african/27-shango-double-axe-thunder.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/28-oshun-golden-river-cascade.mp4" target="_blank" rel="noopener" aria-label="Watch Oshun Golden River Cascade MP4 preview">
+              <img src="../thumbs/28-oshun-golden-river-cascade.webp" alt="Oshun Golden River Cascade (奥孙黄金圣河涌流) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#28 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Oshun Golden River Cascade</h3>
+              <p class="move-cn">奥孙黄金圣河涌流</p>
+              <p class="move-desc">蜜金河涛柔美翻涌，升起流金丝带螺旋与圣洁水纹，洒下满屏璀璨金尘。</p>
+              <div class="tag-row"><span class="tag">tide</span> <span class="tag">spiral</span> <span class="tag">sanctum</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/28-oshun-golden-river-cascade.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/african/28-oshun-golden-river-cascade.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/29-oya-whirlwind-tempest-blade.mp4" target="_blank" rel="noopener" aria-label="Watch Oya Whirlwind Tempest Blade MP4 preview">
+              <img src="../thumbs/29-oya-whirlwind-tempest-blade.webp" alt="Oya Whirlwind Tempest Blade (奥雅飓风雷刃) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#29 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Oya Whirlwind Tempest Blade</h3>
+              <p class="move-cn">奥雅飓风雷刃</p>
+              <p class="move-desc">深梅紫飓风以 3.5 倍极限扭转席卷全场，高速风刃连斩引爆雷电与气压冲击波。</p>
+              <div class="tag-row"><span class="tag">spiral</span> <span class="tag">slash</span> <span class="tag">storm</span> <span class="tag">nova</span></div>
+              <div class="link-row">
+                <a href="../previews/29-oya-whirlwind-tempest-blade.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/african/29-oya-whirlwind-tempest-blade.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/30-ra-solar-barque-judgment.mp4" target="_blank" rel="noopener" aria-label="Watch Ra Solar Barque Judgment MP4 preview">
+              <img src="../thumbs/30-ra-solar-barque-judgment.webp" alt="Ra Solar Barque Judgment (拉神太阳圣船审判) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#30 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Ra Solar Barque Judgment</h3>
+              <p class="move-cn">拉神太阳圣船审判</p>
+              <p class="move-desc">沙漠圣日圆盘升空后，烈日流星垂直审判降下并射出方尖碑灼日光束。</p>
+              <div class="tag-row"><span class="tag">eclipse</span> <span class="tag">comet</span> <span class="tag">beam</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/30-ra-solar-barque-judgment.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/african/30-ra-solar-barque-judgment.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/31-anubis-duat-obsidian-gate.mp4" target="_blank" rel="noopener" aria-label="Watch Anubis Duat Obsidian Gate MP4 preview">
+              <img src="../thumbs/31-anubis-duat-obsidian-gate.webp" alt="Anubis Duat Obsidian Gate (阿努比斯冥界黑曜之门) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#31 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Anubis Duat Obsidian Gate</h3>
+              <p class="move-cn">阿努比斯冥界黑曜之门</p>
+              <p class="move-desc">绿松石与鎏金天平法阵开启冥界黑曜蚀门，幽魂螺旋涌入后以锋锐弧斩封印。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">eclipse</span> <span class="tag">spiral</span> <span class="tag">slash</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/31-anubis-duat-obsidian-gate.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/african/31-anubis-duat-obsidian-gate.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/32-kilimanjaro-frost-savanna-flare.mp4" target="_blank" rel="noopener" aria-label="Watch Kilimanjaro Frost-Savanna Flare MP4 preview">
+              <img src="../thumbs/32-kilimanjaro-frost-savanna-flare.webp" alt="Kilimanjaro Frost-Savanna Flare (乞力马扎罗雪火双生) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#32 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Kilimanjaro Frost-Savanna Flare</h3>
+              <p class="move-cn">乞力马扎罗雪火双生</p>
+              <p class="move-desc">左翼赤道雪峰寒冰拔起，右翼火山口熔焰喷涌，冰火在中央对撞爆开蒸汽冲击波。</p>
+              <div class="tag-row"><span class="tag">glacier</span> <span class="tag">inferno</span> <span class="tag">storm</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/32-kilimanjaro-frost-savanna-flare.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/african/32-kilimanjaro-frost-savanna-flare.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/33-nyaminyami-zambezi-maelstrom.mp4" target="_blank" rel="noopener" aria-label="Watch Nyaminyami Zambezi Maelstrom MP4 preview">
+              <img src="../thumbs/33-nyaminyami-zambezi-maelstrom.webp" alt="Nyaminyami Zambezi Maelstrom (赞比西河神旋涡) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#33 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Nyaminyami Zambezi Maelstrom</h3>
+              <p class="move-cn">赞比西河神旋涡</p>
+              <p class="move-desc">赞比西碧绿狂涛化作深渊旋涡，河神螺旋翻腾卷起瀑布雷鸣与漫天水花。</p>
+              <div class="tag-row"><span class="tag">tide</span> <span class="tag">spiral</span> <span class="tag">storm</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/33-nyaminyami-zambezi-maelstrom.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/african/33-nyaminyami-zambezi-maelstrom.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/34-ancestral-drum-starlight-call.mp4" target="_blank" rel="noopener" aria-label="Watch Ancestral Drum Starlight Call MP4 preview">
+              <img src="../thumbs/34-ancestral-drum-starlight-call.webp" alt="Ancestral Drum Starlight Call (远古星鼓唤灵) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.0s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#34 · 6 layers · recipe 1280×720@60fps</div>
+              <h3>Ancestral Drum Starlight Call</h3>
+              <p class="move-cn">远古星鼓唤灵</p>
+              <p class="move-desc">赭石琥珀鼓阵三次共振扩散，唤醒直通夜空的靛金星河螺旋与满天星尘。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">nova</span> <span class="tag">spiral</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/34-ancestral-drum-starlight-call.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/african/34-ancestral-drum-starlight-call.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="cat-block" id="cat-nature-elemental">
+        <h3>Pure Nature &amp; Cataclysm <span class="muted">· 极致自然与天灾 (8)</span></h3>
+        <div class="moves-grid">
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/35-supercell-tornado-touchdown.mp4" target="_blank" rel="noopener" aria-label="Watch Supercell Tornado Touchdown MP4 preview">
+              <img src="../thumbs/35-supercell-tornado-touchdown.webp" alt="Supercell Tornado Touchdown (超级单体龙卷风触地) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.0s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#35 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Supercell Tornado Touchdown</h3>
+              <p class="move-cn">超级单体龙卷风触地</p>
+              <p class="move-desc">高扭转风柱从高空压境触地，卷起漫天尘屑与云地闪电并在触地瞬间爆开风切变。</p>
+              <div class="tag-row"><span class="tag">spiral</span> <span class="tag">storm</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/35-supercell-tornado-touchdown.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/nature-elemental/35-supercell-tornado-touchdown.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/36-volcanic-pyroclastic-eruption.mp4" target="_blank" rel="noopener" aria-label="Watch Volcanic Pyroclastic Eruption MP4 preview">
+              <img src="../thumbs/36-volcanic-pyroclastic-eruption.webp" alt="Volcanic Pyroclastic Eruption (火山碎屑流爆发) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.2s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#36 · 6 layers · recipe 1280×720@60fps</div>
+              <h3>Volcanic Pyroclastic Eruption</h3>
+              <p class="move-cn">火山碎屑流爆发</p>
+              <p class="move-desc">地底岩浆库翻涌蓄压，喷射熔岩彗星炮弹并炸开翻滚碎屑火海与漫天灰烬余火。</p>
+              <div class="tag-row"><span class="tag">inferno</span> <span class="tag">comet</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/36-volcanic-pyroclastic-eruption.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/nature-elemental/36-volcanic-pyroclastic-eruption.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/37-arctic-aurora-glacier-shatter.mp4" target="_blank" rel="noopener" aria-label="Watch Arctic Aurora Glacier Shatter MP4 preview">
+              <img src="../thumbs/37-arctic-aurora-glacier-shatter.webp" alt="Arctic Aurora Glacier Shatter (极光冰川崩裂) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#37 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Arctic Aurora Glacier Shatter</h3>
+              <p class="move-cn">极光冰川崩裂</p>
+              <p class="move-desc">翠绿紫罗兰极光幕布下，巨型冰川刺破冻土并伴随脆裂弧斩洒满钻石冰尘。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">glacier</span> <span class="tag">slash</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/37-arctic-aurora-glacier-shatter.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/nature-elemental/37-arctic-aurora-glacier-shatter.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/38-abyssal-tsunami-wall.mp4" target="_blank" rel="noopener" aria-label="Watch Abyssal Tsunami Wall MP4 preview">
+              <img src="../thumbs/38-abyssal-tsunami-wall.webp" alt="Abyssal Tsunami Wall (深渊海啸巨壁) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#38 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Abyssal Tsunami Wall</h3>
+              <p class="move-cn">深渊海啸巨壁</p>
+              <p class="move-desc">双层深海巨浪层叠压进，浪巅卷起泡沫螺旋并砸下排山倒海的拍岸巨响与水雾。</p>
+              <div class="tag-row"><span class="tag">tide</span> <span class="tag">spiral</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/38-abyssal-tsunami-wall.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/nature-elemental/38-abyssal-tsunami-wall.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/39-magnetic-geomagnetic-storm.mp4" target="_blank" rel="noopener" aria-label="Watch Geomagnetic Solar Storm MP4 preview">
+              <img src="../thumbs/39-magnetic-geomagnetic-storm.webp" alt="Geomagnetic Solar Storm (地磁极光暴) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#39 · 4 layers · recipe 1280×720@60fps</div>
+              <h3>Geomagnetic Solar Storm</h3>
+              <p class="move-cn">地磁极光暴</p>
+              <p class="move-desc">高空磁层蚀环扰动，垂落洋红青翠极光带并触发密集高空等离子放电。</p>
+              <div class="tag-row"><span class="tag">eclipse</span> <span class="tag">sanctum</span> <span class="tag">storm</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/39-magnetic-geomagnetic-storm.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/nature-elemental/39-magnetic-geomagnetic-storm.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/40-desert-haboob-lightning-wall.mp4" target="_blank" rel="noopener" aria-label="Watch Desert Haboob Lightning Wall MP4 preview">
+              <img src="../thumbs/40-desert-haboob-lightning-wall.webp" alt="Desert Haboob Lightning Wall (撒哈拉沙暴雷墙) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#40 · 4 layers · recipe 1280×720@60fps</div>
+              <h3>Desert Haboob Lightning Wall</h3>
+              <p class="move-cn">撒哈拉沙暴雷墙</p>
+              <p class="move-desc">滚滚琥珀沙墙横移吞噬大地，内部干雷交错劈落并夹杂热浪与狂沙。</p>
+              <div class="tag-row"><span class="tag">spiral</span> <span class="tag">inferno</span> <span class="tag">storm</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/40-desert-haboob-lightning-wall.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/nature-elemental/40-desert-haboob-lightning-wall.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/41-bioluminescent-deep-bloom.mp4" target="_blank" rel="noopener" aria-label="Watch Bioluminescent Abyss Bloom MP4 preview">
+              <img src="../thumbs/41-bioluminescent-deep-bloom.webp" alt="Bioluminescent Abyss Bloom (深海生物荧光盛放) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.0s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#41 · 4 layers · recipe 1280×720@60fps</div>
+              <h3>Bioluminescent Abyss Bloom</h3>
+              <p class="move-cn">深海生物荧光盛放</p>
+              <p class="move-desc">纯黑深海背景中，荧光青潮汐与水母触丝螺旋缓缓舒展，绽放梦幻微光浮游生物。</p>
+              <div class="tag-row"><span class="tag">tide</span> <span class="tag">spiral</span> <span class="tag">sanctum</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/41-bioluminescent-deep-bloom.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/nature-elemental/41-bioluminescent-deep-bloom.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/42-solar-coronal-mass-ejection.mp4" target="_blank" rel="noopener" aria-label="Watch Solar Coronal Mass Ejection MP4 preview">
+              <img src="../thumbs/42-solar-coronal-mass-ejection.webp" alt="Solar Coronal Mass Ejection (太阳日冕物质抛射) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.0s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#42 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Solar Coronal Mass Ejection</h3>
+              <p class="move-cn">太阳日冕物质抛射</p>
+              <p class="move-desc">沸腾日冕蚀球拱起巨型等离子日珥环，随即喷射耀斑光束与漫天日冕火雨。</p>
+              <div class="tag-row"><span class="tag">eclipse</span> <span class="tag">slash</span> <span class="tag">beam</span> <span class="tag">inferno</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/42-solar-coronal-mass-ejection.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/nature-elemental/42-solar-coronal-mass-ejection.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="cat-block" id="cat-cosmic-hybrid">
+        <h3>Cross-Cultural &amp; Cosmic Hybrids <span class="muted">· 跨文明融合与星海 (8)</span></h3>
+        <div class="moves-grid">
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/43-zen-cyber-neon-iaijutsu.mp4" target="_blank" rel="noopener" aria-label="Watch Cyber-Zen Neon Iaijutsu MP4 preview">
+              <img src="../thumbs/43-zen-cyber-neon-iaijutsu.webp" alt="Cyber-Zen Neon Iaijutsu (赛博居合·霓虹一闪) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.4s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#43 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Cyber-Zen Neon Iaijutsu</h3>
+              <p class="move-cn">赛博居合·霓虹一闪</p>
+              <p class="move-desc">青品全息法阵瞬时锁定，一记超高速霓虹弧斩掠过，延迟触发故障电弧与音爆。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">slash</span> <span class="tag">storm</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/43-zen-cyber-neon-iaijutsu.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/cosmic-hybrid/43-zen-cyber-neon-iaijutsu.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/44-vedic-cosmic-blackhole-lotus.mp4" target="_blank" rel="noopener" aria-label="Watch Vedic Black-Hole Lotus MP4 preview">
+              <img src="../thumbs/44-vedic-cosmic-blackhole-lotus.webp" alt="Vedic Black-Hole Lotus (莲华黑洞·星海寂灭) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.2s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#44 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Vedic Black-Hole Lotus</h3>
+              <p class="move-cn">莲华黑洞·星海寂灭</p>
+              <p class="move-desc">神圣金莲曼荼罗包裹深紫黑洞奇点，逆向引力螺旋吞噬星光后迸发霍金闪耀。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">eclipse</span> <span class="tag">spiral</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/44-vedic-cosmic-blackhole-lotus.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/cosmic-hybrid/44-vedic-cosmic-blackhole-lotus.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/45-norse-frostfire-ragnarok-clash.mp4" target="_blank" rel="noopener" aria-label="Watch Frostfire Ragnarok Clash MP4 preview">
+              <img src="../thumbs/45-norse-frostfire-ragnarok-clash.webp" alt="Frostfire Ragnarok Clash (冰火诸神黄昏对撞) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.2s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#45 · 6 layers · recipe 1280×720@60fps</div>
+              <h3>Frostfire Ragnarok Clash</h3>
+              <p class="move-cn">冰火诸神黄昏对撞</p>
+              <p class="move-desc">左翼极寒冰川与青蓝光束迎面撞击右翼烈焰与赤红光束，中央炸裂冰火雷霆风暴。</p>
+              <div class="tag-row"><span class="tag">glacier</span> <span class="tag">inferno</span> <span class="tag">beam</span> <span class="tag">nova</span> <span class="tag">storm</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/45-norse-frostfire-ragnarok-clash.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/cosmic-hybrid/45-norse-frostfire-ragnarok-clash.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/46-xianxia-stellar-jade-galaxy.mp4" target="_blank" rel="noopener" aria-label="Watch Xianxia Stellar Jade Galaxy MP4 preview">
+              <img src="../thumbs/46-xianxia-stellar-jade-galaxy.webp" alt="Xianxia Stellar Jade Galaxy (星河碧玉剑域) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.2s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#46 · 7 layers · recipe 1280×720@60fps</div>
+              <h3>Xianxia Stellar Jade Galaxy</h3>
+              <p class="move-cn">星河碧玉剑域</p>
+              <p class="move-desc">星云蚀环张开宇宙剑域，三道碧玉流金飞剑环绕穿刺，最终在星阵中洒下银河星尘。</p>
+              <div class="tag-row"><span class="tag">spiral</span> <span class="tag">eclipse</span> <span class="tag">slash</span> <span class="tag">sanctum</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/46-xianxia-stellar-jade-galaxy.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/cosmic-hybrid/46-xianxia-stellar-jade-galaxy.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/47-savanna-storm-dragon-convergence.mp4" target="_blank" rel="noopener" aria-label="Watch Savanna Storm &amp; Azure Dragon Convergence MP4 preview">
+              <img src="../thumbs/47-savanna-storm-dragon-convergence.webp" alt="Savanna Storm &amp; Azure Dragon Convergence (非洲雷神与东方青龙合击) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.2s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#47 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Savanna Storm &amp; Azure Dragon Convergence</h3>
+              <p class="move-cn">非洲雷神与东方青龙合击</p>
+              <p class="move-desc">东方碧玉海潮与龙形螺旋破土冲天，与天降尚戈赤红天雷正面合流，爆裂金青双色终极震波。</p>
+              <div class="tag-row"><span class="tag">tide</span> <span class="tag">spiral</span> <span class="tag">storm</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/47-savanna-storm-dragon-convergence.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/cosmic-hybrid/47-savanna-storm-dragon-convergence.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/48-steampunk-aether-railcannon.mp4" target="_blank" rel="noopener" aria-label="Watch Aether Steampunk Railcannon MP4 preview">
+              <img src="../thumbs/48-steampunk-aether-railcannon.webp" alt="Aether Steampunk Railcannon (以太蒸汽轨道炮) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">5.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#48 · 5 layers · recipe 1280×720@60fps</div>
+              <h3>Aether Steampunk Railcannon</h3>
+              <p class="move-cn">以太蒸汽轨道炮</p>
+              <p class="move-desc">黄铜电容法环逐级充能并迸发铜色电弧，随后轰出高能青蓝以太轨道炮与排热喷焰。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">storm</span> <span class="tag">beam</span> <span class="tag">inferno</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/48-steampunk-aether-railcannon.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/cosmic-hybrid/48-steampunk-aether-railcannon.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/49-alchemical-prismatic-transmutation.mp4" target="_blank" rel="noopener" aria-label="Watch Alchemical Prismatic Transmutation MP4 preview">
+              <img src="../thumbs/49-alchemical-prismatic-transmutation.webp" alt="Alchemical Prismatic Transmutation (炼金术贤者之石嬗变) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.2s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#49 · 6 layers · recipe 1280×720@60fps</div>
+              <h3>Alchemical Prismatic Transmutation</h3>
+              <p class="move-cn">炼金术贤者之石嬗变</p>
+              <p class="move-desc">红玉、翠玉与蓝宝三色炼金阵叠加共鸣，螺旋提纯精华后闪耀白金光芒并凝结贤者晶簇。</p>
+              <div class="tag-row"><span class="tag">sanctum</span> <span class="tag">spiral</span> <span class="tag">nova</span> <span class="tag">glacier</span></div>
+              <div class="link-row">
+                <a href="../previews/49-alchemical-prismatic-transmutation.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/cosmic-hybrid/49-alchemical-prismatic-transmutation.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+          <article class="move-card">
+            <a class="thumb-link" href="../previews/50-genesis-world-tree-supernova.mp4" target="_blank" rel="noopener" aria-label="Watch Genesis World-Tree Supernova MP4 preview">
+              <img src="../thumbs/50-genesis-world-tree-supernova.webp" alt="Genesis World-Tree Supernova (创世世界树超新星) — Direct3D 11 procedural VFX render" width="512" height="288" loading="lazy" decoding="async" />
+              <span class="dur-badge">6.8s · 1280×720</span>
+            </a>
+            <div class="move-body">
+              <div class="move-meta">#50 · 7 layers · recipe 1280×720@60fps</div>
+              <h3>Genesis World-Tree Supernova</h3>
+              <p class="move-cn">创世世界树超新星</p>
+              <p class="move-desc">生命之潮滋养翠金世界树主干拔天而起，树冠螺旋托起星辰蚀环与流星，绽放创世超新星。</p>
+              <div class="tag-row"><span class="tag">tide</span> <span class="tag">sanctum</span> <span class="tag">spiral</span> <span class="tag">eclipse</span> <span class="tag">comet</span> <span class="tag">nova</span> <span class="tag">sparks</span></div>
+              <div class="link-row">
+                <a href="../previews/50-genesis-world-tree-supernova.mp4" target="_blank" rel="noopener">Watch MP4</a>
+                <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/catalog/cosmic-hybrid/50-genesis-world-tree-supernova.json" target="_blank" rel="noopener">Recipe JSON</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <section class="section" id="comparison">
+      <span class="kicker">04 · Architecture Comparison</span>
+      <h2>LumenForge vs Cloud AI Video &amp; Heavy Game Engines</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Dimension</th>
+              <th>LumenForge (Local D3D11 / MCP)</th>
+              <th>Cloud AI Video / SaaS VFX</th>
+              <th>Heavy Engines (Unity / Unreal)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Runtime Dependencies</td><td>Single <code>lumen.exe</code> (1.89 MB) + D3D11 (auto WARP fallback)</td><td>Cloud API key, credits, internet</td><td>Multi-GB editor &amp; project setup</td></tr>
+            <tr><td>Alpha &amp; Determinism</td><td>Exact <code>seed</code> repeatability + 8-bit straight-alpha PNG / Flipbook atlas</td><td>Non-deterministic; rarely clean alpha</td><td>Manual scene &amp; export pipeline</td></tr>
+            <tr><td>AI Agent Control</td><td>Native stdio MCP (3 tools) + JSON Schema + 77 recipes</td><td>Prompt-only; no schema validation</td><td>Complex editor bridge plugins</td></tr>
+            <tr><td>Cost &amp; Privacy</td><td>MIT open source, $0 per render, 100% offline</td><td>Per-generation fees, cloud upload</td><td>Heavy local footprint</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <span class="kicker">05 · Frequently Asked Questions</span>
+      <h2>FAQ</h2>
+      <div class="faq-grid">
+        <article class="faq-card">
+          <h3>Does LumenForge require Unity, Unreal, Python, or a dedicated GPU?</h3>
+          <p>No. bin/lumen.exe (1.89 MB) is a statically linked C++20 Windows x64 binary with embedded DXBC shaders compiled from HLSL. If no hardware Direct3D 11 GPU is available, it automatically falls back to Windows WARP CPU rendering.</p>
+        </article>
+        <article class="faq-card">
+          <h3>How do AI coding agents (Claude Code, Cursor, Windsurf, Codex) invoke LumenForge?</h3>
+          <p>Start lumen.exe mcp --out &lt;dir&gt; over stdio using mcp.example.json or codex.example.toml. Agents call vfx_catalog, vfx_validate, and vfx_render via JSON-RPC 2.0, optionally guided by skills/lumenforge-vfx/SKILL.md.</p>
+        </article>
+        <article class="faq-card">
+          <h3>Can it export transparent flipbook sprite sheets for game engines?</h3>
+          <p>Yes. Set format to atlas or sequence and background to transparent to export 8-bit straight-alpha PNGs or Flipbook sprite sheets (up to 8192px per side, 32M pixels total) with half-pixel UV-safe layout and manifest.json.</p>
+        </article>
+        <article class="faq-card">
+          <h3>What is required to export silent 60fps MP4 videos?</h3>
+          <p>PNG stills, sequences, and atlases use built-in Windows WIC with zero external tools. Silent H.264 MP4 export requires a trusted ffmpeg binary with libx264 on PATH, even dimensions, and an opaque background (arena or black).</p>
+        </article>
+        <article class="faq-card">
+          <h3>How do vibe coding developers batch-generate AI game skill VFX for Three.js, Phaser, Godot, or Unity?</h3>
+          <p>Connect lumen.exe mcp to Claude Code, Cursor, Windsurf, or Codex—or render any of the 77 built-in JSON recipes (7 core + 70 choreographed moves) to emit straight-alpha flipbooks and manifest.json ready for Three.js, Phaser, PixiJS, Godot, and Unity.</p>
+        </article>
+        <article class="faq-card">
+          <h3>Why use a local deterministic HLSL MCP server instead of cloud AI video generators for game skills?</h3>
+          <p>Cloud AI video generators rarely produce clean straight-alpha edges or seed-locked determinism. LumenForge renders 100% locally offline with zero API fees, exact seed repeatability, half-pixel UV anti-bleed, and JSON Schema validation.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div><strong>LumenForge v1.0.0</strong> · Windows x64 · C++20 · HLSL · Direct3D 11 · MIT License · SHA-256: <code>579d4b94744fe5d7…</code></div>
+    <div class="footer-links">
+      <a href="../" hreflang="zh-CN">Interactive Stage (中文)</a>
+      <a href="https://github.com/waterdolphinkiller/lumenforge" target="_blank" rel="noopener">GitHub Repository</a>
+      <a href="https://github.com/waterdolphinkiller/lumenforge/releases/tag/v1.0.0" target="_blank" rel="noopener">Release v1.0.0</a>
+      <a href="https://github.com/waterdolphinkiller/lumenforge/releases/download/v1.0.0/SHA256SUMS.txt" target="_blank" rel="noopener">SHA256SUMS.txt</a>
+      <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipes/CATALOG.md" target="_blank" rel="noopener">CATALOG.md</a>
+      <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/recipe.schema.json" target="_blank" rel="noopener">recipe.schema.json</a>
+      <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/skills/lumenforge-vfx/SKILL.md" target="_blank" rel="noopener">SKILL.md</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../llms-full.txt">llms-full.txt</a>
+      <a href="../index.md">index.md</a>
+      <a href="../video-sitemap.xml">video-sitemap.xml</a>
+      <a href="https://github.com/waterdolphinkiller/lumenforge/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>
+      <a href="https://github.com/waterdolphinkiller/sprite-terrain" target="_blank" rel="noopener">sprite-terrain</a>
+      <a href="https://github.com/waterdolphinkiller/spritevault" target="_blank" rel="noopener">spritevault</a>
+      <a href="https://github.com/waterdolphinkiller/soundforge-sfx-engine" target="_blank" rel="noopener">soundforge-sfx-engine</a>
+      <a href="https://waterdolphinkiller.github.io/" target="_blank" rel="noopener">waterdolphinkiller</a>
+    </div>
+  </footer>
+</body>
+</html>
